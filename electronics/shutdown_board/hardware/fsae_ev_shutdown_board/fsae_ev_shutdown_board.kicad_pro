@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "filename": "fsae_ev_shutdown_board.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "368cdf8d-f3ad-5fbe-bde3-628f5f52f71c",
+      "Root"
+    ],
+    [
+      "b9594fa1-49c8-5688-b19b-e91a1f966642",
+      "12 V input, four 5 V supplies"
+    ],
+    [
+      "8b58c4ad-8c03-5c0c-8454-c81c3e0c8a85",
+      "BSPD sensor inputs and their copies"
+    ],
+    [
+      "52adcf6f-8834-556d-b791-c133131836de",
+      "BSPD: open or shorted sensor wires"
+    ],
+    [
+      "7543e107-7d04-534c-a8c1-5436f7c2d75d",
+      "BSPD channel A: braking and current"
+    ],
+    [
+      "dd133db1-ac4f-5fce-9fd1-a3f7795161e7",
+      "BSPD channel B: braking and current"
+    ],
+    [
+      "1f753efa-1784-52ac-ba71-d7148aa31442",
+      "BSPD latches, one per channel"
+    ],
+    [
+      "d2c3d0d6-9f41-5328-99ba-a61f9b6d7e15",
+      "BMS: supervised input, latch, fault memory"
+    ],
+    [
+      "2e0bbb31-4da4-58e2-8fe9-0ea73abb2e7c",
+      "IMD: supervised input, latch, fault memory"
+    ],
+    [
+      "0032b6ba-b07a-568f-ab09-eed017beea77",
+      "Lamp clock, check and logic"
+    ],
+    [
+      "99510018-7037-5f9f-9063-ac20df9bf496",
+      "Lamp outputs, car side connectors"
+    ],
+    [
+      "f11a4d40-2bac-5696-a53c-b411851cc4c0",
+      "Shutdown circuit contacts"
+    ],
+    [
+      "5ab63e03-36ba-51e6-aada-966e66bc9f7a",
+      "Status to the vehicle controller"
+    ]
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.2,
+        "min_resolved_spokes": 1,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08
+      },
+      "rule_severities": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.2,
+        "clearance": 0.16,
+        "via_diameter": 0.5,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 2147483647,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Power",
+        "track_width": 0.8,
+        "clearance": 0.2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Rail",
+        "track_width": 0.3,
+        "clearance": 0.18,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "SDC",
+        "track_width": 0.5,
+        "clearance": 0.8,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 2,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Lamp",
+        "track_width": 0.5,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 3,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+12V_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "V_FUSED"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+12VP"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+5V?"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "VS_*"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "PRE5_?"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "COIL?"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "BSPD_1"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "BSPD_MID"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "BSPD_2"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "IMD_1"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "IMD_MID"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "SDC1"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "SDC2"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "BMS_MID"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "BMS_2"
+      },
+      {
+        "netclass": "Lamp",
+        "pattern": "LAMP_*"
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "text_variables": {
+    "STACKUP": "JLC04161H-7628"
+  }
+}

@@ -1,0 +1,6488 @@
+{
+ "source": "electronics/shutdown_board/hardware/fsae_ev_shutdown_board/fsae_ev_shutdown_board.kicad_pcb",
+ "profile": "stackup: profile",
+ "target": "",
+ "date": "2026-12-28T13:02:08",
+ "violations": [
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "+5VB on B.Cu runs 4.6 mm over a gap in the In2.Cu reference copper (27.49 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "+5VB B.Cu",
+     "pos": {
+      "x": 26.652,
+      "y": 44.198
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "+5VB",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.6,
+   "total_mm": 27.49,
+   "pos": {
+    "x": 26.652,
+    "y": 44.198
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "+5VB on F.Cu runs 1.03 mm over a gap in the In1.Cu reference copper (13.0 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "+5VB F.Cu",
+     "pos": {
+      "x": 42.102,
+      "y": 72.398
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "+5VB",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.03,
+   "total_mm": 13.0,
+   "pos": {
+    "x": 42.102,
+    "y": 72.398
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "+5VL on B.Cu runs 1.57 mm over a gap in the In2.Cu reference copper (1.96 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "+5VL B.Cu",
+     "pos": {
+      "x": 29.285,
+      "y": 78.065
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "+5VL",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.57,
+   "total_mm": 1.96,
+   "pos": {
+    "x": 29.285,
+    "y": 78.065
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "+5VM on B.Cu runs 7.15 mm over a gap in the In2.Cu reference copper (23.1 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "+5VM B.Cu",
+     "pos": {
+      "x": 55.447,
+      "y": 78.003
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "+5VM",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 7.15,
+   "total_mm": 23.1,
+   "pos": {
+    "x": 55.447,
+    "y": 78.003
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BMS_2 on In2.Cu runs 1.55 mm over a gap in the In1.Cu reference copper (5.0 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BMS_2 In2.Cu",
+     "pos": {
+      "x": 82.152,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "BMS_2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "pos": {
+    "x": 82.152,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BMS_OK on B.Cu runs 1.27 mm over a gap in the In2.Cu reference copper (3.58 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BMS_OK B.Cu",
+     "pos": {
+      "x": 23.352,
+      "y": 81.83
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BMS_OK",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.27,
+   "total_mm": 3.58,
+   "pos": {
+    "x": 23.352,
+    "y": 81.83
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BP1 on B.Cu runs 1.15 mm over a gap in the In2.Cu reference copper (1.68 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BP1 B.Cu",
+     "pos": {
+      "x": 13.802,
+      "y": 76.288
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BP1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.15,
+   "total_mm": 1.68,
+   "pos": {
+    "x": 13.802,
+    "y": 76.288
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BP2 on B.Cu runs 1.78 mm over a gap in the In2.Cu reference copper (2.58 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BP2 B.Cu",
+     "pos": {
+      "x": 17.848,
+      "y": 75.794
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BP2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.78,
+   "total_mm": 2.58,
+   "pos": {
+    "x": 17.848,
+    "y": 75.794
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BRAKE_N on B.Cu runs 1.93 mm over a gap in the In2.Cu reference copper (7.5 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BRAKE_N B.Cu",
+     "pos": {
+      "x": 46.152,
+      "y": 84.39
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BRAKE_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.93,
+   "total_mm": 7.5,
+   "pos": {
+    "x": 46.152,
+    "y": 84.39
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BSPD_1 on B.Cu runs 1.55 mm over a gap in the In2.Cu reference copper (1.55 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BSPD_1 B.Cu",
+     "pos": {
+      "x": 24.902,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BSPD_1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "pos": {
+    "x": 24.902,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "BSPD_2 on In2.Cu runs 1.55 mm over a gap in the In1.Cu reference copper (5.0 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BSPD_2 In2.Cu",
+     "pos": {
+      "x": 27.752,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "BSPD_2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "pos": {
+    "x": 27.752,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "BSPD_OK on B.Cu runs 2.81 mm over a gap in the In2.Cu reference copper (8.29 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "BSPD_OK B.Cu",
+     "pos": {
+      "x": 33.252,
+      "y": 83.885
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "BSPD_OK",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.81,
+   "total_mm": 8.29,
+   "pos": {
+    "x": 33.252,
+    "y": 83.885
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "CHECK_N on B.Cu runs 1.05 mm over a gap in the In2.Cu reference copper (1.96 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "CHECK_N B.Cu",
+     "pos": {
+      "x": 91.952,
+      "y": 65.057
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "CHECK_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.05,
+   "total_mm": 1.96,
+   "pos": {
+    "x": 91.952,
+    "y": 65.057
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "CK_B on B.Cu runs 6.58 mm over a gap in the In2.Cu reference copper (9.39 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "CK_B B.Cu",
+     "pos": {
+      "x": 97.102,
+      "y": 68.907
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "CK_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 6.58,
+   "total_mm": 9.39,
+   "pos": {
+    "x": 97.102,
+    "y": 68.907
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "COIL3 on B.Cu runs 4.01 mm over a gap in the In2.Cu reference copper (6.54 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "COIL3 B.Cu",
+     "pos": {
+      "x": 43.752,
+      "y": 42.878
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "COIL3",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.01,
+   "total_mm": 6.54,
+   "pos": {
+    "x": 43.752,
+    "y": 42.878
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "COIL4 on B.Cu runs 7.19 mm over a gap in the In2.Cu reference copper (7.81 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "COIL4 B.Cu",
+     "pos": {
+      "x": 55.102,
+      "y": 44.548
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "COIL4",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 7.19,
+   "total_mm": 7.81,
+   "pos": {
+    "x": 55.102,
+    "y": 44.548
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "COIL5 on B.Cu runs 5.84 mm over a gap in the In2.Cu reference copper (9.16 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "COIL5 B.Cu",
+     "pos": {
+      "x": 69.652,
+      "y": 43.148
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "COIL5",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.84,
+   "total_mm": 9.16,
+   "pos": {
+    "x": 69.652,
+    "y": 43.148
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "COIL6 on B.Cu runs 1.58 mm over a gap in the In2.Cu reference copper (4.67 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "COIL6 B.Cu",
+     "pos": {
+      "x": 82.632,
+      "y": 41.218
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "COIL6",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.58,
+   "total_mm": 4.67,
+   "pos": {
+    "x": 82.632,
+    "y": 41.218
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "DEMAND_A on B.Cu runs 2.55 mm over a gap in the In2.Cu reference copper (8.95 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "DEMAND_A B.Cu",
+     "pos": {
+      "x": 44.152,
+      "y": 69.671
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "DEMAND_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.55,
+   "total_mm": 8.95,
+   "pos": {
+    "x": 44.152,
+    "y": 69.671
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "DIAG_OFF on B.Cu runs 5.67 mm over a gap in the In2.Cu reference copper (5.67 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "DIAG_OFF B.Cu",
+     "pos": {
+      "x": 110.152,
+      "y": 76.398
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "DIAG_OFF",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.67,
+   "total_mm": 5.67,
+   "pos": {
+    "x": 110.152,
+    "y": 76.398
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "D_IMD on B.Cu runs 1.12 mm over a gap in the In2.Cu reference copper (1.67 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "D_IMD B.Cu",
+     "pos": {
+      "x": 88.252,
+      "y": 75.298
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "D_IMD",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.12,
+   "total_mm": 1.67,
+   "pos": {
+    "x": 88.252,
+    "y": 75.298
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "D_RED on B.Cu runs 2.36 mm over a gap in the In2.Cu reference copper (2.36 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "D_RED B.Cu",
+     "pos": {
+      "x": 103.952,
+      "y": 78.398
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "D_RED",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.36,
+   "total_mm": 2.36,
+   "pos": {
+    "x": 103.952,
+    "y": 78.398
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "FAST_A on B.Cu runs 6.59 mm over a gap in the In2.Cu reference copper (16.88 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "FAST_A B.Cu",
+     "pos": {
+      "x": 40.102,
+      "y": 81.887
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "FAST_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 6.59,
+   "total_mm": 16.88,
+   "pos": {
+    "x": 40.102,
+    "y": 81.887
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "FI_N on B.Cu runs 3.27 mm over a gap in the In2.Cu reference copper (8.78 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "FI_N B.Cu",
+     "pos": {
+      "x": 88.602,
+      "y": 62.635
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "FI_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.27,
+   "total_mm": 8.78,
+   "pos": {
+    "x": 88.602,
+    "y": 62.635
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "FLASH on B.Cu runs 3.12 mm over a gap in the In2.Cu reference copper (5.76 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "FLASH B.Cu",
+     "pos": {
+      "x": 94.052,
+      "y": 66.298
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "FLASH",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.12,
+   "total_mm": 5.76,
+   "pos": {
+    "x": 94.052,
+    "y": 66.298
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "FM_N on B.Cu runs 5.25 mm over a gap in the In2.Cu reference copper (7.69 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "FM_N B.Cu",
+     "pos": {
+      "x": 86.759,
+      "y": 70.605
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "FM_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.25,
+   "total_mm": 7.69,
+   "pos": {
+    "x": 86.759,
+    "y": 70.605
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "GATE2 on B.Cu runs 2.77 mm over a gap in the In2.Cu reference copper (6.51 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GATE2 B.Cu",
+     "pos": {
+      "x": 59.202,
+      "y": 60.116
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GATE2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.77,
+   "total_mm": 6.51,
+   "pos": {
+    "x": 59.202,
+    "y": 60.116
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "GATE3 on B.Cu runs 4.19 mm over a gap in the In2.Cu reference copper (6.25 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GATE3 B.Cu",
+     "pos": {
+      "x": 58.352,
+      "y": 75.415
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GATE3",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.19,
+   "total_mm": 6.25,
+   "pos": {
+    "x": 58.352,
+    "y": 75.415
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "GATE4 on B.Cu runs 2.25 mm over a gap in the In2.Cu reference copper (8.32 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GATE4 B.Cu",
+     "pos": {
+      "x": 60.552,
+      "y": 74.348
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GATE4",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.25,
+   "total_mm": 8.32,
+   "pos": {
+    "x": 60.552,
+    "y": 74.348
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "GATE5 on B.Cu runs 2.05 mm over a gap in the In2.Cu reference copper (2.95 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GATE5 B.Cu",
+     "pos": {
+      "x": 59.652,
+      "y": 68.46
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GATE5",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.05,
+   "total_mm": 2.95,
+   "pos": {
+    "x": 59.652,
+    "y": 68.46
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "GATE6 on B.Cu runs 1.39 mm over a gap in the In2.Cu reference copper (2.28 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GATE6 B.Cu",
+     "pos": {
+      "x": 64.102,
+      "y": 71.892
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GATE6",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.39,
+   "total_mm": 2.28,
+   "pos": {
+    "x": 64.102,
+    "y": 71.892
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "GI on B.Cu runs 2.26 mm over a gap in the In2.Cu reference copper (12.66 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "GI B.Cu",
+     "pos": {
+      "x": 87.702,
+      "y": 63.016
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "GI",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.26,
+   "total_mm": 12.66,
+   "pos": {
+    "x": 87.702,
+    "y": 63.016
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "IA_N on B.Cu runs 5.81 mm over a gap in the In2.Cu reference copper (18.71 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "IA_N B.Cu",
+     "pos": {
+      "x": 53.502,
+      "y": 77.759
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "IA_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.81,
+   "total_mm": 18.71,
+   "pos": {
+    "x": 53.502,
+    "y": 77.759
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "IB_N on B.Cu runs 2.27 mm over a gap in the In2.Cu reference copper (8.49 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "IB_N B.Cu",
+     "pos": {
+      "x": 35.585,
+      "y": 65.481
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "IB_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.27,
+   "total_mm": 8.49,
+   "pos": {
+    "x": 35.585,
+    "y": 65.481
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "IB_N on In2.Cu runs 1.05 mm over a gap in the In1.Cu reference copper (1.97 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "IB_N In2.Cu",
+     "pos": {
+      "x": 36.777,
+      "y": 65.923
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "IB_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.05,
+   "total_mm": 1.97,
+   "pos": {
+    "x": 36.777,
+    "y": 65.923
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "IMD_1 on B.Cu runs 1.55 mm over a gap in the In2.Cu reference copper (1.55 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "IMD_1 B.Cu",
+     "pos": {
+      "x": 52.102,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "IMD_1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "pos": {
+    "x": 52.102,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "IMD_OK_IN on B.Cu runs 2.55 mm over a gap in the In2.Cu reference copper (13.85 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "IMD_OK_IN B.Cu",
+     "pos": {
+      "x": 62.952,
+      "y": 77.039
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "IMD_OK_IN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.55,
+   "total_mm": 13.85,
+   "pos": {
+    "x": 62.952,
+    "y": 77.039
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LAMP_BMS on B.Cu runs 5.87 mm over a gap in the In2.Cu reference copper (10.57 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LAMP_BMS B.Cu",
+     "pos": {
+      "x": 95.852,
+      "y": 87.373
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LAMP_BMS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.87,
+   "total_mm": 10.57,
+   "pos": {
+    "x": 95.852,
+    "y": 87.373
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LAMP_GREEN on B.Cu runs 3.77 mm over a gap in the In2.Cu reference copper (5.17 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LAMP_GREEN B.Cu",
+     "pos": {
+      "x": 102.002,
+      "y": 77.774
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LAMP_GREEN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.77,
+   "total_mm": 5.17,
+   "pos": {
+    "x": 102.002,
+    "y": 77.774
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LAMP_IMD on B.Cu runs 2.04 mm over a gap in the In2.Cu reference copper (6.33 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LAMP_IMD B.Cu",
+     "pos": {
+      "x": 97.802,
+      "y": 76.876
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LAMP_IMD",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.04,
+   "total_mm": 6.33,
+   "pos": {
+    "x": 97.802,
+    "y": 76.876
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LAMP_RED on B.Cu runs 2.41 mm over a gap in the In2.Cu reference copper (4.32 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LAMP_RED B.Cu",
+     "pos": {
+      "x": 98.652,
+      "y": 77.317
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LAMP_RED",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.41,
+   "total_mm": 4.32,
+   "pos": {
+    "x": 98.652,
+    "y": 77.317
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LED_3 on B.Cu runs 3.82 mm over a gap in the In2.Cu reference copper (6.21 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LED_3 B.Cu",
+     "pos": {
+      "x": 95.742,
+      "y": 57.098
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LED_3",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.82,
+   "total_mm": 6.21,
+   "pos": {
+    "x": 95.742,
+    "y": 57.098
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LIM_IH_A on B.Cu runs 2.39 mm over a gap in the In2.Cu reference copper (4.28 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_IH_A B.Cu",
+     "pos": {
+      "x": 35.102,
+      "y": 49.756
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_IH_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.39,
+   "total_mm": 4.28,
+   "pos": {
+    "x": 35.102,
+    "y": 49.756
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "LIM_IH_B on B.Cu runs 1.41 mm over a gap in the In2.Cu reference copper (4.03 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_IH_B B.Cu",
+     "pos": {
+      "x": 32.552,
+      "y": 69.698
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_IH_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.41,
+   "total_mm": 4.03,
+   "pos": {
+    "x": 32.552,
+    "y": 69.698
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "LIM_IL_A on In2.Cu runs 1.05 mm over a gap in the In1.Cu reference copper (2.38 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_IL_A In2.Cu",
+     "pos": {
+      "x": 37.402,
+      "y": 51.848
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "LIM_IL_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.05,
+   "total_mm": 2.38,
+   "pos": {
+    "x": 37.402,
+    "y": 51.848
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "LIM_IL_B on B.Cu runs 1.91 mm over a gap in the In2.Cu reference copper (2.8 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_IL_B B.Cu",
+     "pos": {
+      "x": 38.302,
+      "y": 66.681
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_IL_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.91,
+   "total_mm": 2.8,
+   "pos": {
+    "x": 38.302,
+    "y": 66.681
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "LIM_P_B on B.Cu runs 1.58 mm over a gap in the In2.Cu reference copper (2.4 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_P_B B.Cu",
+     "pos": {
+      "x": 31.052,
+      "y": 66.553
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_P_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.58,
+   "total_mm": 2.4,
+   "pos": {
+    "x": 31.052,
+    "y": 66.553
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LIM_T_A on B.Cu runs 5.43 mm over a gap in the In2.Cu reference copper (5.43 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_T_A B.Cu",
+     "pos": {
+      "x": 37.002,
+      "y": 51.577
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_T_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.43,
+   "total_mm": 5.43,
+   "pos": {
+    "x": 37.002,
+    "y": 51.577
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "LIM_T_B on B.Cu runs 4.74 mm over a gap in the In2.Cu reference copper (4.74 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "LIM_T_B B.Cu",
+     "pos": {
+      "x": 37.002,
+      "y": 67.192
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "LIM_T_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.74,
+   "total_mm": 4.74,
+   "pos": {
+    "x": 37.002,
+    "y": 67.192
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "OSC_R on B.Cu runs 4.2 mm over a gap in the In2.Cu reference copper (4.2 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "OSC_R B.Cu",
+     "pos": {
+      "x": 95.602,
+      "y": 44.248
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OSC_R",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.2,
+   "total_mm": 4.2,
+   "pos": {
+    "x": 95.602,
+    "y": 44.248
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "OSC_X on B.Cu runs 3.38 mm over a gap in the In2.Cu reference copper (3.38 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "OSC_X B.Cu",
+     "pos": {
+      "x": 94.743,
+      "y": 47.839
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OSC_X",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.38,
+   "total_mm": 3.38,
+   "pos": {
+    "x": 94.743,
+    "y": 47.839
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "OV1 on B.Cu runs 5.92 mm over a gap in the In2.Cu reference copper (18.37 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "OV1 B.Cu",
+     "pos": {
+      "x": 25.102,
+      "y": 60.598
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OV1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.92,
+   "total_mm": 18.37,
+   "pos": {
+    "x": 25.102,
+    "y": 60.598
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "OV2 on B.Cu runs 6.53 mm over a gap in the In2.Cu reference copper (22.12 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "OV2 B.Cu",
+     "pos": {
+      "x": 38.852,
+      "y": 80.943
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OV2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 6.53,
+   "total_mm": 22.12,
+   "pos": {
+    "x": 38.852,
+    "y": 80.943
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "OV_B on B.Cu runs 3.18 mm over a gap in the In2.Cu reference copper (10.01 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "OV_B B.Cu",
+     "pos": {
+      "x": 29.952,
+      "y": 75.298
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OV_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.18,
+   "total_mm": 10.01,
+   "pos": {
+    "x": 29.952,
+    "y": 75.298
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "POR_I_N on B.Cu runs 5.04 mm over a gap in the In2.Cu reference copper (5.04 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "POR_I_N B.Cu",
+     "pos": {
+      "x": 92.777,
+      "y": 45.073
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "POR_I_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.04,
+   "total_mm": 5.04,
+   "pos": {
+    "x": 92.777,
+    "y": 45.073
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "POR_M_N on B.Cu runs 1.41 mm over a gap in the In2.Cu reference copper (1.41 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "POR_M_N B.Cu",
+     "pos": {
+      "x": 95.952,
+      "y": 69.048
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "POR_M_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.41,
+   "total_mm": 1.41,
+   "pos": {
+    "x": 95.952,
+    "y": 69.048
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RANGE_N on B.Cu runs 2.66 mm over a gap in the In2.Cu reference copper (14.0 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RANGE_N B.Cu",
+     "pos": {
+      "x": 41.902,
+      "y": 64.164
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RANGE_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.66,
+   "total_mm": 14.0,
+   "pos": {
+    "x": 41.902,
+    "y": 64.164
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "RANGE_RAW on B.Cu runs 1.96 mm over a gap in the In2.Cu reference copper (7.54 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RANGE_RAW B.Cu",
+     "pos": {
+      "x": 19.852,
+      "y": 55.092
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RANGE_RAW",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.96,
+   "total_mm": 7.54,
+   "pos": {
+    "x": 19.852,
+    "y": 55.092
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "RANGE_RAW on In2.Cu runs 1.02 mm over a gap in the In1.Cu reference copper (2.25 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RANGE_RAW In2.Cu",
+     "pos": {
+      "x": 19.377,
+      "y": 56.873
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "RANGE_RAW",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.02,
+   "total_mm": 2.25,
+   "pos": {
+    "x": 19.377,
+    "y": 56.873
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RELEASE_B on B.Cu runs 3.44 mm over a gap in the In2.Cu reference copper (3.83 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RELEASE_B B.Cu",
+     "pos": {
+      "x": 60.916,
+      "y": 68.684
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RELEASE_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.44,
+   "total_mm": 3.83,
+   "pos": {
+    "x": 60.916,
+    "y": 68.684
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RST_12V on B.Cu runs 3.21 mm over a gap in the In2.Cu reference copper (14.38 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RST_12V B.Cu",
+     "pos": {
+      "x": 35.863,
+      "y": 68.159
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RST_12V",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.21,
+   "total_mm": 14.38,
+   "pos": {
+    "x": 35.863,
+    "y": 68.159
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RST_IN on B.Cu runs 5.58 mm over a gap in the In2.Cu reference copper (16.94 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RST_IN B.Cu",
+     "pos": {
+      "x": 57.302,
+      "y": 76.362
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RST_IN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.58,
+   "total_mm": 16.94,
+   "pos": {
+    "x": 57.302,
+    "y": 76.362
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RST_SENSE on B.Cu runs 4.82 mm over a gap in the In2.Cu reference copper (9.77 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RST_SENSE B.Cu",
+     "pos": {
+      "x": 40.952,
+      "y": 62.948
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RST_SENSE",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.82,
+   "total_mm": 9.77,
+   "pos": {
+    "x": 40.952,
+    "y": 62.948
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RUN_BA on B.Cu runs 2.61 mm over a gap in the In2.Cu reference copper (9.28 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RUN_BA B.Cu",
+     "pos": {
+      "x": 25.502,
+      "y": 59.513
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RUN_BA",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.61,
+   "total_mm": 9.28,
+   "pos": {
+    "x": 25.502,
+    "y": 59.513
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "RUN_I on B.Cu runs 2.28 mm over a gap in the In2.Cu reference copper (3.26 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "RUN_I B.Cu",
+     "pos": {
+      "x": 63.902,
+      "y": 76.873
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RUN_I",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.28,
+   "total_mm": 3.26,
+   "pos": {
+    "x": 63.902,
+    "y": 76.873
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "SDC1 on In2.Cu runs 1.55 mm over a gap in the In1.Cu reference copper (5.0 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SDC1 In2.Cu",
+     "pos": {
+      "x": 54.952,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "In2.Cu",
+   "refs": [],
+   "net": "SDC1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "pos": {
+    "x": 54.952,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "SDC2 on B.Cu runs 1.55 mm over a gap in the In2.Cu reference copper (1.55 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SDC2 B.Cu",
+     "pos": {
+      "x": 79.352,
+      "y": 10.023
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SDC2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "pos": {
+    "x": 79.352,
+    "y": 10.023
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SET_I_N on B.Cu runs 3.75 mm over a gap in the In2.Cu reference copper (7.93 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SET_I_N B.Cu",
+     "pos": {
+      "x": 75.48,
+      "y": 54.076
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SET_I_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.75,
+   "total_mm": 7.93,
+   "pos": {
+    "x": 75.48,
+    "y": 54.076
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "SET_M_N on B.Cu runs 1.31 mm over a gap in the In2.Cu reference copper (2.91 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SET_M_N B.Cu",
+     "pos": {
+      "x": 74.752,
+      "y": 73.402
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SET_M_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.31,
+   "total_mm": 2.91,
+   "pos": {
+    "x": 74.752,
+    "y": 73.402
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SIG_IA on B.Cu runs 2.26 mm over a gap in the In2.Cu reference copper (6.14 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SIG_IA B.Cu",
+     "pos": {
+      "x": 24.452,
+      "y": 64.932
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SIG_IA",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.26,
+   "total_mm": 6.14,
+   "pos": {
+    "x": 24.452,
+    "y": 64.932
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "SIG_IB on B.Cu runs 1.9 mm over a gap in the In2.Cu reference copper (1.9 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SIG_IB B.Cu",
+     "pos": {
+      "x": 11.452,
+      "y": 66.362
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SIG_IB",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.9,
+   "total_mm": 1.9,
+   "pos": {
+    "x": 11.452,
+    "y": 66.362
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SIG_P1 on B.Cu runs 4.29 mm over a gap in the In2.Cu reference copper (8.31 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SIG_P1 B.Cu",
+     "pos": {
+      "x": 10.452,
+      "y": 53.222
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SIG_P1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.29,
+   "total_mm": 8.31,
+   "pos": {
+    "x": 10.452,
+    "y": 53.222
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SIG_P2 on B.Cu runs 2.38 mm over a gap in the In2.Cu reference copper (6.58 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SIG_P2 B.Cu",
+     "pos": {
+      "x": 25.102,
+      "y": 72.848
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SIG_P2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.38,
+   "total_mm": 6.58,
+   "pos": {
+    "x": 25.102,
+    "y": 72.848
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SN1 on B.Cu runs 6.25 mm over a gap in the In2.Cu reference copper (7.14 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SN1 B.Cu",
+     "pos": {
+      "x": 56.452,
+      "y": 63.06
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SN1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 6.25,
+   "total_mm": 7.14,
+   "pos": {
+    "x": 56.452,
+    "y": 63.06
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SN2 on B.Cu runs 7.06 mm over a gap in the In2.Cu reference copper (14.85 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SN2 B.Cu",
+     "pos": {
+      "x": 54.052,
+      "y": 65.298
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SN2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 7.06,
+   "total_mm": 14.85,
+   "pos": {
+    "x": 54.052,
+    "y": 65.298
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "SN5 on B.Cu runs 3.69 mm over a gap in the In2.Cu reference copper (5.4 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "SN5 B.Cu",
+     "pos": {
+      "x": 52.852,
+      "y": 78.012
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "SN5",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.69,
+   "total_mm": 5.4,
+   "pos": {
+    "x": 52.852,
+    "y": 78.012
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "ST_1 on B.Cu runs 2.77 mm over a gap in the In2.Cu reference copper (8.3 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "ST_1 B.Cu",
+     "pos": {
+      "x": 34.752,
+      "y": 85.369
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "ST_1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.77,
+   "total_mm": 8.3,
+   "pos": {
+    "x": 34.752,
+    "y": 85.369
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "ST_5 on B.Cu runs 1.65 mm over a gap in the In2.Cu reference copper (2.2 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "ST_5 B.Cu",
+     "pos": {
+      "x": 35.902,
+      "y": 85.463
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "ST_5",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.65,
+   "total_mm": 2.2,
+   "pos": {
+    "x": 35.902,
+    "y": 85.463
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "ST_BMS on B.Cu runs 3.75 mm over a gap in the In2.Cu reference copper (8.89 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "ST_BMS B.Cu",
+     "pos": {
+      "x": 34.677,
+      "y": 63.223
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "ST_BMS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 3.75,
+   "total_mm": 8.89,
+   "pos": {
+    "x": 34.677,
+    "y": 63.223
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "ST_IMD on B.Cu runs 4.05 mm over a gap in the In2.Cu reference copper (4.05 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "ST_IMD B.Cu",
+     "pos": {
+      "x": 58.752,
+      "y": 77.798
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "ST_IMD",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.05,
+   "total_mm": 4.05,
+   "pos": {
+    "x": 58.752,
+    "y": 77.798
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "S_IA on B.Cu runs 6.26 mm over a gap in the In2.Cu reference copper (18.35 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "S_IA B.Cu",
+     "pos": {
+      "x": 38.452,
+      "y": 80.519
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "S_IA",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 6.26,
+   "total_mm": 18.35,
+   "pos": {
+    "x": 38.452,
+    "y": 80.519
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "S_IB on B.Cu runs 4.62 mm over a gap in the In2.Cu reference copper (16.93 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "S_IB B.Cu",
+     "pos": {
+      "x": 37.802,
+      "y": 80.698
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "S_IB",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.62,
+   "total_mm": 16.93,
+   "pos": {
+    "x": 37.802,
+    "y": 80.698
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "S_P1 on B.Cu runs 1.27 mm over a gap in the In2.Cu reference copper (5.13 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "S_P1 B.Cu",
+     "pos": {
+      "x": 29.502,
+      "y": 44.398
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "S_P1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.27,
+   "total_mm": 5.13,
+   "pos": {
+    "x": 29.502,
+    "y": 44.398
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "S_P2 on B.Cu runs 4.51 mm over a gap in the In2.Cu reference copper (16.15 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "S_P2 B.Cu",
+     "pos": {
+      "x": 33.702,
+      "y": 79.23
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "S_P2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.51,
+   "total_mm": 16.15,
+   "pos": {
+    "x": 33.702,
+    "y": 79.23
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "TIMER_A on B.Cu runs 1.39 mm over a gap in the In2.Cu reference copper (2.6 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "TIMER_A B.Cu",
+     "pos": {
+      "x": 39.552,
+      "y": 51.607
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "TIMER_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.39,
+   "total_mm": 2.6,
+   "pos": {
+    "x": 39.552,
+    "y": 51.607
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "TIMER_B on B.Cu runs 2.12 mm over a gap in the In2.Cu reference copper (6.92 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "TIMER_B B.Cu",
+     "pos": {
+      "x": 40.202,
+      "y": 68.698
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "TIMER_B",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.12,
+   "total_mm": 6.92,
+   "pos": {
+    "x": 40.202,
+    "y": 68.698
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "TRIP_A_N on B.Cu runs 5.04 mm over a gap in the In2.Cu reference copper (12.6 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "TRIP_A_N B.Cu",
+     "pos": {
+      "x": 49.152,
+      "y": 77.381
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "TRIP_A_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.04,
+   "total_mm": 12.6,
+   "pos": {
+    "x": 49.152,
+    "y": 77.381
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "TRIP_B_N on B.Cu runs 2.53 mm over a gap in the In2.Cu reference copper (5.97 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "TRIP_B_N B.Cu",
+     "pos": {
+      "x": 44.477,
+      "y": 86.523
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "TRIP_B_N",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.53,
+   "total_mm": 5.97,
+   "pos": {
+    "x": 44.477,
+    "y": 86.523
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "W_PL on B.Cu runs 2.38 mm over a gap in the In2.Cu reference copper (6.71 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "items": [
+    {
+     "description": "W_PL B.Cu",
+     "pos": {
+      "x": 23.302,
+      "y": 58.298
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "W_PL",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.38,
+   "total_mm": 6.71,
+   "pos": {
+    "x": 23.302,
+    "y": 58.298
+   },
+   "note": "No fast signals here: levels that change a few times per drive and a 60 Hz lamp clock. In1 is one unbroken ground plane, B.Cu has its own ground fill beside the tracks, and every latch input is filtered at the chip",
+   "waived": true
+  }
+ ],
+ "unconnected_items": [],
+ "schematic_parity": [],
+ "summary": {
+  "high": 0,
+  "medium": 0,
+  "low": 0,
+  "waived": 89,
+  "findings": 0,
+  "ok": true
+ },
+ "waiver_notes": [
+  "the waiver for si.return-path names no part or net: it waives 89 findings, and any the rule finds later"
+ ],
+ "stackup": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t": 0.035,
+   "er": null
+  },
+  {
+   "name": "dielectric 1",
+   "type": "dielectric",
+   "t": 0.2104,
+   "er": 4.4,
+   "material": "prepreg 7628"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t": 0.0152,
+   "er": null
+  },
+  {
+   "name": "dielectric 3",
+   "type": "dielectric",
+   "t": 1.065,
+   "er": 4.6,
+   "material": "core"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t": 0.0152,
+   "er": null
+  },
+  {
+   "name": "dielectric 5",
+   "type": "dielectric",
+   "t": 0.2104,
+   "er": 4.4,
+   "material": "prepreg 7628"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t": 0.035,
+   "er": null
+  }
+ ],
+ "stackup_source": "profile",
+ "stackup_name": "JLC04161H-7628, the name the project notes",
+ "copper_layers": [
+  "F.Cu",
+  "In1.Cu",
+  "In2.Cu",
+  "B.Cu"
+ ],
+ "classes": {
+  "Default": [
+   "BLANK",
+   "BLINK_N",
+   "BMS_OK",
+   "BMS_OK_IN",
+   "BP1",
+   "BP1_I",
+   "BP1_O",
+   "BP2",
+   "BP2_I",
+   "BP2_O",
+   "BP_REF",
+   "BRAKE_N",
+   "BSPD_OK",
+   "CHECK",
+   "CHECK_N",
+   "CHECK_OUT",
+   "CK_B",
+   "CK_C",
+   "CK_O",
+   "CK_P",
+   "CLEAR",
+   "CNT256",
+   "CNT512",
+   "DEMAND_A",
+   "DEMAND_B",
+   "DIAG_OFF",
+   "D_BMS",
+   "D_GREEN",
+   "D_IMD",
+   "D_RED",
+   "FAST_A",
+   "FAST_B",
+   "FAULT",
+   "FI_N",
+   "FLASH",
+   "FLT_I_N",
+   "FLT_M_N",
+   "FM_N",
+   "GATE1",
+   "GATE2",
+   "GATE3",
+   "GATE4",
+   "GATE5",
+   "GATE6",
+   "GI",
+   "GM",
+   "GND",
+   "IA_N",
+   "IB_N",
+   "IMD_OK",
+   "IMD_OK_IN",
+   "LED_1",
+   "LED_2",
+   "LED_3",
+   "LED_4",
+   "LIM_IH_A",
+   "LIM_IH_B",
+   "LIM_IL_A",
+   "LIM_IL_B",
+   "LIM_P_A",
+   "LIM_P_B",
+   "LIM_T_A",
+   "LIM_T_B",
+   "L_BMS",
+   "L_GREEN",
+   "L_IMD",
+   "L_RED",
+   "OK_I",
+   "OK_M",
+   "OSC_C",
+   "OSC_R",
+   "OSC_S",
+   "OSC_X",
+   "OV",
+   "OV1",
+   "OV2",
+   "OV3",
+   "OV_B",
+   "PG",
+   "POR_B_N",
+   "POR_I_N",
+   "POR_L_N",
+   "POR_M_N",
+   "RANGE_N",
+   "RANGE_RAW",
+   "RELEASE_B",
+   "RELEASE_I",
+   "RELEASE_M",
+   "RST_12V",
+   "RST_F_B",
+   "RST_F_I",
+   "RST_F_M",
+   "RST_IN",
+   "RST_SENSE",
+   "RUN_BA",
+   "RUN_BB",
+   "RUN_I",
+   "RUN_M",
+   "SDC1_OUT",
+   "SDC2_OUT",
+   "SDC3_IN",
+   "SDC3_OUT",
+   "SDC4_IN",
+   "SDC4_OUT",
+   "SDC5_IN",
+   "SDC5_OUT",
+   "SET_I_N",
+   "SET_M_N",
+   "SIG_IA",
+   "SIG_IB",
+   "SIG_P1",
+   "SIG_P2",
+   "SN1",
+   "SN2",
+   "SN3",
+   "SN4",
+   "SN5",
+   "SR_B",
+   "SR_I",
+   "SR_M",
+   "ST_1",
+   "ST_2",
+   "ST_3",
+   "ST_4",
+   "ST_5",
+   "ST_BMS",
+   "ST_BSPD",
+   "ST_IMD",
+   "S_I",
+   "S_IA",
+   "S_IB",
+   "S_M",
+   "S_P1",
+   "S_P2",
+   "TIMER_A",
+   "TIMER_B",
+   "TRIP_A_N",
+   "TRIP_B_N",
+   "WI_H",
+   "WI_L",
+   "WM_H",
+   "WM_L",
+   "W_IH",
+   "W_IL",
+   "W_PH",
+   "W_PL",
+   "unconnected-(J10-Pin_12-Pad12)",
+   "unconnected-(J7-Pin_6-Pad6)",
+   "unconnected-(U12E-NC-Pad10)",
+   "unconnected-(U12E-NC-Pad3)",
+   "unconnected-(U13E-NC-Pad10)",
+   "unconnected-(U13E-NC-Pad3)",
+   "unconnected-(U14E-NC-Pad10)",
+   "unconnected-(U14E-NC-Pad3)",
+   "unconnected-(U15E-NC-Pad10)",
+   "unconnected-(U15E-NC-Pad3)",
+   "unconnected-(U16-Pad10)",
+   "unconnected-(U16-Pad13)",
+   "unconnected-(U16-Pad4)",
+   "unconnected-(U17-Pad10)",
+   "unconnected-(U17-Pad13)",
+   "unconnected-(U17-Pad4)",
+   "unconnected-(U18A-~{Q}-Pad6)",
+   "unconnected-(U18B-Q-Pad9)",
+   "unconnected-(U18B-~{Q}-Pad8)",
+   "unconnected-(U19A-~{Q}-Pad6)",
+   "unconnected-(U19B-Q-Pad9)",
+   "unconnected-(U19B-~{Q}-Pad8)",
+   "unconnected-(U20A-~{Q}-Pad6)",
+   "unconnected-(U20B-Q-Pad9)",
+   "unconnected-(U21A-~{Q}-Pad6)",
+   "unconnected-(U21B-Q-Pad9)",
+   "unconnected-(U24-Q12-Pad1)",
+   "unconnected-(U24-Q13-Pad2)",
+   "unconnected-(U24-Q14-Pad3)",
+   "unconnected-(U24-Q5-Pad5)",
+   "unconnected-(U24-Q6-Pad4)",
+   "unconnected-(U24-Q7-Pad6)",
+   "unconnected-(U24-Q8-Pad14)",
+   "unconnected-(U25B-Q-Pad9)",
+   "unconnected-(U28-IS-Pad12)",
+   "unconnected-(U28-NC-Pad3)",
+   "unconnected-(U34-NC-Pad1)",
+   "unconnected-(U35-NC-Pad1)",
+   "unconnected-(U36-NC-Pad1)"
+  ],
+  "Lamp": [
+   "LAMP_BMS",
+   "LAMP_GREEN",
+   "LAMP_IMD",
+   "LAMP_RED"
+  ],
+  "Power": [
+   "+12VP",
+   "+12V_IN",
+   "V_FUSED"
+  ],
+  "Rail": [
+   "+5VB",
+   "+5VI",
+   "+5VL",
+   "+5VM",
+   "COIL1",
+   "COIL2",
+   "COIL3",
+   "COIL4",
+   "COIL5",
+   "COIL6",
+   "PRE5_B",
+   "PRE5_I",
+   "PRE5_L",
+   "PRE5_M",
+   "VS_I",
+   "VS_P1",
+   "VS_P2"
+  ],
+  "SDC": [
+   "BMS_2",
+   "BMS_MID",
+   "BSPD_1",
+   "BSPD_2",
+   "BSPD_MID",
+   "IMD_1",
+   "IMD_MID",
+   "SDC1",
+   "SDC2"
+  ]
+ },
+ "limits": {
+  "impedance_tol_pct": 10.0,
+  "match_mm": 1.0,
+  "gap_mm": 1.0,
+  "decoupling_mm": 5.0,
+  "hot_loop_mm2": 20.0,
+  "max_vias": 2,
+  "sample_mm": 0.25,
+  "pair_couple_mm": 1.0
+ },
+ "impedance": [],
+ "worst_z_error_pct": null,
+ "pairs": [],
+ "pairs_checked": 0,
+ "return_path": [
+  {
+   "net": "+5VB",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.6,
+   "total_mm": 27.49,
+   "at": [
+    26.652,
+    44.198
+   ]
+  },
+  {
+   "net": "+5VB",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.03,
+   "total_mm": 13.0,
+   "at": [
+    42.102,
+    72.398
+   ]
+  },
+  {
+   "net": "+5VB",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 6.05,
+   "at": [
+    27.502,
+    61.448
+   ]
+  },
+  {
+   "net": "+5VI",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 4.67,
+   "at": [
+    96.102,
+    45.748
+   ]
+  },
+  {
+   "net": "+5VI",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 4.25,
+   "at": [
+    78.902,
+    46.148
+   ]
+  },
+  {
+   "net": "+5VL",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.57,
+   "total_mm": 1.96,
+   "at": [
+    29.285333333333334,
+    78.06466666666667
+   ]
+  },
+  {
+   "net": "+5VL",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.85,
+   "total_mm": 4.23,
+   "at": [
+    89.102,
+    59.998000000000005
+   ]
+  },
+  {
+   "net": "+5VL",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 3.8,
+   "at": [
+    76.352,
+    76.148
+   ]
+  },
+  {
+   "net": "+5VM",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 7.15,
+   "total_mm": 23.1,
+   "at": [
+    55.44745454545455,
+    78.00254545454546
+   ]
+  },
+  {
+   "net": "+5VM",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 5.75,
+   "at": [
+    56.402,
+    75.498
+   ]
+  },
+  {
+   "net": "+5VM",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 5.95,
+   "at": [
+    84.252,
+    78.298
+   ]
+  },
+  {
+   "net": "BLANK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.74,
+   "at": [
+    89.96533333333333,
+    60.298
+   ]
+  },
+  {
+   "net": "BLANK",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 0.82,
+   "at": [
+    83.72892307692308,
+    65.37107692307693
+   ]
+  },
+  {
+   "net": "BLINK_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.7,
+   "at": [
+    93.28836363636364,
+    80.048
+   ]
+  },
+  {
+   "net": "BLINK_N",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 0.92,
+   "at": [
+    94.652,
+    79.798
+   ]
+  },
+  {
+   "net": "BMS_2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "at": [
+    82.152,
+    10.023
+   ]
+  },
+  {
+   "net": "BMS_MID",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.75,
+   "at": [
+    79.202,
+    19.998
+   ]
+  },
+  {
+   "net": "BMS_MID",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    89.89972727272728,
+    19.948
+   ]
+  },
+  {
+   "net": "BMS_MID",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    76.49972727272727,
+    19.948
+   ]
+  },
+  {
+   "net": "BMS_OK",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.27,
+   "total_mm": 3.58,
+   "at": [
+    23.352,
+    81.82957894736842
+   ]
+  },
+  {
+   "net": "BMS_OK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.28,
+   "total_mm": 0.28,
+   "at": [
+    21.802,
+    73.648
+   ]
+  },
+  {
+   "net": "BMS_OK_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.56,
+   "total_mm": 1.85,
+   "at": [
+    56.21866666666667,
+    79.93133333333333
+   ]
+  },
+  {
+   "net": "BMS_OK_IN",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 2.27,
+   "at": [
+    58.202,
+    77.998
+   ]
+  },
+  {
+   "net": "BP1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.15,
+   "total_mm": 1.68,
+   "at": [
+    13.802,
+    76.288
+   ]
+  },
+  {
+   "net": "BP1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.87,
+   "at": [
+    13.052,
+    73.748
+   ]
+  },
+  {
+   "net": "BP2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.78,
+   "total_mm": 2.58,
+   "at": [
+    17.847945945945945,
+    75.79394594594595
+   ]
+  },
+  {
+   "net": "BP2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.51,
+   "total_mm": 1.01,
+   "at": [
+    14.085333333333333,
+    71.28133333333334
+   ]
+  },
+  {
+   "net": "BP_REF",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.28,
+   "total_mm": 0.41,
+   "at": [
+    6.052,
+    76.598
+   ]
+  },
+  {
+   "net": "BP_REF",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.66,
+   "at": [
+    6.052,
+    76.24799999999999
+   ]
+  },
+  {
+   "net": "BRAKE_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.93,
+   "total_mm": 7.5,
+   "at": [
+    46.152,
+    84.38950943396226
+   ]
+  },
+  {
+   "net": "BRAKE_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 3.12,
+   "at": [
+    35.102,
+    63.548
+   ]
+  },
+  {
+   "net": "BRAKE_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.93,
+   "total_mm": 5.06,
+   "at": [
+    38.302,
+    56.898
+   ]
+  },
+  {
+   "net": "BSPD_1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "at": [
+    24.902,
+    10.023
+   ]
+  },
+  {
+   "net": "BSPD_1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.89,
+   "total_mm": 3.45,
+   "at": [
+    23.832,
+    13.868
+   ]
+  },
+  {
+   "net": "BSPD_2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "at": [
+    27.752,
+    10.023
+   ]
+  },
+  {
+   "net": "BSPD_MID",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.75,
+   "at": [
+    28.002,
+    20.048
+   ]
+  },
+  {
+   "net": "BSPD_MID",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    30.706545454545456,
+    19.948
+   ]
+  },
+  {
+   "net": "BSPD_MID",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    22.09972727272727,
+    19.948
+   ]
+  },
+  {
+   "net": "BSPD_OK",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.81,
+   "total_mm": 8.29,
+   "at": [
+    33.252,
+    83.8855
+   ]
+  },
+  {
+   "net": "BSPD_OK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.24,
+   "at": [
+    38.15676190476191,
+    76.848
+   ]
+  },
+  {
+   "net": "CHECK_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.05,
+   "total_mm": 1.96,
+   "at": [
+    91.952,
+    65.05709090909092
+   ]
+  },
+  {
+   "net": "CHECK_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.99,
+   "total_mm": 2.77,
+   "at": [
+    89.002,
+    75.848
+   ]
+  },
+  {
+   "net": "CHECK_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.58,
+   "total_mm": 2.89,
+   "at": [
+    90.052,
+    72.198
+   ]
+  },
+  {
+   "net": "CHECK_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.14,
+   "total_mm": 0.14,
+   "at": [
+    93.852,
+    87.798
+   ]
+  },
+  {
+   "net": "CK_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 6.58,
+   "total_mm": 9.39,
+   "at": [
+    97.102,
+    68.90653658536584
+   ]
+  },
+  {
+   "net": "CK_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.6,
+   "at": [
+    96.402,
+    64.248
+   ]
+  },
+  {
+   "net": "CK_C",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.71,
+   "at": [
+    101.05199999999999,
+    80.24799999999999
+   ]
+  },
+  {
+   "net": "CK_C",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 0.84,
+   "at": [
+    103.152,
+    82.348
+   ]
+  },
+  {
+   "net": "CLEAR",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.58,
+   "at": [
+    95.102,
+    67.698
+   ]
+  },
+  {
+   "net": "CLEAR",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 0.99,
+   "at": [
+    91.852,
+    49.348
+   ]
+  },
+  {
+   "net": "CNT256",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.69,
+   "at": [
+    90.252,
+    49.748
+   ]
+  },
+  {
+   "net": "CNT256",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.76,
+   "at": [
+    90.252,
+    49.998
+   ]
+  },
+  {
+   "net": "CNT512",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.84,
+   "at": [
+    89.91199999999999,
+    56.308
+   ]
+  },
+  {
+   "net": "CNT512",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.76,
+   "at": [
+    89.702,
+    56.098
+   ]
+  },
+  {
+   "net": "COIL1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 0.62,
+   "at": [
+    21.252,
+    43.148
+   ]
+  },
+  {
+   "net": "COIL1",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.53,
+   "at": [
+    20.732,
+    43.148
+   ]
+  },
+  {
+   "net": "COIL2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.13,
+   "total_mm": 0.13,
+   "at": [
+    30.102,
+    40.498
+   ]
+  },
+  {
+   "net": "COIL3",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.01,
+   "total_mm": 6.54,
+   "at": [
+    43.752,
+    42.878
+   ]
+  },
+  {
+   "net": "COIL3",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.42,
+   "at": [
+    52.602,
+    56.598
+   ]
+  },
+  {
+   "net": "COIL3",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.54,
+   "total_mm": 0.92,
+   "at": [
+    49.57018181818182,
+    52.26618181818182
+   ]
+  },
+  {
+   "net": "COIL4",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 7.19,
+   "total_mm": 7.81,
+   "at": [
+    55.102,
+    44.548
+   ]
+  },
+  {
+   "net": "COIL4",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.35,
+   "at": [
+    55.102,
+    50.548
+   ]
+  },
+  {
+   "net": "COIL5",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.84,
+   "total_mm": 9.16,
+   "at": [
+    69.652,
+    43.147999999999996
+   ]
+  },
+  {
+   "net": "COIL5",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.35,
+   "at": [
+    54.702,
+    67.398
+   ]
+  },
+  {
+   "net": "COIL5",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.9,
+   "at": [
+    55.029777777777774,
+    67.22022222222222
+   ]
+  },
+  {
+   "net": "COIL6",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.58,
+   "total_mm": 4.67,
+   "at": [
+    82.632,
+    41.218
+   ]
+  },
+  {
+   "net": "COIL6",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.48,
+   "at": [
+    66.802,
+    61.048
+   ]
+  },
+  {
+   "net": "COIL6",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.76,
+   "at": [
+    69.83098550724638,
+    54.11901449275362
+   ]
+  },
+  {
+   "net": "DEMAND_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.55,
+   "total_mm": 8.95,
+   "at": [
+    44.152,
+    69.67107692307692
+   ]
+  },
+  {
+   "net": "DEMAND_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.6,
+   "at": [
+    44.252,
+    85.948
+   ]
+  },
+  {
+   "net": "DEMAND_A",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.82,
+   "at": [
+    44.152,
+    55.798
+   ]
+  },
+  {
+   "net": "DEMAND_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.85,
+   "at": [
+    37.902,
+    65.448
+   ]
+  },
+  {
+   "net": "DEMAND_B",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.57,
+   "total_mm": 0.99,
+   "at": [
+    37.302,
+    65.147999
+   ]
+  },
+  {
+   "net": "DIAG_OFF",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.67,
+   "total_mm": 5.67,
+   "at": [
+    110.152,
+    76.398
+   ]
+  },
+  {
+   "net": "DIAG_OFF",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 1.31,
+   "at": [
+    105.552,
+    75.448
+   ]
+  },
+  {
+   "net": "DIAG_OFF",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.78,
+   "at": [
+    104.93533333333333,
+    75.448
+   ]
+  },
+  {
+   "net": "D_BMS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.48,
+   "at": [
+    102.752,
+    78.498
+   ]
+  },
+  {
+   "net": "D_BMS",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 1.64,
+   "at": [
+    102.98533333333333,
+    78.73133333333334
+   ]
+  },
+  {
+   "net": "D_GREEN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 0.74,
+   "at": [
+    101.03533333333334,
+    78.78133333333334
+   ]
+  },
+  {
+   "net": "D_GREEN",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.84,
+   "at": [
+    100.852,
+    78.598
+   ]
+  },
+  {
+   "net": "D_IMD",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.12,
+   "total_mm": 1.67,
+   "at": [
+    88.252,
+    75.298
+   ]
+  },
+  {
+   "net": "D_IMD",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 1.73,
+   "at": [
+    95.977,
+    75.723
+   ]
+  },
+  {
+   "net": "D_IMD",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.79,
+   "at": [
+    96.52199999999999,
+    75.948
+   ]
+  },
+  {
+   "net": "D_RED",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.36,
+   "total_mm": 2.36,
+   "at": [
+    103.952,
+    78.398
+   ]
+  },
+  {
+   "net": "D_RED",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 1.62,
+   "at": [
+    94.702,
+    77.198
+   ]
+  },
+  {
+   "net": "D_RED",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.78,
+   "at": [
+    94.33533333333334,
+    77.098
+   ]
+  },
+  {
+   "net": "FAST_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 6.59,
+   "total_mm": 16.88,
+   "at": [
+    40.102,
+    81.88688888888889
+   ]
+  },
+  {
+   "net": "FAST_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.7,
+   "at": [
+    41.402,
+    84.798
+   ]
+  },
+  {
+   "net": "FAULT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.64,
+   "at": [
+    90.902,
+    82.198
+   ]
+  },
+  {
+   "net": "FAULT",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.85,
+   "at": [
+    93.002,
+    79.498
+   ]
+  },
+  {
+   "net": "FI_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.27,
+   "total_mm": 8.78,
+   "at": [
+    88.602,
+    62.63466593333333
+   ]
+  },
+  {
+   "net": "FI_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.7,
+   "at": [
+    88.602,
+    57.098
+   ]
+  },
+  {
+   "net": "FLASH",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.12,
+   "total_mm": 5.76,
+   "at": [
+    94.052,
+    66.298
+   ]
+  },
+  {
+   "net": "FLASH",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.56,
+   "total_mm": 0.93,
+   "at": [
+    94.002,
+    54.598
+   ]
+  },
+  {
+   "net": "FLASH",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 0.9,
+   "at": [
+    94.052,
+    54.748
+   ]
+  },
+  {
+   "net": "FLT_M_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.36,
+   "total_mm": 0.63,
+   "at": [
+    84.002,
+    59.998
+   ]
+  },
+  {
+   "net": "FLT_M_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.8,
+   "at": [
+    79.352,
+    66.598
+   ]
+  },
+  {
+   "net": "FM_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.25,
+   "total_mm": 7.69,
+   "at": [
+    86.75866666666667,
+    70.60466666666667
+   ]
+  },
+  {
+   "net": "FM_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.33,
+   "total_mm": 0.63,
+   "at": [
+    85.052,
+    58.298
+   ]
+  },
+  {
+   "net": "GATE1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 0.91,
+   "at": [
+    27.854884615384616,
+    45.798
+   ]
+  },
+  {
+   "net": "GATE1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.94,
+   "at": [
+    25.252000000000002,
+    45.098
+   ]
+  },
+  {
+   "net": "GATE2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.77,
+   "total_mm": 6.51,
+   "at": [
+    59.202,
+    60.11585714285714
+   ]
+  },
+  {
+   "net": "GATE2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.54,
+   "total_mm": 1.6,
+   "at": [
+    59.502,
+    71.848
+   ]
+  },
+  {
+   "net": "GATE2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.12,
+   "at": [
+    47.652,
+    45.648
+   ]
+  },
+  {
+   "net": "GATE3",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.19,
+   "total_mm": 6.25,
+   "at": [
+    58.352,
+    75.41466666666666
+   ]
+  },
+  {
+   "net": "GATE3",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 2.32,
+   "at": [
+    46.802,
+    46.898
+   ]
+  },
+  {
+   "net": "GATE3",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.6,
+   "total_mm": 1.82,
+   "at": [
+    53.202,
+    58.798
+   ]
+  },
+  {
+   "net": "GATE4",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.25,
+   "total_mm": 8.32,
+   "at": [
+    60.552,
+    74.348
+   ]
+  },
+  {
+   "net": "GATE4",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 2.51,
+   "at": [
+    56.302,
+    49.998
+   ]
+  },
+  {
+   "net": "GATE4",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.67,
+   "at": [
+    59.52075,
+    45.429249999999996
+   ]
+  },
+  {
+   "net": "GATE5",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.05,
+   "total_mm": 2.95,
+   "at": [
+    59.652,
+    68.45953846153846
+   ]
+  },
+  {
+   "net": "GATE5",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 1.34,
+   "at": [
+    59.5645,
+    67.7855
+   ]
+  },
+  {
+   "net": "GATE5",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.47,
+   "total_mm": 0.85,
+   "at": [
+    56.001999999999995,
+    65.348
+   ]
+  },
+  {
+   "net": "GATE6",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.39,
+   "total_mm": 2.28,
+   "at": [
+    64.102,
+    71.89175
+   ]
+  },
+  {
+   "net": "GATE6",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 1.38,
+   "at": [
+    64.102,
+    61.498
+   ]
+  },
+  {
+   "net": "GATE6",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 2.36,
+   "at": [
+    64.102,
+    74.798
+   ]
+  },
+  {
+   "net": "GI",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.26,
+   "total_mm": 12.66,
+   "at": [
+    87.702,
+    63.01618181818182
+   ]
+  },
+  {
+   "net": "GI",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.72,
+   "at": [
+    92.052,
+    72.548
+   ]
+  },
+  {
+   "net": "GI",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.61,
+   "total_mm": 1.02,
+   "at": [
+    89.49485714285714,
+    69.89085714285714
+   ]
+  },
+  {
+   "net": "GM",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.81,
+   "at": [
+    68.052,
+    72.748
+   ]
+  },
+  {
+   "net": "GM",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 0.92,
+   "at": [
+    85.302,
+    70.848
+   ]
+  },
+  {
+   "net": "IA_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.81,
+   "total_mm": 18.71,
+   "at": [
+    53.502,
+    77.75911066666666
+   ]
+  },
+  {
+   "net": "IA_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.69,
+   "total_mm": 2.98,
+   "at": [
+    36.552,
+    50.148
+   ]
+  },
+  {
+   "net": "IA_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 1.82,
+   "at": [
+    34.552,
+    49.348
+   ]
+  },
+  {
+   "net": "IB_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.27,
+   "total_mm": 8.49,
+   "at": [
+    35.58533333333333,
+    65.48133333333332
+   ]
+  },
+  {
+   "net": "IB_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 2.44,
+   "at": [
+    35.152,
+    64.448
+   ]
+  },
+  {
+   "net": "IB_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.05,
+   "total_mm": 1.97,
+   "at": [
+    36.777,
+    65.9229995
+   ]
+  },
+  {
+   "net": "IMD_1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "at": [
+    52.102,
+    10.023
+   ]
+  },
+  {
+   "net": "IMD_1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.89,
+   "total_mm": 3.45,
+   "at": [
+    51.032,
+    13.868
+   ]
+  },
+  {
+   "net": "IMD_MID",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.75,
+   "at": [
+    55.202,
+    20.048
+   ]
+  },
+  {
+   "net": "IMD_MID",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    62.69972727272727,
+    19.948
+   ]
+  },
+  {
+   "net": "IMD_MID",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.77,
+   "at": [
+    49.299727272727274,
+    19.948
+   ]
+  },
+  {
+   "net": "IMD_OK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 0.43,
+   "at": [
+    37.802,
+    90.098
+   ]
+  },
+  {
+   "net": "IMD_OK",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.52,
+   "at": [
+    37.54877419354839,
+    90.098
+   ]
+  },
+  {
+   "net": "IMD_OK_IN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.55,
+   "total_mm": 13.85,
+   "at": [
+    62.952,
+    77.03890909090909
+   ]
+  },
+  {
+   "net": "IMD_OK_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.44,
+   "total_mm": 1.76,
+   "at": [
+    67.19200000000001,
+    46.948
+   ]
+  },
+  {
+   "net": "LAMP_BMS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.87,
+   "total_mm": 10.57,
+   "at": [
+    95.852,
+    87.37299999999999
+   ]
+  },
+  {
+   "net": "LAMP_BMS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.16,
+   "at": [
+    108.552,
+    70.998
+   ]
+  },
+  {
+   "net": "LAMP_BMS",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 0.8,
+   "at": [
+    97.802,
+    83.098
+   ]
+  },
+  {
+   "net": "LAMP_GREEN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.77,
+   "total_mm": 5.17,
+   "at": [
+    102.002,
+    77.77408695652174
+   ]
+  },
+  {
+   "net": "LAMP_GREEN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.35,
+   "at": [
+    101.402,
+    75.648
+   ]
+  },
+  {
+   "net": "LAMP_IMD",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.04,
+   "total_mm": 6.33,
+   "at": [
+    97.802,
+    76.87577777777777
+   ]
+  },
+  {
+   "net": "LAMP_IMD",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.34,
+   "total_mm": 0.67,
+   "at": [
+    99.602,
+    74.798
+   ]
+  },
+  {
+   "net": "LAMP_IMD",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 1.52,
+   "at": [
+    109.702,
+    71.848
+   ]
+  },
+  {
+   "net": "LAMP_RED",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.41,
+   "total_mm": 4.32,
+   "at": [
+    98.652,
+    77.31651851851852
+   ]
+  },
+  {
+   "net": "LAMP_RED",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.6,
+   "total_mm": 1.3,
+   "at": [
+    102.192,
+    73.398
+   ]
+  },
+  {
+   "net": "LAMP_RED",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 0.85,
+   "at": [
+    105.202,
+    73.248
+   ]
+  },
+  {
+   "net": "LED_1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 0.69,
+   "at": [
+    110.61376470588236,
+    44.348
+   ]
+  },
+  {
+   "net": "LED_1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.93,
+   "at": [
+    110.352,
+    44.348
+   ]
+  },
+  {
+   "net": "LED_2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.87,
+   "at": [
+    75.252,
+    64.248
+   ]
+  },
+  {
+   "net": "LED_2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.76,
+   "at": [
+    110.052,
+    47.348
+   ]
+  },
+  {
+   "net": "LED_3",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.82,
+   "total_mm": 6.21,
+   "at": [
+    95.74199999999999,
+    57.098
+   ]
+  },
+  {
+   "net": "LED_3",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.68,
+   "at": [
+    97.808,
+    56.798
+   ]
+  },
+  {
+   "net": "LED_3",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.79,
+   "at": [
+    76.752,
+    64.897999
+   ]
+  },
+  {
+   "net": "LED_4",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 0.77,
+   "at": [
+    110.61376470588236,
+    53.298
+   ]
+  },
+  {
+   "net": "LED_4",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.02,
+   "at": [
+    110.202,
+    53.448
+   ]
+  },
+  {
+   "net": "LIM_IH_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.39,
+   "total_mm": 4.28,
+   "at": [
+    35.102,
+    49.7558947368421
+   ]
+  },
+  {
+   "net": "LIM_IH_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.6,
+   "total_mm": 1.32,
+   "at": [
+    35.452,
+    58.648
+   ]
+  },
+  {
+   "net": "LIM_IH_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.41,
+   "total_mm": 4.03,
+   "at": [
+    32.552,
+    69.698
+   ]
+  },
+  {
+   "net": "LIM_IH_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 2.4,
+   "at": [
+    34.352,
+    69.248
+   ]
+  },
+  {
+   "net": "LIM_IH_B",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.81,
+   "at": [
+    33.902,
+    69.248
+   ]
+  },
+  {
+   "net": "LIM_IL_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 1.37,
+   "at": [
+    41.252,
+    56.198
+   ]
+  },
+  {
+   "net": "LIM_IL_A",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.05,
+   "total_mm": 2.38,
+   "at": [
+    37.402,
+    51.848
+   ]
+  },
+  {
+   "net": "LIM_IL_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.91,
+   "total_mm": 2.8,
+   "at": [
+    38.302,
+    66.681333
+   ]
+  },
+  {
+   "net": "LIM_IL_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 1.68,
+   "at": [
+    37.252,
+    62.948
+   ]
+  },
+  {
+   "net": "LIM_IL_B",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.83,
+   "at": [
+    33.60557142857142,
+    62.998
+   ]
+  },
+  {
+   "net": "LIM_P_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.58,
+   "total_mm": 2.4,
+   "at": [
+    31.052,
+    66.55254545454545
+   ]
+  },
+  {
+   "net": "LIM_P_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.64,
+   "total_mm": 1.14,
+   "at": [
+    31.002000000000002,
+    68.748
+   ]
+  },
+  {
+   "net": "LIM_T_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.43,
+   "total_mm": 5.43,
+   "at": [
+    37.002,
+    51.57657142857143
+   ]
+  },
+  {
+   "net": "LIM_T_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.79,
+   "total_mm": 1.09,
+   "at": [
+    37.252,
+    53.748
+   ]
+  },
+  {
+   "net": "LIM_T_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.74,
+   "total_mm": 4.74,
+   "at": [
+    37.002,
+    67.19244388888889
+   ]
+  },
+  {
+   "net": "LIM_T_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.81,
+   "total_mm": 1.21,
+   "at": [
+    37.102,
+    68.498
+   ]
+  },
+  {
+   "net": "L_BMS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 0.81,
+   "at": [
+    82.852,
+    67.848
+   ]
+  },
+  {
+   "net": "L_BMS",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.91,
+   "at": [
+    83.102,
+    67.598
+   ]
+  },
+  {
+   "net": "L_RED",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 0.85,
+   "at": [
+    90.1895,
+    77.0355
+   ]
+  },
+  {
+   "net": "L_RED",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.79,
+   "at": [
+    89.57977777777778,
+    76.848
+   ]
+  },
+  {
+   "net": "OK_I",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.47,
+   "total_mm": 1.47,
+   "at": [
+    74.252,
+    63.698
+   ]
+  },
+  {
+   "net": "OK_I",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.85,
+   "at": [
+    67.402,
+    55.998
+   ]
+  },
+  {
+   "net": "OSC_C",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.82,
+   "at": [
+    95.902,
+    49.348
+   ]
+  },
+  {
+   "net": "OSC_C",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.8,
+   "at": [
+    100.227,
+    52.848
+   ]
+  },
+  {
+   "net": "OSC_R",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.2,
+   "total_mm": 4.2,
+   "at": [
+    95.602,
+    44.248000000000005
+   ]
+  },
+  {
+   "net": "OSC_R",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.91,
+   "at": [
+    96.502,
+    42.898
+   ]
+  },
+  {
+   "net": "OSC_X",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.38,
+   "total_mm": 3.38,
+   "at": [
+    94.7429090909091,
+    47.83890909090909
+   ]
+  },
+  {
+   "net": "OSC_X",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 1.08,
+   "at": [
+    93.252,
+    46.748
+   ]
+  },
+  {
+   "net": "OSC_X",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.81,
+   "at": [
+    96.482,
+    48.748
+   ]
+  },
+  {
+   "net": "OV1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.92,
+   "total_mm": 18.37,
+   "at": [
+    25.102,
+    60.598
+   ]
+  },
+  {
+   "net": "OV1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.87,
+   "at": [
+    35.602,
+    91.948
+   ]
+  },
+  {
+   "net": "OV1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.44,
+   "total_mm": 0.84,
+   "at": [
+    35.116285714285716,
+    86.61228571428572
+   ]
+  },
+  {
+   "net": "OV2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 6.53,
+   "total_mm": 22.12,
+   "at": [
+    38.852,
+    80.9430892857143
+   ]
+  },
+  {
+   "net": "OV2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.33,
+   "total_mm": 0.62,
+   "at": [
+    40.052,
+    92.448
+   ]
+  },
+  {
+   "net": "OV2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 1.0,
+   "at": [
+    38.552,
+    54.398
+   ]
+  },
+  {
+   "net": "OV_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.18,
+   "total_mm": 10.01,
+   "at": [
+    29.952,
+    75.298
+   ]
+  },
+  {
+   "net": "OV_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.7,
+   "at": [
+    39.452,
+    90.448
+   ]
+  },
+  {
+   "net": "OV_B",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.57,
+   "total_mm": 1.73,
+   "at": [
+    23.302,
+    68.548
+   ]
+  },
+  {
+   "net": "POR_I_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.04,
+   "total_mm": 5.04,
+   "at": [
+    92.777,
+    45.073
+   ]
+  },
+  {
+   "net": "POR_I_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 1.58,
+   "at": [
+    94.752,
+    43.398
+   ]
+  },
+  {
+   "net": "POR_I_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 1.59,
+   "at": [
+    76.952,
+    55.198
+   ]
+  },
+  {
+   "net": "POR_L_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.45,
+   "at": [
+    95.25200000000001,
+    67.048
+   ]
+  },
+  {
+   "net": "POR_L_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.58,
+   "total_mm": 1.94,
+   "at": [
+    87.152,
+    64.897999
+   ]
+  },
+  {
+   "net": "POR_M_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.41,
+   "total_mm": 1.41,
+   "at": [
+    95.95200000000001,
+    69.04799999999999
+   ]
+  },
+  {
+   "net": "POR_M_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.13,
+   "at": [
+    68.902,
+    70.948
+   ]
+  },
+  {
+   "net": "POR_M_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.83,
+   "total_mm": 2.41,
+   "at": [
+    73.002,
+    68.448
+   ]
+  },
+  {
+   "net": "RANGE_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.66,
+   "total_mm": 14.0,
+   "at": [
+    41.902,
+    64.16412903225807
+   ]
+  },
+  {
+   "net": "RANGE_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.56,
+   "total_mm": 3.02,
+   "at": [
+    25.052,
+    66.298
+   ]
+  },
+  {
+   "net": "RANGE_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 4.2,
+   "at": [
+    41.302,
+    71.348
+   ]
+  },
+  {
+   "net": "RANGE_RAW",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.96,
+   "total_mm": 7.54,
+   "at": [
+    19.852,
+    55.092444444444446
+   ]
+  },
+  {
+   "net": "RANGE_RAW",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 2.36,
+   "at": [
+    22.852,
+    49.148
+   ]
+  },
+  {
+   "net": "RANGE_RAW",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.02,
+   "total_mm": 2.25,
+   "at": [
+    19.377000000000002,
+    56.873000000000005
+   ]
+  },
+  {
+   "net": "RELEASE_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.44,
+   "total_mm": 3.83,
+   "at": [
+    60.91628571428571,
+    68.68371428571429
+   ]
+  },
+  {
+   "net": "RELEASE_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.77,
+   "at": [
+    61.452,
+    61.448
+   ]
+  },
+  {
+   "net": "RELEASE_I",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.59,
+   "at": [
+    75.252,
+    56.098
+   ]
+  },
+  {
+   "net": "RELEASE_I",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 0.78,
+   "at": [
+    75.252,
+    55.798
+   ]
+  },
+  {
+   "net": "RELEASE_M",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.68,
+   "at": [
+    82.402,
+    81.148
+   ]
+  },
+  {
+   "net": "RELEASE_M",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.93,
+   "at": [
+    82.402,
+    81.148
+   ]
+  },
+  {
+   "net": "RST_12V",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.21,
+   "total_mm": 14.38,
+   "at": [
+    35.862526315789474,
+    68.15852631578947
+   ]
+  },
+  {
+   "net": "RST_12V",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.35,
+   "at": [
+    18.702,
+    54.398
+   ]
+  },
+  {
+   "net": "RST_12V",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 4.25,
+   "at": [
+    46.952,
+    73.598
+   ]
+  },
+  {
+   "net": "RST_F_I",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.79,
+   "total_mm": 1.65,
+   "at": [
+    82.902,
+    48.91618181818182
+   ]
+  },
+  {
+   "net": "RST_F_I",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.87,
+   "at": [
+    82.552,
+    47.548
+   ]
+  },
+  {
+   "net": "RST_IN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.58,
+   "total_mm": 16.94,
+   "at": [
+    57.302,
+    76.36176811594203
+   ]
+  },
+  {
+   "net": "RST_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 3.34,
+   "at": [
+    80.80199999999999,
+    53.198
+   ]
+  },
+  {
+   "net": "RST_IN",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 2.86,
+   "at": [
+    55.902,
+    60.548
+   ]
+  },
+  {
+   "net": "RST_SENSE",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.82,
+   "total_mm": 9.77,
+   "at": [
+    40.952,
+    62.94800000000001
+   ]
+  },
+  {
+   "net": "RST_SENSE",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.28,
+   "total_mm": 0.28,
+   "at": [
+    42.952,
+    60.898
+   ]
+  },
+  {
+   "net": "RST_SENSE",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.54,
+   "total_mm": 1.81,
+   "at": [
+    41.16866666666667,
+    61.348
+   ]
+  },
+  {
+   "net": "RUN_BA",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.61,
+   "total_mm": 9.28,
+   "at": [
+    25.502,
+    59.513384615384616
+   ]
+  },
+  {
+   "net": "RUN_BA",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.58,
+   "total_mm": 1.92,
+   "at": [
+    26.332,
+    71.468
+   ]
+  },
+  {
+   "net": "RUN_BA",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.76,
+   "total_mm": 1.86,
+   "at": [
+    26.052,
+    44.548
+   ]
+  },
+  {
+   "net": "RUN_BB",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.58,
+   "at": [
+    61.702,
+    72.998
+   ]
+  },
+  {
+   "net": "RUN_BB",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 1.65,
+   "at": [
+    61.252,
+    72.998
+   ]
+  },
+  {
+   "net": "RUN_I",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.28,
+   "total_mm": 3.26,
+   "at": [
+    63.902,
+    76.87299999999999
+   ]
+  },
+  {
+   "net": "RUN_I",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 0.74,
+   "at": [
+    62.11866666666667,
+    77.948
+   ]
+  },
+  {
+   "net": "RUN_I",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.75,
+   "at": [
+    63.902,
+    77.948
+   ]
+  },
+  {
+   "net": "RUN_M",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.8,
+   "at": [
+    65.002,
+    73.898
+   ]
+  },
+  {
+   "net": "RUN_M",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.95,
+   "at": [
+    65.002,
+    73.898
+   ]
+  },
+  {
+   "net": "SDC1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.81,
+   "total_mm": 0.81,
+   "at": [
+    64.252,
+    14.048
+   ]
+  },
+  {
+   "net": "SDC1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 5.0,
+   "at": [
+    54.952,
+    10.023
+   ]
+  },
+  {
+   "net": "SDC1_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.14,
+   "total_mm": 0.14,
+   "at": [
+    22.752,
+    91.148
+   ]
+  },
+  {
+   "net": "SDC2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.55,
+   "total_mm": 1.55,
+   "at": [
+    79.352,
+    10.023
+   ]
+  },
+  {
+   "net": "SDC2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.81,
+   "total_mm": 0.81,
+   "at": [
+    69.952,
+    14.048
+   ]
+  },
+  {
+   "net": "SDC2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.89,
+   "total_mm": 3.45,
+   "at": [
+    78.232,
+    13.868
+   ]
+  },
+  {
+   "net": "SDC2_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.3,
+   "at": [
+    10.752,
+    87.598
+   ]
+  },
+  {
+   "net": "SDC2_OUT",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.54,
+   "at": [
+    11.024222222222223,
+    87.598
+   ]
+  },
+  {
+   "net": "SDC3_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.42,
+   "at": [
+    55.952,
+    79.448
+   ]
+  },
+  {
+   "net": "SDC3_IN",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 0.53,
+   "at": [
+    56.135333333333335,
+    79.63133333333333
+   ]
+  },
+  {
+   "net": "SDC3_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.13,
+   "total_mm": 0.13,
+   "at": [
+    15.402,
+    91.248
+   ]
+  },
+  {
+   "net": "SDC4_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.13,
+   "total_mm": 0.13,
+   "at": [
+    63.502,
+    88.048
+   ]
+  },
+  {
+   "net": "SDC4_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.2,
+   "total_mm": 0.2,
+   "at": [
+    31.802,
+    88.098
+   ]
+  },
+  {
+   "net": "SDC5_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.3,
+   "at": [
+    54.252,
+    84.848
+   ]
+  },
+  {
+   "net": "SDC5_IN",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.5,
+   "at": [
+    54.502,
+    84.848
+   ]
+  },
+  {
+   "net": "SDC5_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.45,
+   "at": [
+    37.502,
+    89.498
+   ]
+  },
+  {
+   "net": "SDC5_OUT",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.52,
+   "at": [
+    37.252,
+    89.498
+   ]
+  },
+  {
+   "net": "SET_I_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.75,
+   "total_mm": 7.93,
+   "at": [
+    75.480125,
+    54.076125
+   ]
+  },
+  {
+   "net": "SET_I_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.63,
+   "at": [
+    78.42699999999999,
+    63.223
+   ]
+  },
+  {
+   "net": "SET_I_N",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.83,
+   "at": [
+    71.702,
+    46.778
+   ]
+  },
+  {
+   "net": "SET_M_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.31,
+   "total_mm": 2.91,
+   "at": [
+    74.752,
+    73.40184615384615
+   ]
+  },
+  {
+   "net": "SET_M_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.77,
+   "at": [
+    75.87700000000001,
+    68.723
+   ]
+  },
+  {
+   "net": "SET_M_N",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.93,
+   "total_mm": 1.75,
+   "at": [
+    73.96866666666666,
+    75.23133333333334
+   ]
+  },
+  {
+   "net": "SIG_IA",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.26,
+   "total_mm": 6.14,
+   "at": [
+    24.452,
+    64.93182352941176
+   ]
+  },
+  {
+   "net": "SIG_IA",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.61,
+   "total_mm": 2.98,
+   "at": [
+    22.502,
+    56.548
+   ]
+  },
+  {
+   "net": "SIG_IA",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 2.71,
+   "at": [
+    25.902,
+    59.148
+   ]
+  },
+  {
+   "net": "SIG_IB",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.9,
+   "total_mm": 1.9,
+   "at": [
+    11.452,
+    66.36228571428572
+   ]
+  },
+  {
+   "net": "SIG_IB",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.6,
+   "total_mm": 1.82,
+   "at": [
+    25.602,
+    76.548
+   ]
+  },
+  {
+   "net": "SIG_IB",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.66,
+   "total_mm": 3.1,
+   "at": [
+    25.102,
+    76.598
+   ]
+  },
+  {
+   "net": "SIG_P1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.29,
+   "total_mm": 8.31,
+   "at": [
+    10.452,
+    53.222468085106385
+   ]
+  },
+  {
+   "net": "SIG_P1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 2.21,
+   "at": [
+    23.052,
+    46.048
+   ]
+  },
+  {
+   "net": "SIG_P1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 1.78,
+   "at": [
+    26.752000000000002,
+    46.448
+   ]
+  },
+  {
+   "net": "SIG_P2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.38,
+   "total_mm": 6.58,
+   "at": [
+    25.102,
+    72.848
+   ]
+  },
+  {
+   "net": "SIG_P2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 2.32,
+   "at": [
+    25.285333333333334,
+    68.148
+   ]
+  },
+  {
+   "net": "SIG_P2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.89,
+   "at": [
+    25.302,
+    71.348
+   ]
+  },
+  {
+   "net": "SN1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 6.25,
+   "total_mm": 7.14,
+   "at": [
+    56.452,
+    63.05953846153846
+   ]
+  },
+  {
+   "net": "SN1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 1.6,
+   "at": [
+    48.052,
+    77.998
+   ]
+  },
+  {
+   "net": "SN1",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 2.56,
+   "at": [
+    56.452,
+    70.273
+   ]
+  },
+  {
+   "net": "SN2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 7.06,
+   "total_mm": 14.85,
+   "at": [
+    54.052,
+    65.298
+   ]
+  },
+  {
+   "net": "SN2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.82,
+   "total_mm": 2.2,
+   "at": [
+    51.952,
+    77.298
+   ]
+  },
+  {
+   "net": "SN2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 2.68,
+   "at": [
+    52.952,
+    69.798
+   ]
+  },
+  {
+   "net": "SN3",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.5,
+   "total_mm": 1.1,
+   "at": [
+    36.052,
+    78.798
+   ]
+  },
+  {
+   "net": "SN3",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.86,
+   "total_mm": 1.81,
+   "at": [
+    47.752,
+    83.948
+   ]
+  },
+  {
+   "net": "SN4",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.65,
+   "at": [
+    40.727000000000004,
+    84.723
+   ]
+  },
+  {
+   "net": "SN4",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.56,
+   "total_mm": 1.82,
+   "at": [
+    42.502,
+    86.848
+   ]
+  },
+  {
+   "net": "SN5",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.69,
+   "total_mm": 5.4,
+   "at": [
+    52.852,
+    78.01228571428571
+   ]
+  },
+  {
+   "net": "SN5",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.8,
+   "total_mm": 1.92,
+   "at": [
+    51.052,
+    83.548
+   ]
+  },
+  {
+   "net": "SN5",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.78,
+   "at": [
+    43.702,
+    83.898
+   ]
+  },
+  {
+   "net": "SR_I",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.64,
+   "at": [
+    42.452,
+    82.798
+   ]
+  },
+  {
+   "net": "SR_I",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 1.76,
+   "at": [
+    45.352,
+    82.998
+   ]
+  },
+  {
+   "net": "SR_M",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.83,
+   "at": [
+    53.052,
+    79.848
+   ]
+  },
+  {
+   "net": "SR_M",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.83,
+   "at": [
+    47.6145,
+    80.4855
+   ]
+  },
+  {
+   "net": "ST_1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.77,
+   "total_mm": 8.3,
+   "at": [
+    34.752,
+    85.36858823529411
+   ]
+  },
+  {
+   "net": "ST_1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 0.84,
+   "at": [
+    35.402,
+    78.098
+   ]
+  },
+  {
+   "net": "ST_2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 0.69,
+   "at": [
+    28.402,
+    84.898
+   ]
+  },
+  {
+   "net": "ST_2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.91,
+   "at": [
+    10.752,
+    85.398
+   ]
+  },
+  {
+   "net": "ST_3",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.13,
+   "at": [
+    31.752,
+    83.998
+   ]
+  },
+  {
+   "net": "ST_3",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 0.8,
+   "at": [
+    28.452,
+    84.198
+   ]
+  },
+  {
+   "net": "ST_5",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.65,
+   "total_mm": 2.2,
+   "at": [
+    35.902,
+    85.46338461538461
+   ]
+  },
+  {
+   "net": "ST_5",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 0.74,
+   "at": [
+    36.002,
+    84.498
+   ]
+  },
+  {
+   "net": "ST_BMS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 3.75,
+   "total_mm": 8.89,
+   "at": [
+    34.677,
+    63.223
+   ]
+  },
+  {
+   "net": "ST_BMS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 2.04,
+   "at": [
+    28.102,
+    75.898
+   ]
+  },
+  {
+   "net": "ST_BMS",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.58,
+   "total_mm": 5.44,
+   "at": [
+    22.002,
+    71.698
+   ]
+  },
+  {
+   "net": "ST_BSPD",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 1.39,
+   "at": [
+    36.068666666666665,
+    74.38133333333333
+   ]
+  },
+  {
+   "net": "ST_BSPD",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.74,
+   "at": [
+    47.152,
+    72.748
+   ]
+  },
+  {
+   "net": "ST_IMD",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.05,
+   "total_mm": 4.05,
+   "at": [
+    58.751999999999995,
+    77.798
+   ]
+  },
+  {
+   "net": "ST_IMD",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.57,
+   "total_mm": 1.52,
+   "at": [
+    42.352,
+    88.748
+   ]
+  },
+  {
+   "net": "ST_IMD",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.41,
+   "total_mm": 2.3,
+   "at": [
+    57.581999999999994,
+    78.698
+   ]
+  },
+  {
+   "net": "S_IA",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 6.26,
+   "total_mm": 18.35,
+   "at": [
+    38.452,
+    80.51942857142858
+   ]
+  },
+  {
+   "net": "S_IA",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 2.48,
+   "at": [
+    31.485333333333333,
+    61.58133333333333
+   ]
+  },
+  {
+   "net": "S_IA",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.97,
+   "total_mm": 1.91,
+   "at": [
+    34.352,
+    53.548
+   ]
+  },
+  {
+   "net": "S_IB",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.62,
+   "total_mm": 16.93,
+   "at": [
+    37.802,
+    80.698
+   ]
+  },
+  {
+   "net": "S_IB",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 3.27,
+   "at": [
+    25.602,
+    65.647999
+   ]
+  },
+  {
+   "net": "S_IB",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 1.62,
+   "at": [
+    37.318666666666665,
+    66.897999
+   ]
+  },
+  {
+   "net": "S_P1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.27,
+   "total_mm": 5.13,
+   "at": [
+    29.502,
+    44.397999999999996
+   ]
+  },
+  {
+   "net": "S_P1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.43,
+   "total_mm": 2.66,
+   "at": [
+    31.064500000000002,
+    49.598
+   ]
+  },
+  {
+   "net": "S_P2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.51,
+   "total_mm": 16.15,
+   "at": [
+    33.702,
+    79.22975675675676
+   ]
+  },
+  {
+   "net": "S_P2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.97,
+   "at": [
+    33.102,
+    66.848
+   ]
+  },
+  {
+   "net": "S_P2",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 2.76,
+   "at": [
+    27.652,
+    66.848
+   ]
+  },
+  {
+   "net": "TIMER_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.39,
+   "total_mm": 2.6,
+   "at": [
+    39.552,
+    51.607375
+   ]
+  },
+  {
+   "net": "TIMER_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.6,
+   "at": [
+    39.552,
+    50.848
+   ]
+  },
+  {
+   "net": "TIMER_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.12,
+   "total_mm": 6.92,
+   "at": [
+    40.202,
+    68.698
+   ]
+  },
+  {
+   "net": "TIMER_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 1.99,
+   "at": [
+    31.602,
+    67.898
+   ]
+  },
+  {
+   "net": "TRIP_A_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.04,
+   "total_mm": 12.6,
+   "at": [
+    49.152,
+    77.38060869565217
+   ]
+  },
+  {
+   "net": "TRIP_A_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.4,
+   "total_mm": 2.0,
+   "at": [
+    52.952,
+    62.848
+   ]
+  },
+  {
+   "net": "TRIP_A_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.52,
+   "total_mm": 1.74,
+   "at": [
+    35.652,
+    48.998000000000005
+   ]
+  },
+  {
+   "net": "TRIP_B_N",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.53,
+   "total_mm": 5.97,
+   "at": [
+    44.477000000000004,
+    86.523
+   ]
+  },
+  {
+   "net": "TRIP_B_N",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.54,
+   "total_mm": 3.74,
+   "at": [
+    56.03533333333333,
+    68.63133333333333
+   ]
+  },
+  {
+   "net": "TRIP_B_N",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 2.45,
+   "at": [
+    43.902,
+    88.398
+   ]
+  },
+  {
+   "net": "WI_H",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.04,
+   "at": [
+    68.352,
+    49.648
+   ]
+  },
+  {
+   "net": "WI_H",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.8,
+   "at": [
+    70.452,
+    50.998
+   ]
+  },
+  {
+   "net": "WM_H",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 1.17,
+   "at": [
+    65.752,
+    80.598
+   ]
+  },
+  {
+   "net": "WM_H",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.83,
+   "total_mm": 1.71,
+   "at": [
+    65.752,
+    80.598
+   ]
+  },
+  {
+   "net": "WM_L",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.65,
+   "at": [
+    74.502,
+    80.998
+   ]
+  },
+  {
+   "net": "WM_L",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.83,
+   "at": [
+    65.642,
+    78.558
+   ]
+  },
+  {
+   "net": "W_IH",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 0.85,
+   "at": [
+    27.018666666666668,
+    50.681333333333335
+   ]
+  },
+  {
+   "net": "W_IH",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.55,
+   "total_mm": 1.32,
+   "at": [
+    27.080571428571428,
+    48.548
+   ]
+  },
+  {
+   "net": "W_IH",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 1.11,
+   "at": [
+    26.902,
+    61.29680952380953
+   ]
+  },
+  {
+   "net": "W_IL",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.86,
+   "total_mm": 2.13,
+   "at": [
+    22.102,
+    58.048
+   ]
+  },
+  {
+   "net": "W_IL",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.39,
+   "total_mm": 1.15,
+   "at": [
+    25.052,
+    65.248
+   ]
+  },
+  {
+   "net": "W_PH",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 4.37,
+   "at": [
+    21.652,
+    54.648
+   ]
+  },
+  {
+   "net": "W_PH",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 1.37,
+   "at": [
+    22.402,
+    63.648
+   ]
+  },
+  {
+   "net": "W_PH",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.91,
+   "at": [
+    23.302,
+    52.148
+   ]
+  },
+  {
+   "net": "W_PL",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.38,
+   "total_mm": 6.71,
+   "at": [
+    23.302,
+    58.298
+   ]
+  },
+  {
+   "net": "W_PL",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.93,
+   "total_mm": 2.49,
+   "at": [
+    20.701999999999998,
+    54.598
+   ]
+  },
+  {
+   "net": "W_PL",
+   "layer": "In2.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.78,
+   "total_mm": 1.75,
+   "at": [
+    22.752,
+    55.048
+   ]
+  }
+ ],
+ "power_planes": [
+  "+12VP"
+ ],
+ "decoupling": [],
+ "hot_loops": [],
+ "checks": [
+  "impedance",
+  "pairs",
+  "return-path",
+  "decoupling",
+  "hot-loops"
+ ]
+}

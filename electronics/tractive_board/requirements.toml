@@ -1,0 +1,72 @@
+# Numbers: SPEC.md of the electronics folder and Formula SAE Rules 2027 V1.0.
+[[req]]
+id = "ISO-1"
+text = "Pack side, vehicle side and 12 V side are three separate copper groups; at least 5.0 mm between each pair, all layers laid on top of each other (EV.7.5.7, EV.5.4.3)"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "ISO-2"
+text = "Every part across a border has at least 8 mm between its two sides and at least 2.5 kV insulation; areas marked on both faces"
+verify = "analysis"
+status = "open"
+
+[[req]]
+id = "PRE-1"
+text = "The plus relay closes only when the vehicle side has at least 90 % of the pack voltage, measured, with every tolerance (EV.5.6.1, EV.5.6.2); nominal 94 %"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "PRE-2"
+text = "If the voltage is not reached in 5.5 s (4.6 to 6.4 s) everything opens and stays open until the shutdown circuit has been cycled"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "PRE-3"
+text = "Precharge by a mechanical relay with proven DC breaking (5 A at 110 V DC), coil current from the shutdown circuit, no PTC (EV.5.6.4, EV.5.6.5)"
+verify = "analysis"
+status = "open"
+
+[[req]]
+id = "DIS-1"
+text = "Discharge through a normally closed relay without a fuse, active whenever the shutdown circuit is open: at most 60 V after 5 s with 5 and 20 mF (EV.5.6.3, EV.8.2.2)"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "OFF-1"
+text = "Both isolation relays open within 50 ms after the shutdown circuit opens (250 ms allowed, EV.5.4.5)"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "IND-1"
+text = "High Voltage Present light on at 60 V or more, off below 50 V, powered by the vehicle side alone, no software (EV.5.7)"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "RTM-1"
+text = "Ready to Move light 1 Hz +-25 %, 50 % duty at 60 V or more, off below 50 V, steady during the lamp check; hardware only, two lamps of up to 0.5 A on separate switches (EV.6.2, EV.6.3)"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "SEV-1"
+text = "CAN to the Sevcon isolated, 250 kbit/s, terminator selectable; the bus cannot lock up"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "SEV-2"
+text = "Key contact and 0-5 V throttle at battery minus; the key opens with the plus relay, a lost throttle signal or supply gives 0 V"
+verify = "test"
+status = "open"
+
+[[req]]
+id = "FUS-1"
+text = "Every high voltage entry has a fuse rated 1000 V DC and 50 kA on the board, except the discharge path, where the rules forbid one"
+verify = "analysis"
+status = "open"

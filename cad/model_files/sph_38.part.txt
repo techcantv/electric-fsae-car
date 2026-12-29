@@ -1,0 +1,12 @@
+partdown 3
+part "Spherical bearing 3/8" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#9aa1a8"
+  bought
+  designation "Aurora 3071-6 spherical bearing, 2 spacers 3/8 x 6.7 mm"
+  sketch half on xz { r = polygon([[4.76 mm, -5.15 mm], [7.4 mm, -5.15 mm], [10.2 mm, -3.95 mm], [10.2 mm, 3.95 mm], [7.4 mm, 5.15 mm], [4.76 mm, 5.15 mm]]) }
+  bearing = revolve(half, axis: y)
+  sketch sp on xz { s = polygon([[4.76 mm, 5.15 mm], [7.2 mm, 5.15 mm], [7.2 mm, 11.9 mm], [4.76 mm, 11.9 mm]]) + polygon([[4.76 mm, -5.15 mm], [7.2 mm, -5.15 mm], [7.2 mm, -11.9 mm], [4.76 mm, -11.9 mm]]) }
+  spacers = revolve(sp, axis: y)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

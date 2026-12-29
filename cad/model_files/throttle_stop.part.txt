@@ -1,0 +1,17 @@
+partdown 3
+part "Throttle anchors and stop" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then bend then weld as "Laser cut 4130, 3.2 mm"
+  sketch tab_a_plan on xy(155.376 mm) { o = rect(6 mm, 8 mm, center: [-94.7 mm, -268 mm]) }
+  tab_a = extrude(tab_a_plan, 32 mm)
+  sketch tab_b_plan on xy(155.376 mm) { o = rect(6 mm, 8 mm, center: [-32.7 mm, -268 mm]) }
+  tab_b = extrude(tab_b_plan, 32 mm)
+  sketch foot_plan on xy(155.376 mm) { o = rect(72 mm, 22 mm, center: [-63.7 mm, -261 mm]) }
+  foot = extrude(foot_plan, 3.2 mm)
+  sketch stop_plan on xy(155.376 mm) { o = rect(14 mm, 9 mm, center: [-63.7 mm, -433.5 mm]) }
+  stop = extrude(stop_plan, 96 mm)
+  sketch stop_foot_plan on xy(155.376 mm) { o = rect(44 mm, 15 mm, center: [-63.7 mm, -436.5 mm]) }
+  stop_foot = extrude(stop_foot_plan, 3.2 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

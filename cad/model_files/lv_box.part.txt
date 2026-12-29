@@ -1,0 +1,17 @@
+partdown 3
+part "Low voltage box" {
+  material "5052-H32"
+  color "#d2d7db"
+  made by laser then bend
+  mass 1400 g
+  designation "One box for the shutdown board and the vehicle controller, both 120 x 100 mm, standing back to back"
+  sketch case_plan on xy(426 mm) { o = rect(133 mm, 68 mm, center: [1.5 mm, 1413 mm], corner: 6 mm) }
+  case = extrude(case_plan, 134 mm)
+  sketch feet_a_plan on xy(411.2 mm) { o = rect(14 mm, 58 mm, center: [-53 mm, 1413 mm]) }
+  feet_a = extrude(feet_a_plan, 14.8 mm)
+  sketch feet_b_plan on xy(411.2 mm) { o = rect(14 mm, 58 mm, center: [57 mm, 1413 mm]) }
+  feet_b = extrude(feet_b_plan, 14.8 mm)
+  sketch conn_plan on xy(560 mm) { o = rect(104 mm, 54 mm, center: [2 mm, 1413 mm], corner: 3 mm) }
+  conn = extrude(conn_plan, 10 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

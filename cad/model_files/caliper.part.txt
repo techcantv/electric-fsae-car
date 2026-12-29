@@ -1,0 +1,23 @@
+partdown 3
+part "Brake caliper" {
+  material "6061-T6"
+  color "#b3131f"
+  bought
+  mass 420 g
+  designation "Wilwood PS-1, 120-8373/8374 front, 120-5453/5456 rear"
+  // two halves around the disc, drawn at +Y
+  sketch side on yz(-22.9 mm) { c = polygon([[69 mm, -40 mm], [84 mm, -46 mm], [118 mm, -46 mm], [136 mm, -28 mm], [136 mm, 28 mm], [118 mm, 46 mm], [84 mm, 46 mm], [69 mm, 40 mm]], corner: 7 mm) }
+  body = extrude(side, 66.8 mm)
+  // slot for the disc and the pads
+  sketch gap_plan on yz(21 mm) { g = rect(80 mm, 120 mm, center: [80 mm, 0]) }
+  disc_gap = cut(gap_plan, depth: 14.5 mm)
+  // recess where the mounting lug of the upright sits
+  sketch seat_plan on yz(-6.5 mm) { g = rect(62 mm, 94 mm, center: [69 mm, 0]) }
+  seat = cut(seat_plan, depth: 30 mm)
+  sketch piston_plan on yz(43.9 mm) { p = circle(d: 34 mm, center: [101 mm, 0]) }
+  piston_boss = extrude(piston_plan, 0.8 mm)
+  sketch relief_plan on yz(60 mm) { g = rect(24 mm, 120 mm, center: [70 mm, 0]) }
+  spoke_relief = cut(relief_plan, depth: 38 mm)
+  bolts = hole(yz(60 mm), at: [[83.3 mm, -31.75 mm], [83.3 mm, 31.75 mm]], d: 8.1 mm, depth: 90 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

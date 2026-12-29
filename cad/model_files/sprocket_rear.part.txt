@@ -1,0 +1,11 @@
+partdown 3
+part "Rear sprocket" {
+  material "7075-T6"
+  color "#c9a227"
+  bought
+  designation "530 sprocket, 54 teeth, aluminium, drilled to suit the differential flange"
+  sketch s on yz(57.4 mm) { o = move(gear(54, module: 5.056 mm) - circle(d: 104 mm) - spin(circle(d: 34 mm, center: [92 mm, 0]), count: 9) - spin(circle(d: 9.6 mm, center: [60 mm, 0]), count: 6), by: [1600 mm, 275 mm]) }
+  plate = extrude(s, 7.2 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame spin = place(origin: [0, 1600 mm, 275 mm], z: [1, 0, 0], x: [0, 1, 0])
+}

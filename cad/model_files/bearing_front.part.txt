@@ -1,0 +1,12 @@
+partdown 3
+part "Front wheel bearings" {
+  material "bearing steel" (density: 7850 kg/m3)
+  color "#b5bac0"
+  bought
+  designation "2 x Timken 08125 / 08231, in the hub kit"
+  sketch half on xy { a = polygon([[-14.1 mm, 29.369 mm], [-3.384 mm, 29.369 mm], [0.584 mm, 24.241 mm], [0.584 mm, 15.875 mm], [-12.4 mm, 15.875 mm], [-14.1 mm, 21.947 mm]]) }
+  outer_row = revolve(half, axis: x)
+  sketch half2 on xy { b = polygon([[-17.1 mm, 29.369 mm], [-27.816 mm, 29.369 mm], [-31.784 mm, 24.241 mm], [-31.784 mm, 15.875 mm], [-18.8 mm, 15.875 mm], [-17.1 mm, 21.947 mm]]) }
+  inner_row = revolve(half2, axis: x)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

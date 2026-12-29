@@ -1,0 +1,14 @@
+partdown 3
+part "Bulkhead bolt 5/16" {
+  material "alloy steel" (density: 7850 kg/m3)
+  color "#b9b08a"
+  bought
+  designation "AN5 bolt, 27 mm grip, MS21042-5 lock nut"
+  sketch h on xy { o = ngon(6, across: 12.7 mm) }
+  head = extrude(h, 5 mm)
+  sketch s on xy { o = circle(d: 7.94 mm) }
+  shank = extrude(s, 38 mm, down: true)
+  sketch n on xy(-27 mm) { o = ngon(6, across: 12.7 mm) }
+  nut = extrude(n, 7 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

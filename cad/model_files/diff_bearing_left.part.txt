@@ -1,0 +1,10 @@
+partdown 3
+part "Differential bearing left" {
+  material "bearing steel" (density: 5500 kg/m3)
+  color "#b5bac0"
+  bought
+  designation "6010-2RS bearing 50 x 80 x 16"
+  sketch r on yz(92 mm) { o = circle(d: 80 mm, center: [1600 mm, 275 mm]) - circle(d: 50 mm, center: [1600 mm, 275 mm]) }
+  ring = extrude(r, 16 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

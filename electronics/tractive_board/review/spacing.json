@@ -1,0 +1,225 @@
+{
+ "board": "tractive_board.kicad_pcb",
+ "smallest_mm": 5.229,
+ "under_limit": 0,
+ "limit_mm": 5.0,
+ "edge_mm": 1.0,
+ "pairs": [
+  {
+   "a": "PACK side",
+   "b": "12 V side",
+   "mm": 5.229,
+   "limit": 5.0,
+   "at": [
+    [
+     9.92,
+     12.58
+    ],
+    [
+     7.02,
+     8.23
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 5.229,
+    "In1.Cu": 7.25,
+    "In2.Cu": 7.25,
+    "B.Cu": 5.229
+   },
+   "ok": true
+  },
+  {
+   "a": "VEHICLE side",
+   "b": "12 V side",
+   "mm": 5.229,
+   "limit": 5.0,
+   "at": [
+    [
+     110.08,
+     12.58
+    ],
+    [
+     112.98,
+     8.23
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 5.229,
+    "In1.Cu": 7.25,
+    "In2.Cu": 7.25,
+    "B.Cu": 5.229
+   },
+   "ok": true
+  },
+  {
+   "a": "PACK side",
+   "b": "VEHICLE side",
+   "mm": 5.5,
+   "limit": 5.0,
+   "at": [
+    [
+     47.25,
+     16.13
+    ],
+    [
+     52.75,
+     16.13
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 5.5,
+    "In1.Cu": 5.5,
+    "In2.Cu": 5.5,
+    "B.Cu": 5.5
+   },
+   "ok": true
+  },
+  {
+   "a": "X_MID (link between K1's poles)",
+   "b": "12 V side",
+   "mm": 14.6,
+   "limit": 5.0,
+   "at": [
+    [
+     53.81,
+     45.5
+    ],
+    [
+     53.81,
+     60.1
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 14.6,
+    "In1.Cu": 14.6,
+    "In2.Cu": 14.6,
+    "B.Cu": 14.6
+   },
+   "ok": true
+  },
+  {
+   "a": "PACK side",
+   "b": "X_MID (link between K1's poles)",
+   "mm": 2.699,
+   "limit": null,
+   "at": [
+    [
+     44.83,
+     47.92
+    ],
+    [
+     45.87,
+     45.43
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 2.699,
+    "In1.Cu": 2.699,
+    "In2.Cu": 2.699,
+    "B.Cu": 2.699
+   },
+   "ok": true
+  },
+  {
+   "a": "X_MID (link between K1's poles)",
+   "b": "VEHICLE side",
+   "mm": 2.699,
+   "limit": null,
+   "at": [
+    [
+     54.13,
+     43.57
+    ],
+    [
+     55.17,
+     41.08
+    ]
+   ],
+   "same_layer": {
+    "F.Cu": 2.699,
+    "In1.Cu": 2.699,
+    "In2.Cu": 2.699,
+    "B.Cu": 2.699
+   },
+   "ok": true
+  },
+  {
+   "a": "PACK side",
+   "b": "VEHICLE side by way of X_MID",
+   "mm": 5.398,
+   "limit": 5.0,
+   "at": null,
+   "same_layer": {},
+   "ok": true
+  }
+ ],
+ "counts": {
+  "tracks": 2084,
+  "vias": 461,
+  "pads": 926,
+  "zones": 32
+ },
+ "loose": [
+  "U132.1: 12 V side",
+  "U132.4: 12 V side",
+  "U132.11: 12 V side",
+  "U132.14: 12 V side",
+  "U131.1: 12 V side",
+  "U131.4: 12 V side",
+  "U131.11: 12 V side",
+  "U131.14: 12 V side",
+  "U8.3: 12 V side",
+  "U15.1: 12 V side",
+  "U15.4: 12 V side",
+  "U15.11: 12 V side",
+  "U15.14: 12 V side",
+  "U16.1: 12 V side",
+  "U16.4: 12 V side",
+  "U16.11: 12 V side",
+  "U16.14: 12 V side",
+  "FID2.: 12 V side",
+  "FID1.: 12 V side",
+  "J5.2: PACK side",
+  "J5.3: PACK side",
+  "U11.3: 12 V side",
+  "U9.14: 12 V side",
+  "K2.14: VEHICLE side",
+  "K2.24: VEHICLE side",
+  "FID3.: 12 V side",
+  "U14.1: 12 V side",
+  "U14.2: 12 V side",
+  "U14.4: 12 V side",
+  "U14.5: 12 V side",
+  "U14.6: 12 V side",
+  "U14.7: 12 V side",
+  "U14.13: 12 V side",
+  "U14.14: 12 V side",
+  "U14.15: 12 V side",
+  "D152.2: 12 V side",
+  "D151.2: 12 V side",
+  "D9.2: 12 V side",
+  "U100.3: VEHICLE side",
+  "U5.4: PACK side",
+  "U5.14: 12 V side",
+  "U154.5: 12 V side",
+  "U6.4: VEHICLE side",
+  "U6.14: 12 V side",
+  "FID4.: 12 V side",
+  "U151.8: 12 V side",
+  "U151.11: 12 V side",
+  "U120.3: VEHICLE side",
+  "U153.4: 12 V side",
+  "U153.6: 12 V side",
+  "U153.7: 12 V side",
+  "U153.14: VEHICLE side",
+  "U130.1: 12 V side",
+  "U130.2: 12 V side",
+  "U130.4: 12 V side",
+  "U130.5: 12 V side",
+  "U130.6: 12 V side",
+  "U130.7: 12 V side",
+  "U130.13: 12 V side",
+  "U130.14: 12 V side",
+  "U130.15: 12 V side"
+ ]
+}

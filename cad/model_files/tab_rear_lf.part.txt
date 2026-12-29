@@ -1,0 +1,29 @@
+partdown 3
+part "Bracket rear lf" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 3.2 mm"
+  // plate 1 of the double-shear bracket
+  sketch plate0_plan on xy(-10.4 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [28.633 mm, -37.584 mm]], width: 26 mm) }
+  plate0 = extrude(plate0_plan, 3.2 mm)
+  // plate 2 of the double-shear bracket
+  sketch plate1_plan on xy(7.2 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [29.296 mm, -37.574 mm]], width: 26 mm) }
+  plate1 = extrude(plate1_plan, 3.2 mm)
+  // clears mhbs_low2_l
+  cope_mhbs_low2_l = cut(along: [[49.944 mm, -53.665 mm, -252.837 mm], [35.616 mm, -37.415 mm, -7.161 mm]], d: 25.95 mm)
+  // clears side_r_diag_l
+  cope_side_r_diag_l = cut(along: [[71.218 mm, 228.703 mm, -329.603 mm], [35.59 mm, -38.116 mm, -7.389 mm]], d: 25.95 mm)
+  // clears vert_r1_l
+  cope_vert_r1_l = cut(along: [[35.794 mm, -38.473 mm, -8.117 mm], [-0.666 mm, 263.012 mm, -20.167 mm]], d: 25.95 mm)
+  // clears cross_r1b
+  cope_cross_r1b = cut(along: [[34.739 mm, -37.494 mm, -8.509 mm], [452.135 mm, -31.371 mm, 148.522 mm]], d: 25.95 mm)
+  // clears floor_x6
+  cope_floor_x6 = cut(along: [[602.52 mm, -45.52 mm, -44.37 mm], [34.677 mm, -37.467 mm, -8.093 mm]], d: 25.95 mm)
+  // clears floor_x5_m
+  cope_floor_x5_m = cut(along: [[34.888 mm, -37.492 mm, -8.774 mm], [402.699 mm, -32.096 mm, 279.823 mm]], d: 25.95 mm)
+  // the bolt passes through both plates
+  bolt_hole = hole(xy(40 mm), at: [0, 0], d: 8 mm)
+  // fits the frame tube
+  cope = cut(along: [[35.674 mm, -37.481 mm, -8.157 mm], [-13.613 mm, -38.204 mm, 122.879 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

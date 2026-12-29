@@ -1,0 +1,16 @@
+partdown 3
+part "Emergency stop button" {
+  material "ABS"
+  color "#d4121b"
+  bought
+  designation "Omron A22EM 40 mm push-lock, turn-reset"
+  sketch b on xy { o = circle(d: 30 mm) }
+  barrel = extrude(b, 16 mm)
+  sketch m on xy(16 mm) { o = circle(d: 40 mm) }
+  mushroom = extrude(m, 11 mm)
+  round_off = fillet(edges(mushroom.end, mushroom.sides), 4 mm)
+  sketch y on xy(0.2 mm) { o = circle(d: 62 mm) }
+  plate = extrude(y, 1.5 mm)
+  color plate "#1f55b5"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

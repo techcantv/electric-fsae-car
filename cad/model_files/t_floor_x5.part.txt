@@ -1,0 +1,30 @@
+partdown 3
+part "Tube floor x5" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // floor triangulation
+  pipe = tube(along: [[-221.046 mm, 1460.301 mm, 100 mm], [221.046 mm, 1599.699 mm, 100 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit mhbs_low_R
+  notch_0 = cut(along: [[-320.149 mm, 1145.524 mm, 77.967 mm], [-221.851 mm, 1460.476 mm, 100.033 mm]], d: 25.7 mm)
+  // notch to fit rail_r_L
+  notch_1 = cut(along: [[222 mm, 1459.5 mm, 100 mm], [222 mm, 1810.5 mm, 100 mm]], d: 25.87 mm)
+  // notch to fit rail_r_R
+  notch_2 = cut(along: [[-222 mm, 1459.5 mm, 100 mm], [-222 mm, 1810.5 mm, 100 mm]], d: 26.04 mm)
+  // notch to fit side_r_diag_R
+  notch_3 = cut(along: [[-298.167 mm, 1145.624 mm, 365.317 mm], [-221.909 mm, 1460.376 mm, 99.683 mm]], d: 26.21 mm)
+  // notch to fit vert_r1_R
+  notch_4 = cut(along: [[-221.944 mm, 1460 mm, 99.503 mm], [-256.056 mm, 1460 mm, 400.497 mm]], d: 26.38 mm)
+  // notch to fit rear_v1_L
+  notch_5 = cut(along: [[256.051 mm, 1459.79 mm, 400.451 mm], [221.949 mm, 1600.21 mm, 99.549 mm]], d: 26.55 mm)
+  // notch to fit rear_v2_L
+  notch_6 = cut(along: [[221.973 mm, 1599.686 mm, 99.612 mm], [240.027 mm, 1810.314 mm, 360.388 mm]], d: 26.72 mm)
+  // notch to fit cross_r1b
+  notch_7 = cut(along: [[222.5 mm, 1460 mm, 100 mm], [-222.5 mm, 1460 mm, 100 mm]], d: 26.89 mm)
+  // notch to fit cross_rmb
+  notch_8 = cut(along: [[222.5 mm, 1600 mm, 100 mm], [-222.5 mm, 1600 mm, 100 mm]], d: 27.06 mm)
+  // notch to fit floor_x4
+  notch_9 = cut(along: [[222.452 mm, 1599.786 mm, 100 mm], [-222.452 mm, 1810.214 mm, 100 mm]], d: 27.23 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

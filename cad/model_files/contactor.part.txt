@@ -1,0 +1,16 @@
+partdown 3
+part "Isolation relay" {
+  material "relay" (density: 1900 kg/m3)
+  color "#26292d"
+  bought
+  mass 380 g
+  designation "GIGAVAC GV200 with normally closed auxiliary contact"
+  sketch b on xy { o = rect(62 mm, 80 mm, corner: 6 mm) }
+  base = extrude(b, 6 mm)
+  sketch c on xy(6 mm) { o = circle(d: 58 mm) }
+  can = extrude(c, 56 mm)
+  sketch t on xy(62 mm) { o = circle(d: 16 mm, center: [0, 18 mm]) + circle(d: 16 mm, center: [0, -18 mm]) }
+  studs = extrude(t, 12 mm)
+  color studs "#c77b3a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

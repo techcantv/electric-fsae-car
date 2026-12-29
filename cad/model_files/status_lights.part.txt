@@ -1,0 +1,26 @@
+partdown 3
+part "Status and ready-to-move lights" {
+  material "6061-T6"
+  color "#202327"
+  made by laser
+  mass 300 g
+  designation "Green and red status lamps, two amber marker lamps"
+  sketch bar_plan on xz(-1158 mm) { o = rect(150 mm, 96 mm, center: [0, 1164.125 mm], corner: 6 mm) }
+  plate = extrude(bar_plan, 24 mm)
+  sketch hook_plan on xz(-1158 mm) { o = rect(60 mm, 12 mm, center: [0, 1213.125 mm]) }
+  hook = extrude(hook_plan, 24 mm)
+  sketch gf on plate.front { o = circle(d: 26 mm, center: [-45 mm, 1186.125 mm]) }
+  green = extrude(gf, 7 mm)
+  sketch rf on plate.front { o = circle(d: 26 mm, center: [45 mm, 1186.125 mm]) }
+  red = extrude(rf, 7 mm)
+  sketch af on plate.front { o = slot(from: [-26 mm, 1140.125 mm], to: [26 mm, 1140.125 mm], width: 28 mm) }
+  amber_front = extrude(af, 9 mm)
+  sketch ab on plate.back { o = slot(from: [-26 mm, 1140.125 mm], to: [26 mm, 1140.125 mm], width: 28 mm) }
+  amber_rear = extrude(ab, 9 mm)
+  color green "#1fbf4a"
+  color red "#e0202a"
+  color amber_front "#ffae00"
+  color amber_rear "#ffae00"
+  cope_mh = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.05 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

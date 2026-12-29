@@ -1,0 +1,19 @@
+partdown 3
+part "Battery outlets" {
+  material "PA12"
+  color "#ff7a00"
+  bought
+  designation "Two Amphenol SurLok Plus 10.3 mm receptacles SLPIRCTPSR0 and right-angle plugs SLPPC70BSO0, 300 A, each with an interlock switch"
+  a = tube(along: [[165 mm, 1162 mm, 250 mm], [165 mm, 1196 mm, 250 mm]], d: 34 mm)
+  b = tube(along: [[232 mm, 1162 mm, 250 mm], [232 mm, 1196 mm, 250 mm]], d: 34 mm)
+  sketch fa_plan on xy(228 mm) { o = rect(44 mm, 3 mm, center: [165 mm, 1187.5 mm]) }
+  fa = extrude(fa_plan, 44 mm)
+  sketch fb_plan on xy(228 mm) { o = rect(44 mm, 3 mm, center: [232 mm, 1187.5 mm]) }
+  fb = extrude(fb_plan, 44 mm)
+  // right-angle plugs: the stiff cable leaves straight up
+  sketch pa_plan on xy(230 mm) { o = rect(36 mm, 26 mm, center: [165 mm, 1209 mm], corner: 6 mm) }
+  pa = extrude(pa_plan, 52 mm)
+  sketch pb_plan on xy(230 mm) { o = rect(36 mm, 26 mm, center: [232 mm, 1209 mm], corner: 6 mm) }
+  pb = extrude(pb_plan, 52 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

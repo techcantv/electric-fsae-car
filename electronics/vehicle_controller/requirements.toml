@@ -1,0 +1,74 @@
+# What board V must do. Rules: Formula SAE Rules 2027 V1.0. python3 -m npi.req requirements.toml
+[[req]]
+id = "PWR-1"
+text = "Runs from the car's 12 V battery, 9 to 16 V on +12V, survives a reversed battery and 40 V transients (TVS clamps below 35 V)"
+verify = "test"
+[[req]]
+id = "PWR-2"
+text = "+5V output 4.75 to 5.4 V at 2.5 A for logic and display"
+min = 4.75
+max = 5.4
+unit = "V"
+verify = "test"
+[[req]]
+id = "PWR-3"
+text = "+3V3 output 3.3 V within 2 % at 300 mA"
+min = 3.23
+max = 3.37
+unit = "V"
+verify = "test"
+[[req]]
+id = "PWR-4"
+text = "Pump and fan 10 A each, brake light 1.5 A, buzzer 1 A, two spares 2 A each; every branch behind its own blade fuse (EV.7.6)"
+verify = "test"
+[[req]]
+id = "SAFE-1"
+text = "T.4.2: two accelerator sensors with their own connector, supply and converter; more than 10 % apart, open or shorted for more than 100 ms: motor power off"
+verify = "test"
+[[req]]
+id = "SAFE-2"
+text = "T.4.3: brake sensor fault for more than 100 ms: motor power off; J5 can be unplugged without touching board S"
+verify = "test"
+[[req]]
+id = "SAFE-3"
+text = "EV.4.7: brake on and accelerator above 25 %: motor power off at once until the accelerator is below 5 %"
+verify = "test"
+[[req]]
+id = "SAFE-4"
+text = "EV.10.6: ready to drive only with high voltage on, brake held and start button pressed; again after every shutdown"
+verify = "test"
+[[req]]
+id = "SAFE-5"
+text = "EV.10.7: sound once for 1 to 3 s"
+min = 1.0
+max = 3.0
+unit = "s"
+verify = "test"
+[[req]]
+id = "SAFE-6"
+text = "EV.3.1.1, EV.3.1.3, EV.3.3.3: torque is only ever reduced; never backwards, never regenerating"
+verify = "analysis"
+[[req]]
+id = "SAFE-7"
+text = "Brake light comes on from the brake pressure (5 to 13 bar) with the controller chip dead"
+verify = "test"
+[[req]]
+id = "SAFE-8"
+text = "Lost messages, a hung program or a stopped clock: no torque request, key relay open, every switch off within 25 ms (watchdog), 100 ms (motor controller silent) or 250 ms (battery silent)"
+verify = "test"
+[[req]]
+id = "IO-1"
+text = "CAN 1 at 250 kbit/s to the battery management and charger, CAN 2 to the motor controller through board T; 120 ohm on each, can be cut"
+verify = "test"
+[[req]]
+id = "IO-2"
+text = "Four wheel speeds, two water temperatures, ten status lines, start button with lamp"
+verify = "test"
+[[req]]
+id = "IO-3"
+text = "microSD log, USB-C service port, serial display with 5 V, LED bar, SWD"
+verify = "test"
+[[req]]
+id = "MECH-1"
+text = "120 x 100 mm, four M4 holes, locking connectors that cannot be plugged into each other's place"
+verify = "inspection"

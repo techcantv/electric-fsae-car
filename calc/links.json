@@ -1,0 +1,110 @@
+{
+ "F_UF": [
+  755.0299234737813,
+  -2364.2507237951877,
+  "backwards into a stop 1 g FL",
+  "braking 1.6 g FL"
+ ],
+ "F_UR": [
+  2695.8935625570575,
+  -730.3956887822396,
+  "corner 1.2 + brake 1.2 g FL",
+  "backwards into a stop 1 g FL"
+ ],
+ "F_TIE": [
+  1057.8184773455912,
+  -188.76661482942933,
+  "corner 1.2 + brake 1.2 g FL",
+  "backwards into a stop 1 g FL"
+ ],
+ "F_LB_xyz": [
+  6182.786542117845,
+  0,
+  "corner 1.2 + brake 1.2 g FL",
+  ""
+ ],
+ "F_ROD": [
+  0,
+  -3330.418533182924,
+  "",
+  "bump 3.5 g, all wheels FL"
+ ],
+ "F_LR_xyz": [
+  7600.538346244004,
+  0,
+  "corner 1.2 + brake 1.2 g FL",
+  ""
+ ],
+ "F_LF_xyz": [
+  6353.444963775562,
+  0,
+  "braking 1.6 g FL",
+  ""
+ ],
+ "F_DAMPER": [
+  0,
+  -3234.5469644310274,
+  "",
+  "bump 3.5 g, all wheels FL"
+ ],
+ "F_RP_xyz": [
+  3279.0025973203224,
+  0,
+  "bump 3.5 g, all wheels FL",
+  ""
+ ],
+ "R_UF": [
+  902.4021823020267,
+  -953.0612495497788,
+  "backwards into a stop 1 g RL",
+  "corner 1.2 + brake 1.2 g RL"
+ ],
+ "R_UR": [
+  2036.386607937215,
+  -974.8239969081354,
+  "corner 1.4 + drive 0.5 g RL",
+  "backwards into a stop 1 g RL"
+ ],
+ "R_TIE": [
+  451.1935401957968,
+  -231.0875505658259,
+  "corner 1.4 + drive 0.5 g RL",
+  "corner 1.2 + brake 1.2 g RL"
+ ],
+ "R_LB_xyz": [
+  5476.1081747479175,
+  0,
+  "cornering 1.7 g RL",
+  ""
+ ],
+ "R_ROD": [
+  0,
+  -4272.97226240742,
+  "",
+  "bump 3.5 g, all wheels RL"
+ ],
+ "R_LR_xyz": [
+  3415.313125674136,
+  0,
+  "bump 3.5 g, all wheels RL",
+  ""
+ ],
+ "R_LF_xyz": [
+  3837.6723449888855,
+  0,
+  "corner 1.4 + drive 0.5 g RL",
+  ""
+ ],
+ "R_DAMPER": [
+  0,
+  -3994.9969649862164,
+  "",
+  "bump 3.5 g, all wheels RL"
+ ],
+ "R_RP_xyz": [
+  3363.2698771127816,
+  0,
+  "bump 3.5 g, all wheels RL",
+  ""
+ ]
+}

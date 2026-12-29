@@ -1,0 +1,19 @@
+partdown 3
+part "Master switch panel" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by laser
+  designation "Two Hella 002843011 master switches, HV+ HV- GND test jacks"
+  sketch p on yz(-299.6 mm) { o = polygon([[1166 mm, 560 mm], [1256 mm, 560 mm], [1256 mm, 764 mm], [1166 mm, 764 mm]], corner: 10 mm) }
+  plate = extrude(p, 3 mm)
+  sketch a on plate.left { o = circle(d: 54 mm, center: [-1212 mm, 652 mm]) }
+  lv_disc = extrude(a, 1.5 mm)
+  sketch b on plate.left { o = circle(d: 54 mm, center: [-1212 mm, 592 mm]) }
+  ts_disc = extrude(b, 1.5 mm)
+  sketch k on yz(-300 mm) { o = rect(44 mm, 9 mm, center: [1212 mm, 652 mm], corner: 3 mm) + rect(44 mm, 9 mm, center: [1212 mm, 592 mm], corner: 3 mm) }
+  keys = extrude(k, 24 mm, down: true)
+  color lv_disc "#e0202a"
+  color ts_disc "#ff7a00"
+  color keys "#d4121b"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

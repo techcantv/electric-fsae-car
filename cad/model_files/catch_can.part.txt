@@ -1,0 +1,12 @@
+partdown 3
+part "Coolant catch can" {
+  material "6061-T6"
+  color "#c3c8cd"
+  bought
+  designation "Catch can 0.9 L or more, vent hose to the bottom of the frame"
+  can = tube(along: [[-205 mm, 1470 mm, 452 mm], [-205 mm, 1470 mm, 602 mm]], d: 76 mm)
+  sketch strap_plan on xy(430 mm) { o = rect(18 mm, 36 mm, center: [-205 mm, 1458 mm]) }
+  strap = extrude(strap_plan, 22 mm)
+  cope_t = cut(along: [[256 mm, 1460 mm, 400 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

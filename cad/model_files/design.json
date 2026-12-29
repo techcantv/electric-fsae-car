@@ -1,0 +1,4 @@
+{"v":1,"createdOnFiles":{"v":1,"at":"2026-12-28T16:20:00Z"},"title":"Formula SAE car","units":"engineering","couldInjure":true,"risks":["weight","injury"],"suggest":[
+ {"title":"Build it","about":"Weld the frame, then fit the parts"},
+ {"title":"Explore steering","about":"Wheel angle and turning circle"},
+ {"title":"Compare gearing","about":"Launch against top speed"}],"safetyCheck":{"risks":["weight","injury"],"outcome":"done","at":"2026-12-28T20:10:28.097Z"}}

@@ -1,0 +1,16 @@
+partdown 3
+part "Jacking bar" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#ff7a00"
+  made by saw then weld
+  designation "4130 tube 1.000 x 0.065 in, painted orange"
+  bar = tube(along: [[-155 mm, 1854 mm, 100 mm], [155 mm, 1854 mm, 100 mm]], d: 25.4 mm, wall: 1.65 mm)
+  sketch a on yz(-150 mm) { o = slot(from: [1810 mm, 100 mm], to: [1854 mm, 100 mm], width: 30 mm) }
+  arm_a = extrude(a, 4.8 mm)
+  sketch b on yz(145.2 mm) { o = slot(from: [1810 mm, 100 mm], to: [1854 mm, 100 mm], width: 30 mm) }
+  arm_b = extrude(b, 4.8 mm)
+  hollow = cut(along: [[-160 mm, 1854 mm, 100 mm], [160 mm, 1854 mm, 100 mm]], d: 22 mm)
+  cope_t = cut(along: [[222 mm, 1810 mm, 100 mm], [-222 mm, 1810 mm, 100 mm]], d: 25.6 mm)
+  cope_u = cut(along: [[-222 mm, 1810 mm, 100 mm], [240 mm, 1810 mm, 360 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

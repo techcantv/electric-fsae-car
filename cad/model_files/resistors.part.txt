@@ -1,0 +1,14 @@
+partdown 3
+part "Precharge and discharge resistors" {
+  material "6061-T6"
+  color "#b08d3a"
+  bought
+  designation "47 ohm 100 W precharge and 330 ohm 100 W discharge resistor, TE HSC100, on an insulated plate"
+  sketch r1_plan on xy(190 mm) { o = rect(40 mm, 52 mm, center: [-60 mm, 1078 mm], corner: 3 mm) }
+  r1 = extrude(r1_plan, 24 mm)
+  sketch r2_plan on xy(190 mm) { o = rect(40 mm, 52 mm, center: [60 mm, 1078 mm], corner: 3 mm) }
+  r2 = extrude(r2_plan, 24 mm)
+  sketch plate_plan on xy(186 mm) { o = rect(176 mm, 60 mm, center: [0, 1078 mm], corner: 3 mm) }
+  plate = extrude(plate_plan, 4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

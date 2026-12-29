@@ -1,0 +1,100 @@
+{
+ "title": "Front upright",
+ "format": "5.160",
+ "target": 2,
+ "body": "upright_front_l",
+ "inputs": [],
+ "partMaterial": "7075-T6",
+ "madeFor": {
+  "loads": "source=d1st93212166136261;axis=z;parts=04cc8,1,0 0e734,4,0 0ohjz,1,0 0pd2c,2,1 154gh,2,0 194xj,1,0 1lqch,2,0 1pfnq,1,0 29d8r,1,0 2brj4,1,0 2c79n,1,0 2c9rm,1,0 2cxaa,2,0 2d6a8,1,0 2exv5,1,0 2xjr6,2,0 33i8q,2,0 3awcp,1,0 3cqma,4,1 3vmgz,1,0 3xlo1,1,0 3xylz,2,0 4kb7k,4,0 4ogbp,4,1 4r43o,2,0 4zuvz,1,0 5613e,2,0 5dg2y,1,0 5eczf,1,0 5gjkq,1,0 5rgak,1,0 5sljz,1,0 5zqzx,1,0 6uh0x,1,0 6yjon,1,0 6z4cd,2,0 7g02g,1,0 7hf1q,2,0 7n3ye,1,0 7xmhv,2,0 8c6ls,1,0 8lw59,1,0 8nox5,2,0 8rcy7,2,0 8uwoj,2,0 91u6f,2,0 93nk2,1,0 944ol,1,0 9a93x,1,0 9v0yo,2,0 9wtg7,1,0 9z53s,1,0 9zqhe,2,0 a5v8w,2,0 al1va,4,0 b6s6i,1,0 bg6mn,1,0 danvl,1,0 dhrap,1,0 djv3y,2,0 dn0lp,2,0 dwt7t,1,0 eqj8x,1,0 ev25o,1,0 f0qzb,1,0 f7t4g,2,0 f8fht,1,0 fdl1j,2,0 fkjxm,8,0 fyvaa,1,0 g6yl5,2,0 g91i7,1,0 gefmq,18,0 ghcer,2,0 gjnd7,2,0 gkhcv,4,0 h02f4,1,0 h27nr,2,1 h34ho,1,0 h5dis,2,0 iaju6,1,0 id4jv,4,0 ikenw,1,0 iqfqm,2,1 iw8oc,1,0 iz98m,1,0 j2cmf,8,2 jcxed,1,0 jmn69,4,0 jmvxd,2,1 jolqu,32,2 jvv69,2,0 kfey7,1,0 l2dan,2,0 l4mcf,1,0 lb1p9,1,0 lhjos,2,0 lxz29,1,0 m3xk6,2,0 mah08,1,0 mfx1l,1,0 mmtio,1,0 mqyj3,4,1 nbvqg,1,0 nd7tf,1,0 nftpb,1,0 njqpa,1,0 ns4ga,1,0 o0h3p,2,0 o5m9x,1,0 ot4x1,2,0 pd4gl,1,0 pdhrh,1,0 pr3yx,1,0 pt6ir,1,0 ptyi3,2,0 qbc93,1,0 qelyr,1,0 qhjqt,2,0 qydsw,2,0 r084o,2,0 r0ufn,1,0 r9pga,2,0 rfz6d,3,0 rkfw3,1,0 rlkub,1,0 rro9g,1,0 ryxuy,1,0 sma2i,2,0 spix8,2,0 sykml,1,0 t05f9,1,0 t6zno,1,0 tcgj7,1,0 tetp1,1,0 tkqhw,1,0 tmako,1,0 tno38,1,0 tox6r,1,0 tp907,8,2 tq41s,1,0 tsgrm,2,0 tty5i,16,1 txfns,2,0 u1l37,1,0 u5iz7,1,0 u7jd2,2,0 uefep,2,0 ulvr0,1,0 uojy0,4,0 uonbt,1,0 utdc9,2,0 uumg9,1,0 v3weq,1,0 v9m23,1,0 vlobb,2,0 vpu2m,2,0 vref1,1,0 vz3gq,4,1 w15ie,1,0 w3ryk,1,0 w5ipx,1,0 wvnjw,1,0 wwgz4,1,0 x1n5f,1,0 x7wfd,1,0 xc5mn,2,0 xogg9,1,0 xrm5c,1,0 y2u18,1,0 y97tx,1,0 yecl9,1,0 yg213,1,0 yvvwt,2,0 yw14c,4,1 yzhoc,2,0 z5ukr,1,0 z81bs,1,0 z8zzb,1,0 zik7g,1,0 zkovy,1,0 zobfe,1,0 zy6ud,2,0;0pd2c:contact=559,608.4,568.2,600.6 -93.9,95,-29.4,29.4 121,397,230.7,289.3;3cqma:contact=559,608.4,606.8,608.4 -93.9,95,88.9,95 121,397,230,290;4ogbp:contact=559,608.4,570.5,585.5 -93.9,95,-87.5,-72.5 121,397,172,220;h27nr:contact=559,608.4,559,608.4 -93.9,95,-58.6,58.7 121,397,201.3,318.7;iqfqm:contact=559,608.4,559,597.1 -93.9,95,-93.9,95 121,397,130.5,179;j2cmf:contact=559,608.4,563.8,571.8,584.2,592.2 -93.9,95,-20.2,-0.2,0.2,20.2 121,397,131.1,363.1,154.9,386.9;jmvxd:contact=559,608.4,559,589.1 -93.9,95,-93.9,95 121,397,337.6,383.7;jolqu:contact=559,608.4,559,559,564.3,589.8 -93.9,95,-91.6,-10.6,-66.6,2.8 121,397,154.8,189.1,203.7,216.7;mqyj3:contact=559,608.4,559,608.4 -93.9,95,-93.9,95 121,397,121,397;tp907:contact=559,608.4,565.5,573.5,582.5,590.5 -93.9,95,-18.5,1.5,-1.5,18.5 121,397,121,342,176,397;tty5i:contact=559,608.4,559,559.6 -93.9,95,-24.1,18.1 121,397,159.8,180.2;vz3gq:contact=559,608.4,559,608.4 -93.9,95,-93.9,95 121,397,121,397;yw14c:contact=559,608.4,577.1,608.4 -93.9,95,69,95 121,397,214,306;mqyj3:material=6061-T6;vz3gq:material=rubber;h27nr:material=4340 steel;0pd2c:material=bearing steel;jmvxd:layout=153000,431.8,0,-25.3,360.7,49.4,188.9,276;iqfqm:layout=173000,422.6,0,-28.4,154.8,49.4,188.9,276;tp907:layout=8570,990.3,0,800,259,49.4,188.9,276;4ogbp:layout=2880,1053.6,0,804,182,49.4,188.9,276;mqyj3:layout=484000,997,0,800,260,49.4,188.9,276;vz3gq:layout=1080000,997,0,800,260,49.4,188.9,276;yw14c:layout=24900,923.9,0,800,260,49.4,188.9,276;#=1ss6fgp",
+  "touches": "0=1;0:mqyj3=1;0:vz3gq=1;0:h27nr=1;0:0pd2c=1;1=1;1:mqyj3=1;1:vz3gq=1;1:h27nr=1;1:0pd2c=1;2=1;2:tp907=1;2:mqyj3=1;2:vz3gq=1;3=1;3:jmvxd=1;3:tp907=1;3:mqyj3=1;3:vz3gq=1;4=1;4:iqfqm=1;4:tp907=1;4:mqyj3=1;4:vz3gq=1;5=1;5:tp907=1;5:mqyj3=1;5:vz3gq=1;6=1;6:4ogbp=1;6:mqyj3=1;6:vz3gq=1;7=1;7:4ogbp=1;7:mqyj3=1;7:vz3gq=1;8=1;8:mqyj3=1;8:vz3gq=1;8:yw14c=1;9=1;9:mqyj3=1;9:vz3gq=1;9:yw14c=1",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=d1st93212166136261;axis=z;solid=1207928227;strength=1972152198;up=[0,0,1];asked=1982261501;seconds=4"
+ },
+ "partBox": [
+  [559,-94,121],
+  [608.4,95,397]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Bearing outside",
+   "faces": [
+    "cup_out hole [-1,0,0] from [585.9,-29.37,230.63] to [597.4,29.37,289.37] 0t7z-lpm3-61-@k0j0"
+   ]
+  },
+  {
+   "name": "Bearing inside",
+   "faces": [
+    "cup_in hole [-1,0,0] from [571.4,-29.37,230.63] to [582.9,29.37,289.37] 0t7z-lpm3-61-@vg5b"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Upper joint top",
+   "faces": [
+    "up_bolt hole [0,0,-1] from [569.2,5.2,387] to [578.8,14.8,397] 0t7z-bt4j-314-bwj7-@acsy"
+   ],
+   "force": ["-505 N","738 N","-66 N"],
+   "supports": false
+  },
+  {
+   "name": "Upper joint bottom",
+   "faces": [
+    "up_bolt hole [0,0,-1] from [569.2,5.2,353] to [578.8,14.8,363] 0t7z-m3x4-314-bwj7-@acsy"
+   ],
+   "force": ["-505 N","738 N","-66 N"],
+   "supports": false
+  },
+  {
+   "name": "Lower joint top",
+   "faces": [
+    "low_bolt hole [0,0,-1] from [577.2,-14.8,155] to [586.8,-5.2,165] 0t7z-bt4j-314-qw8c-@nsv1"
+   ],
+   "force": ["2159 N","-1903 N","-888 N"],
+   "supports": false
+  },
+  {
+   "name": "Lower joint bottom",
+   "faces": [
+    "low_bolt hole [0,0,-1] from [577.2,-14.8,121] to [586.8,-5.2,131] 0t7z-m3x4-314-qw8c-@nsv1"
+   ],
+   "force": ["2159 N","-1903 N","-888 N"],
+   "supports": false
+  },
+  {
+   "name": "Tie rod top",
+   "faces": [
+    "to_bolt hole [0,0,-1] from [574,-84,203.6] to [582,-76,213] 0t7z-bt4j-314-9abo-@q9w6"
+   ],
+   "force": ["-514 N","25 N","-17 N"],
+   "supports": false
+  },
+  {
+   "name": "Tie rod bottom",
+   "faces": [
+    "to_bolt hole [0,0,-1] from [574,-84,181] to [582,-76,190.4] 0t7z-m3x4-314-9abo-@q9w6"
+   ],
+   "force": ["-514 N","25 N","-17 N"],
+   "supports": false
+  },
+  {
+   "name": "Caliper bolt top",
+   "faces": [
+    "caliper_holes hole [-1,0,0] from [579.7,79.1,287.55] to [592.7,87.5,295.95] 0t7z-bt4j-314-7rnq-@6f3u"
+   ],
+   "force": [0,"-1681 N","2917 N"],
+   "supports": false
+  },
+  {
+   "name": "Caliper bolt low",
+   "faces": [
+    "caliper_holes hole [-1,0,0] from [579.7,79.1,224.05] to [592.7,87.5,232.45] 0t7z-m3x4-314-twrj-@ek0h"
+   ],
+   "force": [0,"1681 N","2917 N"],
+   "supports": false
+  }
+ ]
+}

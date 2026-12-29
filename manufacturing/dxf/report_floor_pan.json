@@ -1,0 +1,67 @@
+[
+ {
+  "part": "floor_pan",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "foot_panel_l",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "foot_panel_r",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "head_restraint",
+  "n": 1,
+  "thickness": 50.0,
+  "size": [
+   284.0,
+   152.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "head_restraint",
+  "n": 2,
+  "thickness": 3.0,
+  "size": [
+   292.0,
+   160.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "lv_box",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "lv_box",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "motor_plate",
+  "n": 1,
+  "thickness": 6.35,
+  "size": [
+   310.6,
+   244.7
+  ],
+  "ratio": 1.0
+ }
+]

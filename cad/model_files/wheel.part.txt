@@ -1,0 +1,23 @@
+partdown 3
+part "Wheel 13 x 7" {
+  material "6061-T6"
+  color "#d9dcdf"
+  bought
+  mass 4200 g
+  designation "Keizer 13 in Slepen, 4x100, 1 in outer + 6 in BC inner half"
+  // rim barrel, bored for the caliper
+  sketch barrel on xy { r = polygon([[-88 mm, 162 mm], [-88 mm, 174 mm], [-84 mm, 174 mm], [-80 mm, 165 mm], [80 mm, 165 mm], [84 mm, 174 mm], [88 mm, 174 mm], [88 mm, 160 mm], [59 mm, 156 mm], [59 mm, 150 mm], [46 mm, 150 mm], [46 mm, 159 mm], [40 mm, 159 mm], [40 mm, 161 mm]]) }
+  rim = revolve(barrel, axis: x)
+  // centre with four spokes
+  sketch centre_plan on yz(46 mm) {
+    disc = circle(d: 306 mm)
+    window = polygon([[34 mm, 86 mm], [86 mm, 34 mm], [122 mm, 48 mm], [48 mm, 122 mm]], corner: 10 mm)
+    outline = disc - spin(window, count: 4) - circle(d: 56 mm)
+  }
+  centre = extrude(centre_plan, 13 mm)
+  sketch boss_plan on yz(46 mm) { b = circle(d: 150 mm) - circle(d: 56 mm) }
+  boss = extrude(boss_plan, 18 mm)
+  lug_holes = hole(boss.right, at: ring(center: [0, 0], d: 100 mm, count: 4, start: 45 deg), d: 12.7 mm, countersink_d: 20 mm, countersink_angle: 60 deg)
+  rim_bolts = hole(centre.right, at: ring(center: [0, 0], d: 276 mm, count: 15), d: 7 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

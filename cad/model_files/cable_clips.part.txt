@@ -1,0 +1,14 @@
+partdown 3
+part "Cable clips" {
+  material "PA12"
+  color "#2a2d31"
+  bought
+  designation "Rubber lined clips, one every 150 mm, and edge trim where a cable passes a sheet"
+  sketch bar_plan on xy(420 mm) { o = rect(98 mm, 3 mm, center: [195 mm, 1174.7 mm]) }
+  bar = extrude(bar_plan, 20 mm)
+  clip_a = tube(along: [[229 mm, 1186 mm, 424 mm], [229 mm, 1186 mm, 436 mm]], d: 22 mm)
+  clip_b = tube(along: [[156 mm, 1186 mm, 424 mm], [156 mm, 1186 mm, 436 mm]], d: 22 mm)
+  bore_a = cut(along: [[229 mm, 1186 mm, 415 mm], [229 mm, 1186 mm, 445 mm]], d: 16.4 mm)
+  bore_b = cut(along: [[156 mm, 1186 mm, 415 mm], [156 mm, 1186 mm, 445 mm]], d: 16.4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 3
+part "Front hub" {
+  material "4340 steel" (density: 7850 kg/m3)
+  color "#6d747b"
+  bought
+  mass 900 g
+  designation "RCV FW9HA front hub kit with bearings, 9 in disc and studs"
+  sketch half on xy { h = polygon([[-44.5 mm, 9 mm], [47.4 mm, 9 mm], [47.4 mm, 25.4 mm], [36 mm, 25.4 mm], [36 mm, 58.67 mm], [27.74 mm, 58.67 mm], [27.74 mm, 38 mm], [18 mm, 34 mm], [0.56 mm, 34 mm], [0.56 mm, 15.875 mm], [-44.5 mm, 15.875 mm]]) }
+  hub = revolve(half, axis: x)
+  sketch studs_plan on yz(28 mm) { s = spin(circle(d: 9.5 mm, center: [35.355 mm, 35.355 mm]), count: 4) }
+  studs = extrude(studs_plan, 49 mm)
+  sketch ears_plan on yz(6.3 mm) { e = spin(slot(from: [20 mm, 0], to: [43.5 mm, 0], width: 15 mm), count: 6) - circle(d: 66 mm) }
+  ears = extrude(ears_plan, 5 mm)
+  sketch lock_nut_plan on yz(-40.82 mm) { n = circle(r: 22.875 mm) - circle(r: 15.375 mm) }
+  lock_nut = extrude(lock_nut_plan, 8.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame spin = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

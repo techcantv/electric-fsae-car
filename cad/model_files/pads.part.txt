@@ -1,0 +1,12 @@
+partdown 3
+part "Brake pads" {
+  material "friction material" (density: 2600 kg/m3)
+  color "#5a4636"
+  bought
+  designation "Wilwood 150-4091K"
+  sketch p on yz(16.2 mm) { p = rect(25.4 mm, 60 mm, center: [101.6 mm, 0], corner: 3 mm) }
+  outer_pad = extrude(p, 4.5 mm)
+  sketch q on yz(6.8 mm) { p = rect(25.4 mm, 60 mm, center: [101.6 mm, 0], corner: 3 mm) }
+  inner_pad = extrude(q, 4.5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

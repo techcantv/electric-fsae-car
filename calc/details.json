@@ -1,0 +1,106 @@
+[
+ {
+  "what": "AN5 bolt, inner arm pivot, double shear",
+  "load": "7.6 kN",
+  "value": 77,
+  "limit": 517,
+  "sf": 6.7,
+  "note": "shear strength of AN bolts, 75 ksi"
+ },
+ {
+  "what": "Bracket 3.2 mm, bearing of the bolt",
+  "load": "7.6 kN",
+  "value": 150,
+  "limit": 652.5,
+  "sf": 4.4,
+  "note": ""
+ },
+ {
+  "what": "Bracket weld, 2 x 24 mm each plate, 2.5 mm throat",
+  "load": "7.6 kN",
+  "value": 32,
+  "limit": 180.0,
+  "sf": 5.7,
+  "note": "welded strength of the rules, 300 MPa"
+ },
+ {
+  "what": "AN6 bolt, lower ball joint, bending over the 24 mm fork",
+  "load": "6.2 kN",
+  "value": 437,
+  "limit": 660,
+  "sf": 1.5,
+  "note": "yield of AN bolts, about 96 ksi"
+ },
+ {
+  "what": "Lower arm legs, pushrod bending included",
+  "load": "bump 3.5 g, all wheels RL",
+  "value": 291,
+  "limit": 435,
+  "sf": 1.5,
+  "note": "4130 normalised, away from the weld"
+ },
+ {
+  "what": "Pushrod, rod end thread root",
+  "load": "4.3 kN",
+  "value": 121,
+  "limit": 690,
+  "sf": 5.7,
+  "note": ""
+ },
+ {
+  "what": "Chain pull on the M8 bolts of one carrier tab (all on one)",
+  "load": "3.4 kN",
+  "value": 46,
+  "limit": 600.0,
+  "sf": 13.0,
+  "note": "class 10.9"
+ },
+ {
+  "what": "Motor key 3/16 x 32 mm",
+  "load": "120 Nm",
+  "value": 71,
+  "limit": 231.99999999999997,
+  "sf": 3.3,
+  "note": ""
+ },
+ {
+  "what": "Half shaft, solid part equivalent, half the torque x 1.5",
+  "load": "347 Nm",
+  "value": 249,
+  "limit": 580.0,
+  "sf": 2.3,
+  "note": "4340 heat treated, EST"
+ },
+ {
+  "what": "Battery corner, two M8 bolts",
+  "load": "4.4 kN",
+  "value": 60,
+  "limit": 600.0,
+  "sf": 10.0,
+  "note": ""
+ },
+ {
+  "what": "Upper battery plate 60 x 6.35, bending over 22 mm",
+  "load": "4.4 kN",
+  "value": 241,
+  "limit": 435,
+  "sf": 1.8,
+  "note": ""
+ },
+ {
+  "what": "Harness eye insert weld, 60 mm x 3 mm",
+  "load": "15 kN",
+  "value": 83,
+  "limit": 180,
+  "sf": 2.2,
+  "note": "rule load on one belt"
+ },
+ {
+  "what": "Brake pedal plate, 6 bolts M8, 2000 N at 203 mm",
+  "load": "2.7 kN each",
+  "value": 73,
+  "limit": 640,
+  "sf": 8.8,
+  "note": ""
+ }
+]

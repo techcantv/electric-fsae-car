@@ -1,0 +1,20 @@
+partdown 3
+part "Tube sb brace" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // shoulder bar bracing
+  pipe = tube(along: [[277.016 mm, 1146.793 mm, 639.394 mm], [256.053 mm, 1459.207 mm, 400.606 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit main_hoop
+  notch_0 = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.05 mm, bend: 112.014 mm)
+  // notch to fit shoulder_bar
+  notch_1 = cut(along: [[277.569 mm, 1146 mm, 640 mm], [-277.569 mm, 1146 mm, 640 mm]], d: 32.22 mm)
+  // notch to fit mhbs_up1_L
+  notch_2 = cut(along: [[298.142 mm, 1145.507 mm, 364.945 mm], [255.934 mm, 1460.493 mm, 400.055 mm]], d: 26.04 mm)
+  // notch to fit mhbs_up2_L
+  notch_3 = cut(along: [[256.023 mm, 1459.504 mm, 400.057 mm], [239.977 mm, 1810.496 mm, 359.943 mm]], d: 26.21 mm)
+  // notch to fit cross_r1t
+  notch_4 = cut(along: [[256.5 mm, 1460 mm, 400 mm], [-256.5 mm, 1460 mm, 400 mm]], d: 26.38 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

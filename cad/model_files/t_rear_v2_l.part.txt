@@ -1,0 +1,20 @@
+partdown 3
+part "Tube rear v2 l" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // brace support triangulation
+  pipe = tube(along: [[222.054 mm, 1600.627 mm, 100.777 mm], [239.946 mm, 1809.373 mm, 359.223 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit mhbs_up2_L
+  notch_0 = cut(along: [[256.023 mm, 1459.504 mm, 400.057 mm], [239.977 mm, 1810.496 mm, 359.943 mm]], d: 25.7 mm)
+  // notch to fit rail_r_L
+  notch_1 = cut(along: [[222 mm, 1459.5 mm, 100 mm], [222 mm, 1810.5 mm, 100 mm]], d: 25.87 mm)
+  // notch to fit cross_rmb
+  notch_2 = cut(along: [[222.5 mm, 1600 mm, 100 mm], [-222.5 mm, 1600 mm, 100 mm]], d: 26.04 mm)
+  // notch to fit rbh_top
+  notch_3 = cut(along: [[253.2 mm, 1810 mm, 360 mm], [-253.2 mm, 1810 mm, 360 mm]], d: 26.21 mm)
+  // notch to fit rbh_diag
+  notch_4 = cut(along: [[-222.436 mm, 1810 mm, 99.755 mm], [240.436 mm, 1810 mm, 360.245 mm]], d: 26.38 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

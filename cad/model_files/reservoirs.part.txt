@@ -1,0 +1,12 @@
+partdown 3
+part "Brake fluid reservoirs" {
+  material "polypropylene" (density: 900 kg/m3)
+  color "#dfe3dc"
+  bought
+  designation "Tilton 72-577 reservoir, clamped to the front hoop"
+  a = tube(along: [[108 mm, 200 mm, 612 mm], [108 mm, 200 mm, 668 mm]], d: 42 mm)
+  b = tube(along: [[154 mm, 200 mm, 612 mm], [154 mm, 200 mm, 668 mm]], d: 42 mm)
+  sketch foot_plan on xy(602 mm) { o = rect(90 mm, 32 mm, center: [131 mm, 196 mm], corner: 3 mm) }
+  foot = extrude(foot_plan, 11 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

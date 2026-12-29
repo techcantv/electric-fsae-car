@@ -1,0 +1,19 @@
+partdown 3
+part "Motor plate" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#aeb4ba"
+  made by laser
+  or made by waterjet
+  designation "4130 plate 6.35 mm (1/4 in)"
+  // steel plate: carries the motor and is thin enough to leave the chain guard its full width; the slots set the chain tension
+  sketch p on yz(24 mm) {
+    ring = circle(d: 196 mm, center: [1349 mm, 245 mm])
+    legs = stroke([[1236.651 mm, 96.437 mm], [1349 mm, 245 mm], [1450.684 mm, 386.992 mm]], width: 50 mm) + stroke([[1349 mm, 245 mm], [1450.274 mm, 112.705 mm]], width: 50 mm)
+    outline = round(ring + legs, 12 mm)
+  }
+  plate = extrude(p, 6.35 mm)
+  sketch slots_plan on yz(24 mm) { s = slot(from: [1342 mm, 319.6 mm], to: [1356 mm, 319.6 mm], width: 8.4 mm) + slot(from: [1342 mm, 170.4 mm], to: [1356 mm, 170.4 mm], width: 8.4 mm) + slot(from: [1267.4 mm, 245 mm], to: [1281.4 mm, 245 mm], width: 8.4 mm) + slot(from: [1416.6 mm, 245 mm], to: [1430.6 mm, 245 mm], width: 8.4 mm) + slot(from: [1342 mm, 245 mm], to: [1356 mm, 245 mm], width: 114.5 mm) }
+  slots = cut(slots_plan)
+  bolts = hole(plate.right, at: [[1256.067 mm, 100.56 mm], [1235.33 mm, 116.242 mm], [1451.479 mm, 132.518 mm], [1430.834 mm, 116.713 mm], [1431.382 mm, 382.365 mm], [1452.52 mm, 367.227 mm]], d: 8.4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

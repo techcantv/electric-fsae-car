@@ -1,0 +1,10 @@
+partdown 3
+part "Head restraint bars" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then weld
+  designation "4130 tube 3/4 x 0.049 in"
+  bar0 = tube(along: [[-248.611 mm, 1146 mm, 790 mm], [248.611 mm, 1146 mm, 790 mm]], d: 19.05 mm, wall: 1.24 mm)
+  bar1 = tube(along: [[-232.569 mm, 1146 mm, 1000 mm], [232.569 mm, 1146 mm, 1000 mm]], d: 19.05 mm, wall: 1.24 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

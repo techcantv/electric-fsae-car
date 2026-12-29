@@ -1,0 +1,17 @@
+partdown 3
+part "Damper centre bracket front" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 5 mm"
+  sketch p0_plan on xz(6.8 mm) { o = polygon([[-68 mm, 680 mm], [68 mm, 680 mm], [68 mm, 656 mm], [46 mm, 591.103 mm], [-46 mm, 591.103 mm], [-68 mm, 656 mm]], corner: 8 mm) - circle(d: 40 mm, center: [0, 642.552 mm]) }
+  p0 = extrude(p0_plan, 5 mm)
+  sketch p1_plan on xz(-11.8 mm) { o = polygon([[-68 mm, 680 mm], [68 mm, 680 mm], [68 mm, 656 mm], [46 mm, 591.103 mm], [-46 mm, 591.103 mm], [-68 mm, 656 mm]], corner: 8 mm) - circle(d: 40 mm, center: [0, 642.552 mm]) }
+  p1 = extrude(p1_plan, 5 mm)
+  frame bolt_l = place(origin: [54 mm, 40 mm, 668 mm], z: [0, 1, 0])
+  frame bolt_r = place(origin: [-54 mm, 40 mm, 668 mm], z: [0, 1, 0])
+  hole_l = hole(bolt_l, at: [0, 0], d: 8 mm)
+  hole_r = hole(bolt_r, at: [0, 0], d: 8 mm)
+  cope = cut(along: [[196.593 mm, 0, 597.103 mm], [-196.593 mm, 0, 597.103 mm]], d: 25.6 mm)
+  cope_strut = cut(along: [[0, 0, 597.103 mm], [0, 230 mm, 466 mm]], d: 26 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

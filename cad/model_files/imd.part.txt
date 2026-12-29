@@ -1,0 +1,10 @@
+partdown 3
+part "Insulation monitor" {
+  material "ABS"
+  color "#d9dde0"
+  bought
+  designation "Bender IR155-3204"
+  sketch case_plan on xy(225 mm) { o = rect(115 mm, 30 mm, center: [-2.5 mm, 943 mm], corner: 3 mm) }
+  case = extrude(case_plan, 60 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

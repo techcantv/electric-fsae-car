@@ -1,0 +1,313 @@
+# FSAE EV: tractive board (inside the battery container). Everything is generated: hardware/gen_sch.py, hardware/gen_pcb.py
+[project]
+name = "FSAE EV: tractive board"
+subtitle = "rev {product.rev} · precharge, discharge, voltage indicator, Ready to Move light, isolated CAN; HAZARDOUS VOLTAGE, never built"
+tidy = false
+
+[product]
+rev = "A"
+version = "1"
+phase = "concept"
+quantities = [5, 10, 30]
+fab = "jlcpcb-4l"
+outer_oz = 1
+inner_oz = 0.5
+assembly = "jlcpcb"
+parts = "parts.toml"
+requirements = "requirements.toml"
+
+[vars]
+py = "{kicad_python}"
+hw = "{root}/hardware"
+out = "{build}"
+pcb = "{out}/tractive_board.kicad_pcb"
+sch = "{out}/tractive_board.kicad_sch"
+bom = "{out}/bom.csv"
+
+[builds]
+default = "{root}/hardware/tractive_board"
+dir = "{root}/builds"
+seed = ["tractive_board.kicad_pro"]
+
+[[steps]]
+id = "calc"
+title = "Calculation"
+what = "Thresholds, times, resistor energy with every tolerance"
+cmd = ["/usr/bin/python3", "{root}/calc/design_calc.py"]
+inputs = ["{root}/calc/design_calc.py"]
+outputs = ["{root}/calc/design_calc.json"]
+summary_regex = { limits = '(\d+) limits checked', missed = 'checked, (\d+) missed' }
+ok_when = ["missed == 0"]
+
+[[steps]]
+id = "sequence"
+title = "Sequence simulation"
+what = "The precharge logic gate by gate, with single faults"
+cmd = ["/usr/bin/python3", "{root}/calc/sequence_sim.py", "--plot", "{root}/calc/sequence.png"]
+inputs = ["{root}/calc/sequence_sim.py"]
+outputs = ["{root}/calc/sequence_sim.json", "{root}/calc/sequence.png"]
+summary_regex = { cases = '(\d+) cases', wrong = 'cases, (\d+) wrong' }
+ok_when = ["wrong == 0"]
+
+[[steps]]
+id = "can"
+title = "CAN repeater simulation"
+what = "Gate by gate at 5 ns, shortest and longest delays: lock-ups and wrong bits"
+cmd = ["/usr/bin/python3", "{root}/calc/can_sim.py"]
+inputs = ["{root}/calc/can_sim.py"]
+summary_regex = { corners = '(\d+) corners', wrong = 'corners, (\d+) wrong' }
+ok_when = ["wrong == 0"]
+
+[[steps]]
+id = "schematic"
+title = "Schematic"
+cmd = ["{py}", "-m", "npi.sch.check", "{hw}/gen_sch.py"]
+env = { PYTHONPATH = "{studio_home}" }
+inputs = ["{hw}/gen_sch.py", "{hw}/gen_lib.py", "{hw}/draw.py", "{hw}/parts.py", "{hw}/sch_lib.py", "{studio_home}/npi/sch/*.py"]
+outputs = ["{sch}", "{bom}", "{out}/placement_groups.json"]
+summary_regex = { parts = 'netlist: (\d+) components', nets = 'components, (\d+) nets', mismatches = 'mismatches: (.+)', erc = 'ERC: (\d+) violations' }
+ok_when = ["erc == 0", "mismatches == none"]
+
+[[steps]]
+id = "pcb"
+title = "Place & route"
+cmd = ["{py}", "{hw}/gen_pcb.py", "--work", "{out}/work"]
+env = { PYTHONPATH = "{studio_home}" }
+route_events = "{out}/work/route_events.jsonl"
+inputs = ["{hw}/gen_pcb.py", "{hw}/place.py", "{hw}/copper.py", "{hw}/silk.py", "{hw}/router.py", "{hw}/gen_lib.py", "{out}/*.kicad_sch"]
+outputs = ["{pcb}"]
+summary_regex = { parts = 'saved \S+: (\d+) parts', errors = 'DRC: (\d+) errors', unconnected = '(\d+) unconnected, \d+ parity' }
+confirm = "Place and route the board again? This overwrites the board file."
+
+[[steps]]
+id = "drc"
+title = "DRC"
+kind = "kicad-drc"
+pcb = "{pcb}"
+sch = "{sch}"
+ok_when = ["errors == 0", "unconnected == 0", "parity == 0"]
+
+[[steps]]
+id = "spacing"
+title = "Isolation 5 mm"
+what = "Copper to copper between pack, vehicle and 12 V side, measured on the finished board, all layers on top of each other"
+cmd = ["/usr/bin/python3", "{hw}/spacing.py", "{pcb}", "--out", "{studio}/spacing.json", "--png", "{studio}/spacing.png"]
+inputs = ["{pcb}", "{hw}/spacing.py"]
+outputs = ["{studio}/spacing.json", "{studio}/spacing.png"]
+summary_regex = { smallest_mm = 'smallest isolation distance: ([\d.]+) mm', under_limit = 'mm, (\d+) pairs under' }
+ok_when = ["under_limit == 0"]
+requires = ["drc"]
+
+[[steps]]
+id = "replay"
+title = "Board replay"
+kind = "board-replay"
+pcb = "{pcb}"
+
+[[steps]]
+id = "fab"
+title = "Fab outputs"
+cmd = ["{py}", "-m", "npi.fab", "--pcb", "{pcb}", "--sch", "{sch}", "--out", "{out}/fab", "--name", "tractive_board"]
+env = { PYTHONPATH = "{studio_home}" }
+inputs = ["{pcb}", "{sch}", "{root}/parts.toml"]
+outputs = ["{out}/fab/tractive_board_gerbers.zip", "{out}/fab/jlc_bom.csv", "{out}/fab/renders/front.png", "{out}/fab/renders/back.png"]
+requires = ["drc", "spacing"]
+
+[[steps]]
+id = "dfm"
+title = "DFM"
+kind = "dfm"
+pcb = "{pcb}"
+profile = "jlcpcb-4l"
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "creepage"
+title = "Creepage IPC-2221"
+kind = "creepage"
+pcb = "{pcb}"
+parts = "{root}/parts.toml"
+condition = "B4"
+coated = true      # conformal coat after assembly, plugs masked
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "dfa"
+title = "DFA"
+kind = "dfa"
+pcb = "{pcb}"
+sch = "{sch}"
+bom = "{bom}"
+parts = "{root}/parts.toml"
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "dft"
+title = "DFT"
+kind = "dft"
+pcb = "{pcb}"
+sch = "{sch}"
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "si"
+title = "SI / EMC"
+kind = "si"
+pcb = "{pcb}"
+waive = [
+  { rule = "si.return-path", nets = ["+12V", "+5V", "+5VS", "AUX_A", "AUX_B", "AUX_OK", "BUCK_EN", "BUCK_FB", "CLK", "COIL_M", "COIL_P", "GLV_F", "GLV_G", "GLV_IN", "IN_L1", "IN_L2", "IN_MINUS", "IN_PLUS", "K1_A2", "K1_S", "K1_Z", "K2_A2", "K2_Z", "K3_A2", "K3_S", "K3_Z", "KEY_EN", "KEY_G", "LAMP1", "LAMP2", "LAMP_CHK", "LAMP_ON", "LCHK", "LED_5V", "LED_PLUS", "LED_RUN", "LED_STOP", "LIM_L1", "LIM_L2", "LIM_M", "LIM_P", "OKF", "OK_F", "OK_RAW", "PACK_B", "PACK_OUT", "PACK_V", "PK_AN", "PK_AP", "PK_HIGH", "PK_LOW", "PK_ON", "PK_OP", "PLUS", "POR", "POR_CT", "POR_D", "P_AGND", "P_BATN", "P_BATP", "P_D1", "P_D2", "P_D3", "P_DCO", "P_HLDO", "P_HV", "P_INP", "P_SNS", "RTM_Q", "RUN", "SDC_F", "SDC_G", "SDC_IN", "SDC_S", "STOP", "ST_PLUS", "ST_PLUS_A", "ST_PLUS_B", "ST_PLUS_C", "ST_RUN", "ST_RUN_A", "ST_RUN_B", "ST_RUN_C", "THR_IN", "THR_S", "TMR_MR", "TOUT", "VEH_B", "VEH_OUT", "VEH_V", "VH_AN", "VH_AP", "VH_CMP", "VH_HYS", "VH_ON", "VH_OP", "VMIN", "VREF", "VSDC", "V_5", "V_AGND", "V_AN", "V_AP", "V_BUSN", "V_BUSP", "V_D1", "V_D2", "V_D3", "V_DCO", "V_DH1", "V_DH2", "V_DISM", "V_DISN", "V_DISR", "V_DIV1", "V_DIV2", "V_GI", "V_HLDO", "V_HV", "V_INP", "V_KEY", "V_KEYM", "V_L1", "V_L2", "V_L3", "V_L4", "V_LEDN", "V_LEDP", "V_O1", "V_OA2", "V_OK2", "V_ON1", "V_ON2", "V_PRE", "V_REF1", "V_REF2", "V_SI", "V_SNS", "V_SPARE", "V_THO", "V_THR", "V_TN", "V_TP", "V_Z1", "V_Z2", "V_ZF1", "V_ZF2", "X_MID", "nCLK", "nCLR", "nHV60", "nOKF", "nPLUS", "nRUN", "nSET", "nSTOP", "nTOUT", "nTRIP"], note = "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it", by = "agent" },
+  { rule = "si.return-path", nets = ["CANH", "CANL", "V_CANH", "V_CANL", "HOLD_A", "HOLD_B"], note = "250 kbit/s over a few mm, the other wire is the return; HOLD_x is a 1 us RC node", by = "agent" },
+]
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "bringup"
+title = "Bring-up plan"
+kind = "bringup"
+sch = "{sch}"
+
+[[steps]]
+id = "dfmea"
+title = "DFMEA"
+kind = "dfmea"
+pcb = "{pcb}"
+sch = "{sch}"
+
+[[steps]]
+id = "power"
+title = "Power nets"
+kind = "verify-power"
+waive = [{ rule = "power.disconnected", nets = ["V_CANH", "+5VS"], note = "false: the solder bridges JP2 and JP4 have pad shapes this check does not read. KiCad: 0 unconnected, and the chains U153.13 - J8.5 and JP2.2 - U1.3 followed item by item", by = "agent" }]
+pcb = "{pcb}"
+sch = "{sch}"
+currents_checked = true
+# the pull-in of one GV200MA: 3.6 A for 75 ms; precharge: the first instant
+currents = { "P_BATN" = 0.001, "P_M" = 0.001, "V_BUSN" = 0.03, "V_M" = 0.03, "V_SGND" = 0.09, "V_CANH" = 0.07, "V_CANL" = 0.07, "BUCK_SW" = 0.3, "V_LEDN" = 0.006, "SDC_IN" = 3.9, "SDC_F" = 3.9, "VSDC" = 3.9, "COIL_M" = 3.6, "COIL_P" = 3.6, "GLV_IN" = 1.2, "GLV_F" = 1.2, "+12V" = 1.2, "+5V" = 0.30, "+5VS" = 0.013, "LAMP1" = 0.5, "LAMP2" = 0.5, "P_BATP" = 2.2, "P_HV" = 2.2, "V_PRE" = 2.2, "V_HV" = 2.2, "V_BUSP" = 2.2, "V_KEY" = 1.0, "V_DISR" = 0.37, "V_DISN" = 0.37, "V_5" = 0.09 }
+sources = { "SDC_IN" = ["J1"], "SDC_F" = ["F5"], "VSDC" = ["Q1"], "COIL_M" = ["U15"], "COIL_P" = ["U16"], "GLV_IN" = ["J3"], "GLV_F" = ["F6"], "+12V" = ["Q2"], "BUCK_SW" = ["U2"], "+5V" = ["L1"], "+5VS" = ["U1"], "LAMP1" = ["U131"], "LAMP2" = ["U132"], "P_BATP" = ["J5"], "P_HV" = ["F1"], "V_PRE" = ["K1"], "V_HV" = ["J7"], "V_BUSP" = ["F3"], "V_KEY" = ["K3"], "V_DISR" = ["J6"], "V_DISN" = ["K2"], "V_5" = ["U154"] }
+voltages = { "SDC_IN" = 12, "SDC_F" = 12, "VSDC" = 12, "COIL_M" = 12, "COIL_P" = 12, "GLV_IN" = 12, "GLV_F" = 12, "+12V" = 12, "+5V" = 5, "+5VS" = 5, "LAMP1" = 12, "LAMP2" = 12, "P_BATP" = 100, "P_HV" = 100, "V_PRE" = 100, "V_HV" = 100, "V_BUSP" = 100, "V_KEY" = 100, "V_DISR" = 100, "V_DISN" = 100, "V_5" = 5 }
+loads = { "SDC_IN" = { "F5" = 3.9 }, "SDC_F" = { "Q1" = 3.9 }, "VSDC" = { "U15" = 3.6, "U16" = 0.13, "K1" = 0.07, "K2" = 0.04, "K3" = 0.07 }, "COIL_M" = { "J2" = 3.6 }, "COIL_P" = { "J2" = 3.6 }, "GLV_IN" = { "F6" = 1.2 }, "GLV_F" = { "Q2" = 1.2 }, "+12V" = { "U131" = 0.5, "U132" = 0.5, "U2" = 0.15 }, "LAMP1" = { "J4" = 0.5 }, "LAMP2" = { "J9" = 0.5 }, "P_BATP" = { "F1" = 2.2 }, "P_HV" = { "K1" = 2.2 }, "V_PRE" = { "J7" = 2.2 }, "V_HV" = { "F3" = 2.2, "K3" = 1.0 }, "V_BUSP" = { "J6" = 2.2 }, "V_KEY" = { "J8" = 1.0 }, "V_DISR" = { "K2" = 0.37 }, "V_DISN" = { "J6" = 0.37 } }
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "thermal"
+title = "Thermal"
+kind = "verify-thermal"
+waive = [{ rule = "thermal.part-hot", refs = ["K3"], note = "85 C is not Omron's figure: they give 70 C for the air at the relay and nothing for the pins. Close to it with 60 C in the container: measure (README, open points)", by = "agent" }]
+ambient_c = 60      # inside the battery container, the cells stop at 60
+enclosure = "none"
+parts = "{root}/parts.toml"
+pcb = "{pcb}"
+sch = "{sch}"
+currents_checked = true
+# driving: both isolation relays held, K1 off, both lamps on, key 1 A
+losses = { K1 = 0 }
+currents = { "P_BATN" = 0.001, "P_M" = 0.001, "V_BUSN" = 0.03, "V_M" = 0.03, "V_SGND" = 0.09, "V_CANH" = 0.07, "V_CANL" = 0.07, "BUCK_SW" = 0.3, "V_LEDN" = 0.006, "SDC_IN" = 0.55, "SDC_F" = 0.55, "VSDC" = 0.55, "COIL_M" = 0.13, "COIL_P" = 0.13, "GLV_IN" = 1.2, "GLV_F" = 1.2, "+12V" = 1.2, "+5V" = 0.30, "+5VS" = 0.013, "LAMP1" = 0.5, "LAMP2" = 0.5, "P_BATP" = 0.01, "P_HV" = 0.01, "V_PRE" = 0.01, "V_HV" = 1.05, "V_BUSP" = 1.05, "V_KEY" = 1.0, "V_DISR" = 0.37, "V_DISN" = 0.37, "V_5" = 0.09 }
+sources = { "SDC_IN" = ["J1"], "SDC_F" = ["F5"], "VSDC" = ["Q1"], "COIL_M" = ["U15"], "COIL_P" = ["U16"], "GLV_IN" = ["J3"], "GLV_F" = ["F6"], "+12V" = ["Q2"], "BUCK_SW" = ["U2"], "+5V" = ["L1"], "+5VS" = ["U1"], "LAMP1" = ["U131"], "LAMP2" = ["U132"], "P_BATP" = ["J5"], "P_HV" = ["F1"], "V_PRE" = ["K1"], "V_HV" = ["F3"], "V_BUSP" = ["J6"], "V_KEY" = ["K3"], "V_DISR" = ["J6"], "V_DISN" = ["K2"], "V_5" = ["U154"] }
+voltages = { "SDC_IN" = 12, "SDC_F" = 12, "VSDC" = 12, "COIL_M" = 12, "COIL_P" = 12, "GLV_IN" = 12, "GLV_F" = 12, "+12V" = 12, "+5V" = 5, "+5VS" = 5, "LAMP1" = 12, "LAMP2" = 12, "P_BATP" = 100, "P_HV" = 100, "V_PRE" = 100, "V_HV" = 100, "V_BUSP" = 100, "V_KEY" = 100, "V_DISR" = 100, "V_DISN" = 100, "V_5" = 5 }
+loads = { "SDC_IN" = { "F5" = 0.55 }, "SDC_F" = { "Q1" = 0.55 }, "VSDC" = { "U15" = 0.13, "U16" = 0.13, "K2" = 0.04, "K3" = 0.07 }, "COIL_M" = { "J2" = 0.13 }, "COIL_P" = { "J2" = 0.13 }, "GLV_IN" = { "F6" = 1.2 }, "GLV_F" = { "Q2" = 1.2 }, "+12V" = { "U131" = 0.5, "U132" = 0.5, "U2" = 0.15 }, "LAMP1" = { "J4" = 0.5 }, "LAMP2" = { "J9" = 0.5 }, "P_BATP" = { "F1" = 0.01 }, "P_HV" = { "K1" = 0.01 }, "V_PRE" = { "J7" = 0.01 }, "V_HV" = { "K3" = 1.0 }, "V_BUSP" = { "F3" = 1.05 }, "V_KEY" = { "J8" = 1.0 }, "V_DISR" = { "K2" = 0.37 }, "V_DISN" = { "J6" = 0.37 } }
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "cost"
+title = "Cost"
+kind = "cost"
+pcb = "{pcb}"
+sch = "{sch}"
+bom = "{bom}"
+
+[[steps]]
+id = "cad"
+title = "3D files"
+kind = "kicad-3d"
+pcb = "{pcb}"
+formats = ["step", "glb"]
+
+[[views]]
+title = "Isolation"
+type = "images"
+files = ["{studio}/spacing.png"]
+
+[[views]]
+title = "Sequence"
+type = "images"
+files = ["{root}/calc/sequence.png"]
+
+[[views]]
+title = "Router"
+id = "router"
+type = "route"
+follow = "pcb"
+
+[[views]]
+title = "Renders"
+type = "images"
+files = ["{out}/fab/renders/front.png", "{out}/fab/renders/back.png"]
+
+[[views]]
+title = "DRC"
+type = "findings"
+file = "{studio}/drc.json"
+stats = "{studio}/board_stats.json"
+
+[[views]]
+title = "DFM"
+type = "findings"
+file = "{studio}/dfm.json"
+
+[[views]]
+title = "Creepage"
+type = "findings"
+file = "{studio}/creepage.json"
+
+[[views]]
+title = "DFA"
+type = "findings"
+file = "{studio}/dfa.json"
+
+[[views]]
+title = "DFT"
+type = "findings"
+file = "{studio}/dft.json"
+
+[[views]]
+title = "SI / EMC"
+type = "findings"
+file = "{studio}/si.json"
+
+[[views]]
+title = "Power"
+type = "findings"
+file = "{studio}/power.json"
+
+[[views]]
+title = "Thermal"
+type = "findings"
+file = "{studio}/thermal.json"
+
+[[views]]
+title = "DFMEA"
+type = "findings"
+file = "{studio}/dfmea.json"
+
+[[views]]
+title = "Power map"
+type = "images"
+files = ["{studio}/power.png"]
+
+[[views]]
+title = "Thermal map"
+type = "images"
+files = ["{studio}/thermal.png"]
+
+[[views]]
+title = "Cost"
+file = "{studio}/cost.md"
+
+[[views]]
+title = "Bring-up"
+file = "{build}/test/bringup.md"
+
+[[views]]
+title = "3D view"
+id = "model3d"
+type = "model3d"

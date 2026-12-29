@@ -1,0 +1,18 @@
+partdown 3
+part "Rack clamps" {
+  material "6061-T6"
+  color "#8f7f22"
+  bought
+  designation "Two clamps, supplied with the KAZ rack"
+  frame cf0 = place(origin: [114.3 mm, -79.961 mm, 167.039 mm], z: [0, 0.707107, 0.707107], x: [1, 0, 0])
+  sketch foot0 on cf0 { p = rect(12.7 mm, 60 mm, corner: 5 mm) }
+  block0 = extrude(foot0, 26 mm)
+  ring0 = tube(along: [[107.95 mm, -62 mm, 185 mm], [120.65 mm, -62 mm, 185 mm]], d: 48 mm)
+  frame cf1 = place(origin: [-114.3 mm, -79.961 mm, 167.039 mm], z: [0, 0.707107, 0.707107], x: [1, 0, 0])
+  sketch foot1 on cf1 { p = rect(12.7 mm, 60 mm, corner: 5 mm) }
+  block1 = extrude(foot1, 26 mm)
+  ring1 = tube(along: [[-120.65 mm, -62 mm, 185 mm], [-107.95 mm, -62 mm, 185 mm]], d: 48 mm)
+  bore = cut(along: [[-160 mm, -62 mm, 185 mm], [160 mm, -62 mm, 185 mm]], d: 36.2 mm)
+  cope_t = cut(along: [[194.907 mm, -62 mm, 137.202 mm], [-194.907 mm, -62 mm, 137.202 mm]], d: 26 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

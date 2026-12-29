@@ -1,0 +1,12 @@
+partdown 3
+part "Slick tyre" {
+  material "rubber" (density: 1150 kg/m3)
+  color "#26282b"
+  bought
+  mass 5000 g
+  designation "Hoosier 43164, 20.5x7.0-13, R20 compound"
+  // drawn at the loaded radius of 260 mm
+  sketch section on xy { s = path([-79 mm, 166 mm], line([79 mm, 166 mm]), line([79 mm, 177 mm]), spline([[92 mm, 184 mm], [101 mm, 208 mm], [97 mm, 240 mm], [89 mm, 255 mm]]), arc([80 mm, 260 mm], through: [86 mm, 258.4 mm]), line([-80 mm, 260 mm]), arc([-89 mm, 255 mm], through: [-86 mm, 258.4 mm]), spline([[-97 mm, 240 mm], [-101 mm, 208 mm], [-92 mm, 184 mm], [-79 mm, 177 mm]])) - polygon([[-69 mm, 160 mm], [69 mm, 160 mm], [69 mm, 182 mm], [90 mm, 205 mm], [84 mm, 246 mm], [-84 mm, 246 mm], [-90 mm, 205 mm], [-69 mm, 182 mm]], corner: 6 mm) }
+  carcass = revolve(section, axis: x)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

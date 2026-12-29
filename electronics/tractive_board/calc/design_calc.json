@@ -1,0 +1,446 @@
+{
+ "results": {
+  "measurement gain error, all parts at their limit": {
+   "value": 1.2563,
+   "low": null,
+   "high": 1.5,
+   "unit": "%",
+   "ok": true,
+   "note": ""
+  },
+  "scale_V_per_V": 30.271493212669682,
+  "AMC3330 input at 135 V": {
+   "value": 1.009,
+   "low": null,
+   "high": 1.0125,
+   "unit": "V",
+   "ok": true,
+   "note": "linear to 1.0 V, clips at 1.25 V"
+  },
+  "precharge end, worst case at 60 V": {
+   "value": 90.1225,
+   "low": 90,
+   "high": null,
+   "unit": "%",
+   "ok": true,
+   "note": "EV.5.6.1: at least 90 %"
+  },
+  "precharge end, worst case high at 60 V": {
+   "value": 97.8588,
+   "low": null,
+   "high": 98,
+   "unit": "%",
+   "ok": true,
+   "note": "must be reachable, and in time (below)"
+  },
+  "release, highest, at 60 V": {
+   "value": 95.3693,
+   "low": null,
+   "high": 97.5,
+   "unit": "%",
+   "ok": true,
+   "note": "a closed relay reads 100 % less the error"
+  },
+  "ratio_nominal": 0.939750633251217,
+  "precharge end, worst case at 100.8 V": {
+   "value": 90.6871,
+   "low": 90,
+   "high": null,
+   "unit": "%",
+   "ok": true,
+   "note": "EV.5.6.1: at least 90 %"
+  },
+  "precharge end, worst case high at 100.8 V": {
+   "value": 97.3717,
+   "low": null,
+   "high": 98,
+   "unit": "%",
+   "ok": true,
+   "note": "must be reachable, and in time (below)"
+  },
+  "release, highest, at 100.8 V": {
+   "value": 95.8899,
+   "low": null,
+   "high": 97.5,
+   "unit": "%",
+   "ok": true,
+   "note": "a closed relay reads 100 % less the error"
+  },
+  "pack-present threshold, highest": {
+   "value": 59.1617,
+   "low": null,
+   "high": 60.0,
+   "unit": "V",
+   "ok": true,
+   "note": "24s empty = 60 V"
+  },
+  "voltage indicator: on, highest": {
+   "value": 58.9542,
+   "low": null,
+   "high": 60,
+   "unit": "V",
+   "ok": true,
+   "note": "EV.5.7.3 / EV.6.2.7"
+  },
+  "voltage indicator: off, lowest": {
+   "value": 51.3896,
+   "low": 50,
+   "high": null,
+   "unit": "V",
+   "ok": true,
+   "note": "EV.5.7.3 / EV.6.2.7"
+  },
+  "Ready to Move light: on, highest": {
+   "value": 58.9542,
+   "low": null,
+   "high": 60,
+   "unit": "V",
+   "ok": true,
+   "note": "EV.5.7.3 / EV.6.2.7"
+  },
+  "Ready to Move light: off, lowest": {
+   "value": 51.1099,
+   "low": 50,
+   "high": null,
+   "unit": "V",
+   "ok": true,
+   "note": "EV.5.7.3 / EV.6.2.7"
+  },
+  "detector supply at 53 V over what it needs": {
+   "value": 1.4169,
+   "low": 1.1,
+   "high": null,
+   "unit": "x",
+   "ok": true,
+   "note": ""
+  },
+  "LED current at 55 V, external lamp of 8 red LEDs": {
+   "value": 9.525,
+   "low": 6.2,
+   "high": null,
+   "unit": "mA",
+   "ok": true,
+   "note": "the resistor leaves room for the current source"
+  },
+  "LED transistor junction at 120 V, 60 C air": {
+   "value": 115.0951,
+   "low": null,
+   "high": 140,
+   "unit": "C",
+   "ok": true,
+   "note": "RthJA 95 K/W taken for a few cm2 of copper"
+  },
+  "optocoupler LED current at 55 V": {
+   "value": 0.8152,
+   "low": 0.7,
+   "high": null,
+   "unit": "mA",
+   "ok": true,
+   "note": ""
+  },
+  "optocoupler pull-down margin": {
+   "value": 1.9156,
+   "low": 1.5,
+   "high": null,
+   "unit": "x",
+   "ok": true,
+   "note": "CTR 50 % (lowest of any rank, ours is C) halved by age, against 47 k"
+  },
+  "optocoupler series resistors at 135 V, each": {
+   "value": 0.1356,
+   "low": null,
+   "high": 0.25,
+   "unit": "W",
+   "ok": true,
+   "note": "1206, 0.25 W"
+  },
+  "flash rate, lowest": {
+   "value": 0.8596,
+   "low": 0.75,
+   "high": null,
+   "unit": "Hz",
+   "ok": true,
+   "note": "rule 0.66, specification 1 Hz +-25 %"
+  },
+  "flash rate, highest": {
+   "value": 1.1894,
+   "low": null,
+   "high": 1.25,
+   "unit": "Hz",
+   "ok": true,
+   "note": "rule 1.33"
+  },
+  "CAN hold-off over the longest echo": {
+   "value": 468.1357,
+   "low": 376.3849932477938,
+   "high": null,
+   "unit": "ns",
+   "ok": true,
+   "note": "TJA1051T/3 250 ns, the input filter, the gate"
+  },
+  "CAN shortest echo over the slowest block": {
+   "value": 82.9693,
+   "low": 60,
+   "high": null,
+   "unit": "ns",
+   "ok": true,
+   "note": "40 ns loop + filter, against D151, U152 (45 ns)"
+  },
+  "precharge 5 mF, 100 ohm": {
+   "value": 1.4046,
+   "low": 1,
+   "high": 3,
+   "unit": "s",
+   "ok": true,
+   "note": ""
+  },
+  "precharge 20 mF, 47 ohm, slowest": {
+   "value": 3.3273,
+   "low": null,
+   "high": 4.6191734784,
+   "unit": "s",
+   "ok": true,
+   "note": "must end before the time limit"
+  },
+  "precharge 20 mF, 47 ohm, slowest and highest threshold": {
+   "value": 4.5526,
+   "low": null,
+   "high": 4.6191734784,
+   "unit": "s",
+   "ok": true,
+   "note": "every tolerance against us"
+  },
+  "precharge 20 mF, 47 ohm": {
+   "value": 2.6407,
+   "low": 1,
+   "high": 3,
+   "unit": "s",
+   "ok": true,
+   "note": ""
+  },
+  "relay K1 current, 47 ohm": {
+   "value": 2.2519,
+   "low": null,
+   "high": 5,
+   "unit": "A",
+   "ok": true,
+   "note": "G2RG-2A4: 5 A at 110 V DC, poles in series"
+  },
+  "47 ohm resistor of 100 W, output shorted until the time limit": {
+   "value": 2.1618,
+   "low": null,
+   "high": 4.3,
+   "unit": "x",
+   "ok": true,
+   "note": "TE HSC100: 4.3 times rated power for 6 s, read from its overload curve"
+  },
+  "discharge 5 mF, 470 ohm, slowest": {
+   "value": 1.5561,
+   "low": null,
+   "high": 5,
+   "unit": "s",
+   "ok": true,
+   "note": ""
+  },
+  "discharge 20 mF, 330 ohm, slowest": {
+   "value": 4.3343,
+   "low": null,
+   "high": 5,
+   "unit": "s",
+   "ok": true,
+   "note": ""
+  },
+  "relay K2 contact current at 120 V, 330 ohm": {
+   "value": 0.3636,
+   "low": null,
+   "high": 0.4,
+   "unit": "A",
+   "ok": true,
+   "note": "G2RL-2 curve, ONE pole at 100 V; two in series, 60 V each, allow about 0.9 A"
+  },
+  "stuck discharge relay is found with 47/330 ohm": {
+   "value": 88.5849,
+   "low": null,
+   "high": 90,
+   "unit": "%",
+   "ok": true,
+   "note": ""
+  },
+  "+5V load": {
+   "value": 292.8667,
+   "low": null,
+   "high": 600,
+   "unit": "mA",
+   "ok": true,
+   "note": "LMR16006X"
+  },
+  "+5VS load (precharge logic)": {
+   "value": 12.6,
+   "low": null,
+   "high": 150,
+   "unit": "mA",
+   "ok": true,
+   "note": "TPS7B6950; 14.4 V: 0.12 W"
+  },
+  "+5V lowest": {
+   "value": 4.7294,
+   "low": 4.7,
+   "high": null,
+   "unit": "V",
+   "ok": true,
+   "note": ""
+  },
+  "+5V highest": {
+   "value": 5.2099,
+   "low": null,
+   "high": 5.25,
+   "unit": "V",
+   "ok": true,
+   "note": ""
+  },
+  "under-voltage release, highest": {
+   "value": 7.2789,
+   "low": null,
+   "high": 8.0,
+   "unit": "V",
+   "ok": true,
+   "note": "GV200MA pulls in at 8.5 V, holds to 6.5 V"
+  },
+  "under-voltage release, lowest": {
+   "value": 6.6093,
+   "low": 6.5,
+   "high": null,
+   "unit": "V",
+   "ok": true,
+   "note": ""
+  },
+  "coil switch current limit, lowest": {
+   "value": 4.25,
+   "low": 3.6,
+   "high": null,
+   "unit": "A",
+   "ok": true,
+   "note": "GV200MA pull-in 3.6 A"
+  },
+  "lamp switch current limit, lowest": {
+   "value": 1.1956,
+   "low": 0.75,
+   "high": null,
+   "unit": "A",
+   "ok": true,
+   "note": "0.5 A lamp + 50 %"
+  },
+  "relays open after the shutdown circuit": {
+   "value": 12.3094,
+   "low": null,
+   "high": 50,
+   "unit": "ms",
+   "ok": true,
+   "note": "GV200 release 12 ms; the board's own 10 uF holds the coils under 1 ms"
+  }
+ },
+ "precharge": [
+  {
+   "C_mF": 5.0,
+   "R": 100.0,
+   "t_s": 1.4046316085301251,
+   "t_max": 1.7698358267479577,
+   "I_peak": 1.008,
+   "P_peak": 101.6064,
+   "E": 25.4016,
+   "E_max": 30.48192,
+   "E_fault": 654.4989970425446
+  },
+  {
+   "C_mF": 5.0,
+   "R": 150.0,
+   "t_s": 2.1069474127951877,
+   "t_max": 2.6547537401219365,
+   "I_peak": 0.6719999999999999,
+   "P_peak": 67.7376,
+   "E": 25.4016,
+   "E_max": 30.48192,
+   "E_fault": 436.33266469502973
+  },
+  {
+   "C_mF": 20.0,
+   "R": 47.0,
+   "t_s": 2.6407074240366355,
+   "t_max": 3.327291354286161,
+   "I_peak": 2.1446808510638298,
+   "P_peak": 216.18382978723403,
+   "E": 101.6064,
+   "E_max": 121.92768,
+   "E_fault": 1392.551057537329
+  },
+  {
+   "C_mF": 20.0,
+   "R": 100.0,
+   "t_s": 5.618526434120501,
+   "t_max": 7.079343306991831,
+   "I_peak": 1.008,
+   "P_peak": 101.6064,
+   "E": 101.6064,
+   "E_max": 121.92768,
+   "E_fault": 654.4989970425446
+  }
+ ],
+ "discharge": [
+  {
+   "C_mF": 5.0,
+   "R": 470.0,
+   "t_s": 1.2191654145256436,
+   "t_max": 1.556148422302311,
+   "P": 21.618382978723403,
+   "I": 0.21446808510638296,
+   "P120": 30.638297872340427,
+   "E15": 324.27574468085106,
+   "E": 25.4016
+  },
+  {
+   "C_mF": 20.0,
+   "R": 470.0,
+   "t_s": 4.876661658102575,
+   "t_max": 6.164593689209243,
+   "P": 21.618382978723403,
+   "I": 0.21446808510638296,
+   "P120": 30.638297872340427,
+   "E15": 324.27574468085106,
+   "E": 101.6064
+  },
+  {
+   "C_mF": 20.0,
+   "R": 330.0,
+   "t_s": 3.4240390365401057,
+   "t_max": 4.334289186040533,
+   "P": 30.78981818181818,
+   "I": 0.3054545454545454,
+   "P120": 43.63636363636363,
+   "E15": 461.8472727272727,
+   "E": 101.6064
+  }
+ ],
+ "timeout_s": [
+  4.6191734784,
+  5.46816,
+  6.3915134976
+ ],
+ "rtm_hz": [
+  0.8595502712396283,
+  1.0046939300411522,
+  1.1893528541813485
+ ],
+ "filter_s": [
+  0.03324123551693326,
+  0.0867500567704723,
+  0.1444767365191123,
+  0.06212230315991972,
+  0.09675840262617057,
+  0.193132549492092
+ ],
+ "can_hold_s": [
+  4.6813567950547025e-07,
+  9.134780977930733e-07,
+  1.3565281983620755e-06
+ ]
+}

@@ -1,0 +1,25 @@
+partdown 3
+part "Bracket front ur" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 3.2 mm"
+  // plate 1 of the double-shear bracket
+  sketch plate0_plan on xy(-10.4 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [24.755 mm, 30.01 mm]], width: 26 mm) }
+  plate0 = extrude(plate0_plan, 3.2 mm)
+  // plate 2 of the double-shear bracket
+  sketch plate1_plan on xy(7.2 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [25.535 mm, 29.983 mm]], width: 26 mm) }
+  plate1 = extrude(plate1_plan, 3.2 mm)
+  // clears fbs_up3_l
+  cope_fbs_up3_l = cut(along: [[27.46 mm, 29.965 mm, 2.96 mm], [8.281 mm, 23.931 mm, 135.09 mm]], d: 25.95 mm)
+  // clears fbs_vert2_l
+  cope_fbs_vert2_l = cut(along: [[85.529 mm, -198.346 mm, -5.866 mm], [27.07 mm, 30.888 mm, 3.99 mm]], d: 25.95 mm)
+  // clears fbs_diag3_l
+  cope_fbs_diag3_l = cut(along: [[27.138 mm, 30.831 mm, 3.576 mm], [83.628 mm, -257.78 mm, 121.443 mm]], d: 25.95 mm)
+  // clears fbn_v_l
+  cope_fbn_v_l = cut(along: [[10.259 mm, 258.362 mm, -112.529 mm], [27.383 mm, 29.031 mm, 4.402 mm]], d: 25.95 mm)
+  // the bolt passes through both plates
+  bolt_hole = hole(xy(40 mm), at: [0, 0], d: 8 mm)
+  // fits the frame tube
+  cope = cut(along: [[-28.022 mm, 31.855 mm, -271.503 mm], [27.316 mm, 29.92 mm, 3.949 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

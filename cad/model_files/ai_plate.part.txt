@@ -1,0 +1,12 @@
+partdown 3
+part "Anti-intrusion plate" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#aeb4ba"
+  made by laser
+  designation "4130 sheet 0.063 in, eight 5/16 bolts through welded sleeves"
+  // bolted, not welded: the 2027 sheet forbids welding it to round tubes
+  sketch p on xz(499.3 mm) { o = rect(400 mm, 310 mm, center: [0, 280 mm], corner: 12.7 mm) }
+  plate = extrude(p, 1.6 mm, down: true)
+  bolt_holes = hole(xz(517.7 mm), at: [[187.3 mm, 170 mm], [187.3 mm, 225 mm], [187.3 mm, 280 mm], [187.3 mm, 335 mm], [-187.3 mm, 170 mm], [-187.3 mm, 225 mm], [-187.3 mm, 280 mm], [-187.3 mm, 335 mm]], d: 8.2 mm, depth: 40 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 3
+part "Head restraint" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by laser
+  mass 800 g
+  designation "Plate 3 mm, pad SFI 45.2 foam, 50 mm"
+  sketch pad_plan on xz(-1132 mm) { p = rect(152 mm, 284 mm, center: [0, 890 mm], corner: 14 mm) }
+  pad = extrude(pad_plan, 50 mm)
+  sketch plate_plan on xz(-1135.2 mm) { p = rect(160 mm, 292 mm, center: [0, 890 mm], corner: 10 mm) }
+  plate = extrude(plate_plan, 3 mm)
+  color pad "#2d2f33"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

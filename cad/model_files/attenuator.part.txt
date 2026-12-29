@@ -1,0 +1,11 @@
+partdown 3
+part "Impact attenuator" {
+  material "Impaxx 700 foam" (density: 45 kg/m3)
+  color "#5aa0d6"
+  bought
+  designation "Standard foam impact attenuator FSAE-IA-12"
+  sketch base on xz(499.3 mm) { o = rect(355.6 mm, 304.8 mm, center: [0, 280 mm]) }
+  sketch front on xz(753.3 mm) { o = rect(203 mm, 102 mm, center: [0, 280 mm]) }
+  foam = loft([base, front])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

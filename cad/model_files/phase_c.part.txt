@@ -1,0 +1,9 @@
+partdown 3
+part "High voltage cable phase c" {
+  material "cable" (density: 3500 kg/m3)
+  color "#ff7a00"
+  bought
+  designation "Orange shielded cable, motor lead 2 AWG in orange conduit"
+  cable = tube(along: spline([[-107 mm, 1416 mm, 362 mm], [-107 mm, 1410 mm, 440 mm], [-90 mm, 1376 mm, 530 mm], [-24 mm, 1343 mm, 546 mm], [0, 1343 mm, 544 mm], [12 mm, 1345 mm, 535 mm], [18 mm, 1346 mm, 522 mm]]), d: 12 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+partdown 3
+part "Pack fuse" {
+  material "ceramic" (density: 2300 kg/m3)
+  color "#e4e0d2"
+  bought
+  designation "Eaton Bussmann FWA-300B"
+  body = tube(along: [[-40 mm, 1010 mm, 150 mm], [40 mm, 1010 mm, 150 mm]], d: 38 mm)
+  sketch tab_a_plan on xy(148 mm) { o = rect(24 mm, 24 mm, center: [-50 mm, 1010 mm]) }
+  tab_a = extrude(tab_a_plan, 4 mm)
+  sketch tab_b_plan on xy(148 mm) { o = rect(24 mm, 24 mm, center: [50 mm, 1010 mm]) }
+  tab_b = extrude(tab_b_plan, 4 mm)
+  sketch rest_plan on xy(98.2 mm) { o = rect(60 mm, 30 mm, center: [0, 1010 mm]) }
+  rest = extrude(rest_plan, 35.8 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

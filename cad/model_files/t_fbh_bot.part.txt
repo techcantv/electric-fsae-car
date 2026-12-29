@@ -1,0 +1,10 @@
+partdown 3
+part "Tube fbh bot" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.065 in"
+  // front bulkhead
+  pipe = tube(along: [[200 mm, -485 mm, 137.7 mm], [-200 mm, -485 mm, 137.7 mm]], d: 25.4 mm, wall: 1.651 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,9 @@
+partdown 3
+part "High voltage cable hv plus" {
+  material "cable" (density: 3500 kg/m3)
+  color "#ff7a00"
+  bought
+  designation "Orange shielded cable, 70 mm2"
+  cable = tube(along: spline([[232 mm, 1209 mm, 284 mm], [232 mm, 1208 mm, 320 mm], [231 mm, 1190 mm, 392 mm], [229 mm, 1186 mm, 430 mm], [228 mm, 1190 mm, 500 mm], [230 mm, 1230 mm, 585 mm], [228 mm, 1330 mm, 622 mm], [212 mm, 1428 mm, 575 mm], [193 mm, 1456 mm, 502 mm]]), d: 15 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

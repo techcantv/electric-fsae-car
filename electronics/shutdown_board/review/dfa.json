@@ -1,0 +1,3967 @@
+{
+ "source": "fsae_ev_shutdown_board.kicad_pcb",
+ "profile": "jlcpcb",
+ "target": "10 boards",
+ "date": "2026-12-28T13:02:06",
+ "violations": [
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C432929 C3225X7R1H106KT000E (10uF 50V): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "C1, C2, C92"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C1",
+    "C2",
+    "C92"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C125847 CC0805KKX7R9BB225 (2.2uF): extended part, $3 loading fee \u00b7 fix: basic alternative C377773 CL21A225KBQNNNE: 2.2uF 50V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "items": [
+    {
+     "description": "C4, C7, C10, C13, C17, C21, C25"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C4",
+    "C7",
+    "C10",
+    "C13",
+    "C17",
+    "C21",
+    "C25"
+   ],
+   "net": "",
+   "fix": "basic alternative C377773 CL21A225KBQNNNE: 2.2uF 50V X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C100042 CC0603KRX7R9BB103 (10nF): extended part, $3 loading fee \u00b7 fix: basic alternative C57112 0603B103K500NT: 10nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "items": [
+    {
+     "description": "C18, C22, C31, C33, C35, C36, C37, C38, C39, C43, C44, C45, C52, C53, C54, C71, C78, C88, C89, C90, C91, C94"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C18",
+    "C22",
+    "C31",
+    "C33",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C43",
+    "C44",
+    "C45",
+    "C52",
+    "C53",
+    "C54",
+    "C71",
+    "C78",
+    "C88",
+    "C89",
+    "C90",
+    "C91",
+    "C94"
+   ],
+   "net": "",
+   "fix": "basic alternative C57112 0603B103K500NT: 10nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C107093 CC0603KRX7R9BB473 (47nF): extended part, $3 loading fee \u00b7 fix: basic alternative C1622 CL10B473KB8NNNC: 47nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "items": [
+    {
+     "description": "C26, C28"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C26",
+    "C28"
+   ],
+   "net": "",
+   "fix": "basic alternative C1622 CL10B473KB8NNNC: 47nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C354262 CC0805KKX7R8BB475 (4.7uF): extended part, $3 loading fee \u00b7 fix: basic alternative C1779 CL21A475KAQNNNE: 25V 4.7uF X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "items": [
+    {
+     "description": "C42"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C42"
+   ],
+   "net": "",
+   "fix": "basic alternative C1779 CL21A475KAQNNNE: 25V 4.7uF X5R \u00b110% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C354262 (4.7uF): minimum order 20, the order is 10: 10 extra pieces ($0.71)",
+   "items": [
+    {
+     "description": "C42"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C42"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C97946 GRM31C5C1H104JA01L (100nF C0G): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "C46, C47, C48, C49, C55, C56, C57, C58, C83"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C55",
+    "C56",
+    "C57",
+    "C58",
+    "C83"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C559769 CC0603KRX7R9BB105 (1uF): extended part, $3 loading fee \u00b7 fix: basic alternative C15849 CL10A105KB8NNNC: 1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+   "items": [
+    {
+     "description": "C61, C67, C72, C74, C79, C80, C81"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C61",
+    "C67",
+    "C72",
+    "C74",
+    "C79",
+    "C80",
+    "C81"
+   ],
+   "net": "",
+   "fix": "basic alternative C15849 CL10A105KB8NNNC: 1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C100040 CC0603KRX7R9BB102 (1nF): extended part, $3 loading fee \u00b7 fix: basic alternative C1588 CL10B102KB8NNNC: -55\u2103~+125\u2103 1nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT RO",
+   "items": [
+    {
+     "description": "C63, C65, C69, C76"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C63",
+    "C65",
+    "C69",
+    "C76"
+   ],
+   "net": "",
+   "fix": "basic alternative C1588 CL10B102KB8NNNC: -55\u2103~+125\u2103 1nF 50V X7R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT RO"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C78430 SMCJ24CA/TR13 (SMCJ24CA): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D1"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D1"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C173429 BZT52C12 (12V): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D2"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D2"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C173429 (12V): minimum order 15, the order is 10: 5 extra pieces ($0.08)",
+   "items": [
+    {
+     "description": "D2"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D2"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.msl",
+   "severity": "warning",
+   "level": "low",
+   "description": "C173429 BZT52C12: MSL 3: the assembler bakes it when the reel was opened",
+   "items": [
+    {
+     "description": "D2"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D2"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C20555 1SMA5919BT3G (5.6V 1.5W): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D3, D4, D5, D6"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C40919 BAV199,215 (BAV199): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D7, D8, D9, D10, D14, D15, D20, D23, D24"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D14",
+    "D15",
+    "D20",
+    "D23",
+    "D24"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C173405 BZT52C6V2 (6.2V): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D11, D12, D13"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D11",
+    "D12",
+    "D13"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.msl",
+   "severity": "warning",
+   "level": "low",
+   "description": "C173405 BZT52C6V2: MSL 3: the assembler bakes it when the reel was opened",
+   "items": [
+    {
+     "description": "D11, D12, D13"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D11",
+    "D12",
+    "D13"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C37704 BAT54C,215 (BAT54C): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D16, D17"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D16",
+    "D17"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C85084 BAT54,215 (BAT54): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D18, D19, D21, D22"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D18",
+    "D19",
+    "D21",
+    "D22"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C130910 BAT54A,215 (BAT54A): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D25, D26"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D25",
+    "D26"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C2986059 19-217/GHC-YR1S2/6T (green): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "D101, D102, D103, D104"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D101",
+    "D102",
+    "D103",
+    "D104"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.msl",
+   "severity": "warning",
+   "level": "low",
+   "description": "C2986059 19-217/GHC-YR1S2/6T: MSL 3: the assembler bakes it when the reel was opened",
+   "items": [
+    {
+     "description": "D101, D102, D103, D104"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D101",
+    "D102",
+    "D103",
+    "D104"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C48467 0451005.MRL (5A): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "F1"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "F1"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C1564126 G2RL-1A-E DC12 (G2RL-1A-E DC12): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "K1, K2, K3, K4, K5, K6"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C233433 SZNUD3124LT1G (SZNUD3124): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "Q1, Q2, Q3, Q4, Q5, Q6"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C236892 FDD5614P (FDD5614P): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "Q7"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q7"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C81464 MMBT3904LT1G (MMBT3904): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "Q8, Q10"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q8",
+    "Q10"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C53444 MMBT3906LT1G (MMBT3906): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "Q9"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q9"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C35218 25121WF1000T4E (100 1W): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R2, R3, R4, R5"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C227910 AC0603FR-0745K3L (45.3k): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R21"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R21"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C227910 (45.3k): minimum order 20, the order is 10: 10 extra pieces ($0.03)",
+   "items": [
+    {
+     "description": "R21"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R21"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C326727 RT0603BRD0737K4L (37.4k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R31, R45"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R31",
+    "R45"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C95204 RT0603BRD0710KL (10k 0.1%): extended part, $3 loading fee \u00b7 fix: basic alternative C25804 0603WAF1002T5E: -55\u2103~+155\u2103 100mW 10k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor -",
+   "items": [
+    {
+     "description": "R32, R42, R46, R55"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R32",
+    "R42",
+    "R46",
+    "R55"
+   ],
+   "net": "",
+   "fix": "basic alternative C25804 0603WAF1002T5E: -55\u2103~+155\u2103 100mW 10k\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor -"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C861089 RT0603BRD0711K8L (11.8k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R35, R37"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R35",
+    "R37"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C728587 RT0603BRD0726K7L (26.7k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R36"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R36"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C728587 (26.7k 0.1%): minimum order 20, the order is 10: 10 extra pieces ($0.42)",
+   "items": [
+    {
+     "description": "R36"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R36"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C335092 ARG03BTC1004 (1M 0.1%): extended part, $3 loading fee \u00b7 fix: basic alternative C22935 0603WAF1004T5E: -55\u2103~+155\u2103 100mW 1M\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - ",
+   "items": [
+    {
+     "description": "R40, R53"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R40",
+    "R53"
+   ],
+   "net": "",
+   "fix": "basic alternative C22935 0603WAF1004T5E: -55\u2103~+155\u2103 100mW 1M\u03a9 75V Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - "
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C855670 AT0603BRD0719K6L (19.6k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R43, R56"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R43",
+    "R56"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C861768 RT0603BRE0723K2L (23.2k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R48, R50"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R48",
+    "R50"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C861380 RT0603BRD073K57L (3.57k 0.1%): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R49"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R49"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C861380 (3.57k 0.1%): minimum order 20, the order is 10: 10 extra pieces ($0.39)",
+   "items": [
+    {
+     "description": "R49"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R49"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C123423 RC0603FR-074M7L (4.7M): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R51"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R51"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C123423 (4.7M): minimum order 20, the order is 10: 10 extra pieces ($0.02)",
+   "items": [
+    {
+     "description": "R51"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R51"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C4190 (2.2k): minimum order 20, the order is 10: 10 extra pieces ($0.01)",
+   "items": [
+    {
+     "description": "R67"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R67"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C185373 RC0603FR-0713K3L (13.3k): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R70"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R70"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C185373 (13.3k): minimum order 20, the order is 10: 10 extra pieces ($0.02)",
+   "items": [
+    {
+     "description": "R70"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R70"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C17891 1206W4F1201T5E (1.2k 1206): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R78"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R78"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C17891 (1.2k 1206): minimum order 15, the order is 10: 5 extra pieces ($0.02)",
+   "items": [
+    {
+     "description": "R78"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R78"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C23242 (75k): minimum order 20, the order is 10: 10 extra pieces ($0.01)",
+   "items": [
+    {
+     "description": "R81"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R81"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C22812 0603WAF1652T5E (16.5k): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R82"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R82"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C22812 (16.5k): minimum order 20, the order is 10: 10 extra pieces ($0.02)",
+   "items": [
+    {
+     "description": "R82"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R82"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C131052 RC0603FR-078K06L (8.06k): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R83"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R83"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C131052 (8.06k): minimum order 20, the order is 10: 10 extra pieces ($0.03)",
+   "items": [
+    {
+     "description": "R83"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R83"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C14890 0603WAF7322T5E (73.2k): extended part, $3 loading fee \u00b7 fix: no basic part with this value and package: accept the fee or change the value",
+   "items": [
+    {
+     "description": "R85"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R85"
+   ],
+   "net": "",
+   "fix": "no basic part with this value and package: accept the fee or change the value"
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C14890 (73.2k): minimum order 20, the order is 10: 10 extra pieces ($0.02)",
+   "items": [
+    {
+     "description": "R85"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R85"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.min-qty",
+   "severity": "warning",
+   "level": "low",
+   "description": "C22807 (150k): minimum order 20, the order is 10: 10 extra pieces ($0.01)",
+   "items": [
+    {
+     "description": "R86"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "R86"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C513030 NCV4264-2CST50T3G (NCV4264-2C): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U1, U2, U3, U4"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.msl",
+   "severity": "warning",
+   "level": "low",
+   "description": "C513030 NCV4264-2CST50T3G: MSL 3: the assembler bakes it when the reel was opened",
+   "items": [
+    {
+     "description": "U1, U2, U3, U4"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C976300 TLE4250-2G (TLE4250-2G): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U5, U6, U7"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U5",
+    "U6",
+    "U7"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C125816 MCP6002T-E/SN (MCP6002): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U8"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U8"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C3658714 TLV9024RTER (TLV9024): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U12, U13, U14, U15"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U12",
+    "U13",
+    "U14",
+    "U15"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C5588 74HC02D,653 (74HC02): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U16, U17"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U16",
+    "U17"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C547153 74HC74D-Q100,118 (74HC74): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U18, U19, U20, U21, U25"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U18",
+    "U19",
+    "U20",
+    "U21",
+    "U25"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C3658791 TLV9022QDRQ1 (TLV9022): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U22, U23"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U22",
+    "U23"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C5649 74HC4060D,653 (74HC4060): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U24"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U24"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C6816 SN74HC10DR (74HC10): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U26"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U26"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C5586 74HC00D,653 (74HC00): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U27"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U27"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C534815 BTS5200-4EKA (BTS5200-4EKA): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U28"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U28"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.msl",
+   "severity": "warning",
+   "level": "low",
+   "description": "C534815 BTS5200-4EKA: MSL 3: the assembler bakes it when the reel was opened",
+   "items": [
+    {
+     "description": "U28"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U28"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C2864779 SN74HCS244QPWRQ1 (74HCS244): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U29"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U29"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C143595 MAX809LEUR+T (MAX809L): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U30, U31, U32, U33"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U30",
+    "U31",
+    "U32",
+    "U33"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.extended-part",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C426700 74HC1G14GW,125 (74HC1G14): extended part, $3 loading fee \u00b7 fix: accept the loading fee",
+   "items": [
+    {
+     "description": "U34, U35, U36"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U34",
+    "U35",
+    "U36"
+   ],
+   "net": "",
+   "fix": "accept the loading fee"
+  },
+  {
+   "type": "dfa.rotation-unknown",
+   "severity": "warning",
+   "level": "medium",
+   "description": "Relay_SPST_Omron_G2RL-1A-E: nobody has measured how JLCPCB turns this package, so it goes out at KiCad's own angle, which may be wrong \u00b7 fix: turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc",
+   "items": [
+    {
+     "description": "K1, K2, K3, K4, K5, K6"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6"
+   ],
+   "net": "",
+   "fix": "turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc"
+  },
+  {
+   "type": "dfa.rotation-unknown",
+   "severity": "warning",
+   "level": "medium",
+   "description": "TO-252-2: nobody has measured how JLCPCB turns this package, so it goes out at KiCad's own angle, which may be wrong \u00b7 fix: turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc",
+   "items": [
+    {
+     "description": "Q7"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q7"
+   ],
+   "net": "",
+   "fix": "turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc"
+  },
+  {
+   "type": "dfa.rotation-unknown",
+   "severity": "warning",
+   "level": "medium",
+   "description": "SOT-223-3_TabPin2: nobody has measured how JLCPCB turns this package, so it goes out at KiCad's own angle, which may be wrong \u00b7 fix: turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc",
+   "items": [
+    {
+     "description": "U1, U2, U3, U4"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "net": "",
+   "fix": "turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc"
+  },
+  {
+   "type": "dfa.rotation-unknown",
+   "severity": "warning",
+   "level": "medium",
+   "description": "Infineon_PG-DSO-14-48-EP: nobody has measured how JLCPCB turns this package, so it goes out at KiCad's own angle, which may be wrong \u00b7 fix: turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc",
+   "items": [
+    {
+     "description": "U28"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U28"
+   ],
+   "net": "",
+   "fix": "turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc"
+  },
+  {
+   "type": "dfa.rotation-unknown",
+   "severity": "warning",
+   "level": "medium",
+   "description": "SOT-353_SC-70-5: nobody has measured how JLCPCB turns this package, so it goes out at KiCad's own angle, which may be wrong \u00b7 fix: turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc",
+   "items": [
+    {
+     "description": "U34, U35, U36"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U34",
+    "U35",
+    "U36"
+   ],
+   "net": "",
+   "fix": "turn it in the placement preview of the order until pin 1 and the pads match; then add the angle to npi.fab.jlc"
+  },
+  {
+   "type": "dfa.rotation-unconfirmed",
+   "severity": "warning",
+   "level": "medium",
+   "description": "13 polarised two-pin part(s) placed at an angle nobody has seen in JLCPCB's viewer; turned the wrong way round they still sit on their pads: D1 (D_SMC); D2, D11, D12, D13 (D_SOD-123); D3, D4, D5, D6 (D_SMA); D101, D102, D103, D104 (LED_0603_1608Metric) \u00b7 fix: compare the mark (cathode, plus, pin 1) of each with the board in the order's placement preview",
+   "items": [
+    {
+     "description": "D1, D2, D11, D12, D13, D3, D4, D5, D6, D101, D102, D103, D104"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D1",
+    "D2",
+    "D11",
+    "D12",
+    "D13",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D101",
+    "D102",
+    "D103",
+    "D104"
+   ],
+   "net": "",
+   "fix": "compare the mark (cathode, plus, pin 1) of each with the board in the order's placement preview"
+  },
+  {
+   "type": "dfa.rotation-unconfirmed",
+   "severity": "warning",
+   "level": "low",
+   "description": "48 IC(s) and connector(s) placed at the angle their footprint name suggests, which depends on the LCSC part and not on the package: D7, D8, D9, D10, D14, D15, D20, D23, D24, D16, D17, D18, D19, D21, D22, D25, D26, Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q10, Q9, U30, U31, U32, U33 (SOT-23); U8, U22, U23 (SOIC-8_3.9x4.9mm_P1.27mm); U12, U13, U14, U15 (WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm); U16, U17, U18, U19, U20, U21, U25, U26, U27 (SOIC-14_3.9x8.7mm_P1.27mm); U24 (SOIC-16_3.9x9.9mm_P1.27mm); U29 (TSSOP-20_4.4x6.5mm_P0.65mm) \u00b7 fix: compare the mark (cathode, plus, pin 1) of each with the board in the order's placement preview",
+   "items": [
+    {
+     "description": "D7, D8, D9, D10, D14, D15, D20, D23, D24, D16, D17, D18, D19, D21, D22, D25, D26, Q1, Q2, Q3, Q4, Q5, Q6, Q8, Q10, Q9, U30, U31, U32, U33, U8, U22, U23, U12, U13, U14, U15, U16, U17, U18, U19, U20, U21, U25, U26, U27, U24, U29"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D14",
+    "D15",
+    "D20",
+    "D23",
+    "D24",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D21",
+    "D22",
+    "D25",
+    "D26",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q8",
+    "Q10",
+    "Q9",
+    "U30",
+    "U31",
+    "U32",
+    "U33",
+    "U8",
+    "U22",
+    "U23",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U16",
+    "U17",
+    "U18",
+    "U19",
+    "U20",
+    "U21",
+    "U25",
+    "U26",
+    "U27",
+    "U24",
+    "U29"
+   ],
+   "net": "",
+   "fix": "compare the mark (cathode, plus, pin 1) of each with the board in the order's placement preview"
+  },
+  {
+   "type": "dfa.centroid-offset",
+   "severity": "warning",
+   "level": "medium",
+   "description": "Relay_SPST_Omron_G2RL-1A-E: KiCad's origin is 13.05 mm from the centre of the copper (x +3.75, y +12.50 mm in the footprint) and JLCPCB places parts by that centre: the part lands off its pads \u00b7 fix: check it in the order's placement preview; add (\"Relay_SPST_Omron_G2RL-1A-E\", 3.75, 12.50) to npi.fab.jlc.OFFSETS when the part sits off its pads there",
+   "items": [
+    {
+     "description": "K1, K2, K3, K4, K5, K6"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6"
+   ],
+   "net": "",
+   "fix": "check it in the order's placement preview; add (\"Relay_SPST_Omron_G2RL-1A-E\", 3.75, 12.50) to npi.fab.jlc.OFFSETS when the part sits off its pads there"
+  },
+  {
+   "type": "dfa.centroid-offset",
+   "severity": "warning",
+   "level": "medium",
+   "description": "TO-252-2: KiCad's origin is 0.84 mm from the centre of the copper (x -0.84, y +0.00 mm in the footprint) and JLCPCB places parts by that centre: the part lands off its pads \u00b7 fix: check it in the order's placement preview; add (\"TO-252-2\", -0.84, 0.00) to npi.fab.jlc.OFFSETS when the part sits off its pads there",
+   "items": [
+    {
+     "description": "Q7"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "Q7"
+   ],
+   "net": "",
+   "fix": "check it in the order's placement preview; add (\"TO-252-2\", -0.84, 0.00) to npi.fab.jlc.OFFSETS when the part sits off its pads there"
+  },
+  {
+   "type": "dfa.hand-solder",
+   "severity": "warning",
+   "level": "low",
+   "description": "11 hand-soldered lines (11 parts): J1 12V IN (reference prefix J); J2 BSPD (reference prefix J); J3 IMD (reference prefix J); J4 BMS (reference prefix J); J5 BRAKE 1 (reference prefix J); J6 BRAKE 2 (reference prefix J); J7 CURRENT (reference prefix J); J8 BMS IMD RESET (reference prefix J); J9 LAMPS (reference prefix J); J10 TO VCU (reference prefix J); J11 BRAKE COPY (reference prefix J)",
+   "items": [
+    {
+     "description": "J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10",
+    "J11"
+   ],
+   "net": "",
+   "fix": ""
+  },
+  {
+   "type": "dfa.package-mismatch",
+   "severity": "ignore",
+   "level": "high",
+   "description": "C426700 74HC1G14GW,125 is TSSOP-5, the footprint is SOT-353_SC-70-5 \u00b7 fix: fix the footprint or the number \u00b7 waived: Nexperia calls SOT353-1 'TSSOP5': 2.1 x 1.25 mm body, 0.65 mm pitch, the same land as SOT-353 / SC-70-5",
+   "items": [
+    {
+     "description": "U34, U35, U36"
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "U34",
+    "U35",
+    "U36"
+   ],
+   "net": "",
+   "fix": "fix the footprint or the number",
+   "note": "Nexperia calls SOT353-1 'TSSOP5': 2.1 x 1.25 mm body, 0.65 mm pitch, the same land as SOT-353 / SC-70-5",
+   "waived": true
+  }
+ ],
+ "unconnected_items": [],
+ "schematic_parity": [],
+ "summary": {
+  "high": 0,
+  "medium": 61,
+  "low": 21,
+  "waived": 1,
+  "findings": 82,
+  "ok": true
+ },
+ "quantity": 10,
+ "parts_usd": 38.85,
+ "extended": 53,
+ "extended_fee_usd": 159.0,
+ "sides": {
+  "top": 308,
+  "bottom": 0
+ },
+ "fiducials": {
+  "top": 2,
+  "bottom": 0
+ },
+ "lines": [
+  {
+   "refs": [
+    "C1",
+    "C2",
+    "C92"
+   ],
+   "qty": 3,
+   "value": "10uF 50V",
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "package": "C_1210_3225Metric",
+   "lcsc": "C432929",
+   "mpn": "C3225X7R1H106KT000E",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 18797,
+   "catalogue_package": "1210",
+   "package_ok": true,
+   "unit_usd": 0.21,
+   "line_usd": 0.63,
+   "height_mm": 2.5,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C3",
+    "C6",
+    "C9",
+    "C12",
+    "C15",
+    "C16",
+    "C19",
+    "C20",
+    "C23",
+    "C24",
+    "C27",
+    "C29",
+    "C30",
+    "C32",
+    "C34",
+    "C40",
+    "C41",
+    "C50",
+    "C51",
+    "C59",
+    "C60",
+    "C62",
+    "C64",
+    "C66",
+    "C68",
+    "C70",
+    "C73",
+    "C75",
+    "C77",
+    "C82",
+    "C84",
+    "C85",
+    "C86",
+    "C87",
+    "C93",
+    "C95",
+    "C96",
+    "C97",
+    "C98",
+    "C99",
+    "C100",
+    "C101"
+   ],
+   "qty": 42,
+   "value": "100nF",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "package": "C_0603_1608Metric",
+   "lcsc": "C14663",
+   "mpn": "CC0603KRX7R9BB104",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 36328502,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0044,
+   "line_usd": 0.1848,
+   "height_mm": 0.9,
+   "sides": {
+    "top": 42
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "C4",
+    "C7",
+    "C10",
+    "C13",
+    "C17",
+    "C21",
+    "C25"
+   ],
+   "qty": 7,
+   "value": "2.2uF",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "package": "C_0805_2012Metric",
+   "lcsc": "C125847",
+   "mpn": "CC0805KKX7R9BB225",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 105851,
+   "catalogue_package": "0805",
+   "package_ok": true,
+   "unit_usd": 0.0589,
+   "line_usd": 0.4123,
+   "height_mm": 1.45,
+   "sides": {
+    "top": 7
+   },
+   "alternative": "C377773",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C5",
+    "C8",
+    "C11",
+    "C14"
+   ],
+   "qty": 4,
+   "value": "10uF",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "package": "C_0805_2012Metric",
+   "lcsc": "C15850",
+   "mpn": "CL21A106KAYNNNE",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 9499645,
+   "catalogue_package": "0805",
+   "package_ok": true,
+   "unit_usd": 0.0221,
+   "line_usd": 0.0884,
+   "height_mm": 1.45,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "C18",
+    "C22",
+    "C31",
+    "C33",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C43",
+    "C44",
+    "C45",
+    "C52",
+    "C53",
+    "C54",
+    "C71",
+    "C78",
+    "C88",
+    "C89",
+    "C90",
+    "C91",
+    "C94"
+   ],
+   "qty": 22,
+   "value": "10nF",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "package": "C_0603_1608Metric",
+   "lcsc": "C100042",
+   "mpn": "CC0603KRX7R9BB103",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 4264055,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0033,
+   "line_usd": 0.0726,
+   "height_mm": 0.9,
+   "sides": {
+    "top": 22
+   },
+   "alternative": "C57112",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C26",
+    "C28"
+   ],
+   "qty": 2,
+   "value": "47nF",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "package": "C_0603_1608Metric",
+   "lcsc": "C107093",
+   "mpn": "CC0603KRX7R9BB473",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 803287,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0023,
+   "line_usd": 0.0046,
+   "height_mm": 0.9,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "C1622",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C42"
+   ],
+   "qty": 1,
+   "value": "4.7uF",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "package": "C_0805_2012Metric",
+   "lcsc": "C354262",
+   "mpn": "CC0805KKX7R8BB475",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 314119,
+   "catalogue_package": "0805",
+   "package_ok": true,
+   "unit_usd": 0.0715,
+   "line_usd": 0.0715,
+   "height_mm": 1.45,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "C1779",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C55",
+    "C56",
+    "C57",
+    "C58",
+    "C83"
+   ],
+   "qty": 9,
+   "value": "100nF C0G",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric",
+   "package": "C_1206_3216Metric",
+   "lcsc": "C97946",
+   "mpn": "GRM31C5C1H104JA01L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 187063,
+   "catalogue_package": "1206",
+   "package_ok": true,
+   "unit_usd": 0.1553,
+   "line_usd": 1.3977,
+   "height_mm": 1.6,
+   "sides": {
+    "top": 9
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C61",
+    "C67",
+    "C72",
+    "C74",
+    "C79",
+    "C80",
+    "C81"
+   ],
+   "qty": 7,
+   "value": "1uF",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "package": "C_0603_1608Metric",
+   "lcsc": "C559769",
+   "mpn": "CC0603KRX7R9BB105",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 448779,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.038,
+   "line_usd": 0.266,
+   "height_mm": 0.9,
+   "sides": {
+    "top": 7
+   },
+   "alternative": "C15849",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "C63",
+    "C65",
+    "C69",
+    "C76"
+   ],
+   "qty": 4,
+   "value": "1nF",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "package": "C_0603_1608Metric",
+   "lcsc": "C100040",
+   "mpn": "CC0603KRX7R9BB102",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 1269211,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0042,
+   "line_usd": 0.0168,
+   "height_mm": 0.9,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "C1588",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D1"
+   ],
+   "qty": 1,
+   "value": "SMCJ24CA",
+   "footprint": "Diode_SMD:D_SMC",
+   "package": "D_SMC",
+   "lcsc": "C78430",
+   "mpn": "SMCJ24CA/TR13",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 74525,
+   "catalogue_package": "SMC(DO-214AB)",
+   "package_ok": true,
+   "unit_usd": 0.1149,
+   "line_usd": 0.1149,
+   "height_mm": 2.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D2"
+   ],
+   "qty": 1,
+   "value": "12V",
+   "footprint": "Diode_SMD:D_SOD-123",
+   "package": "D_SOD-123",
+   "lcsc": "C173429",
+   "mpn": "BZT52C12",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 178086,
+   "catalogue_package": "SOD-123",
+   "package_ok": true,
+   "unit_usd": 0.0161,
+   "line_usd": 0.0161,
+   "height_mm": null,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty",
+    "dfa.msl"
+   ]
+  },
+  {
+   "refs": [
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+   ],
+   "qty": 4,
+   "value": "5.6V 1.5W",
+   "footprint": "Diode_SMD:D_SMA",
+   "package": "D_SMA",
+   "lcsc": "C20555",
+   "mpn": "1SMA5919BT3G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 22972,
+   "catalogue_package": "SMA",
+   "package_ok": true,
+   "unit_usd": 0.162,
+   "line_usd": 0.648,
+   "height_mm": 2.4,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D14",
+    "D15",
+    "D20",
+    "D23",
+    "D24"
+   ],
+   "qty": 9,
+   "value": "BAV199",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C40919",
+   "mpn": "BAV199,215",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 116532,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0326,
+   "line_usd": 0.2934,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 9
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D11",
+    "D12",
+    "D13"
+   ],
+   "qty": 3,
+   "value": "6.2V",
+   "footprint": "Diode_SMD:D_SOD-123",
+   "package": "D_SOD-123",
+   "lcsc": "C173405",
+   "mpn": "BZT52C6V2",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 128536,
+   "catalogue_package": "SOD-123",
+   "package_ok": true,
+   "unit_usd": 0.0166,
+   "line_usd": 0.0498,
+   "height_mm": null,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.msl"
+   ]
+  },
+  {
+   "refs": [
+    "D16",
+    "D17"
+   ],
+   "qty": 2,
+   "value": "BAT54C",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C37704",
+   "mpn": "BAT54C,215",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 695043,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0121,
+   "line_usd": 0.0242,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D18",
+    "D19",
+    "D21",
+    "D22"
+   ],
+   "qty": 4,
+   "value": "BAT54",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C85084",
+   "mpn": "BAT54,215",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 18354,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0179,
+   "line_usd": 0.0716,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D25",
+    "D26"
+   ],
+   "qty": 2,
+   "value": "BAT54A",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C130910",
+   "mpn": "BAT54A,215",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 142265,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0177,
+   "line_usd": 0.0354,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "D101",
+    "D102",
+    "D103",
+    "D104"
+   ],
+   "qty": 4,
+   "value": "green",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "package": "LED_0603_1608Metric",
+   "lcsc": "C2986059",
+   "mpn": "19-217/GHC-YR1S2/6T",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 1311978,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0168,
+   "line_usd": 0.0672,
+   "height_mm": 0.6,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.msl"
+   ]
+  },
+  {
+   "refs": [
+    "F1"
+   ],
+   "qty": 1,
+   "value": "5A",
+   "footprint": "Fuse:Fuse_Littelfuse-NANO2-451_453",
+   "package": "Fuse_Littelfuse-NANO2-451_453",
+   "lcsc": "C48467",
+   "mpn": "0451005.MRL",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 36907,
+   "catalogue_package": "2410",
+   "package_ok": null,
+   "unit_usd": 0.2077,
+   "line_usd": 0.2077,
+   "height_mm": null,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "J1"
+   ],
+   "qty": 1,
+   "value": "12V IN",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal",
+   "lcsc": "C192562",
+   "mpn": "436500200",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 3372,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.4903,
+   "line_usd": 0.4903,
+   "height_mm": 5.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J2"
+   ],
+   "qty": 1,
+   "value": "BSPD",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "lcsc": "C122413",
+   "mpn": "430450400",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 28758,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.3373,
+   "line_usd": 0.3373,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J3"
+   ],
+   "qty": 1,
+   "value": "IMD",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "lcsc": "C122413",
+   "mpn": "430450400",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 28758,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.3373,
+   "line_usd": 0.3373,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J4"
+   ],
+   "qty": 1,
+   "value": "BMS",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal",
+   "lcsc": "C122413",
+   "mpn": "430450400",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 28758,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.3373,
+   "line_usd": 0.3373,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J5"
+   ],
+   "qty": 1,
+   "value": "BRAKE 1",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal",
+   "lcsc": "C503478",
+   "mpn": "436500300",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 3134,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.4576,
+   "line_usd": 0.4576,
+   "height_mm": 5.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J6"
+   ],
+   "qty": 1,
+   "value": "BRAKE 2",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal",
+   "lcsc": "C503478",
+   "mpn": "436500300",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 3134,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.4576,
+   "line_usd": 0.4576,
+   "height_mm": 5.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J7"
+   ],
+   "qty": 1,
+   "value": "CURRENT",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-0600_2x03_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-0600_2x03_P3.00mm_Horizontal",
+   "lcsc": "C127367",
+   "mpn": "430450600",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 20161,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.4429,
+   "line_usd": 0.4429,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J8"
+   ],
+   "qty": 1,
+   "value": "BMS IMD RESET",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-1000_2x05_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-1000_2x05_P3.00mm_Horizontal",
+   "lcsc": "C122421",
+   "mpn": "430451000",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 4106,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.8972,
+   "line_usd": 0.8972,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J9"
+   ],
+   "qty": 1,
+   "value": "LAMPS",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-0800_2x04_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-0800_2x04_P3.00mm_Horizontal",
+   "lcsc": "C122422",
+   "mpn": "430450800",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 8500,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.5164,
+   "line_usd": 0.5164,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J10"
+   ],
+   "qty": 1,
+   "value": "TO VCU",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal",
+   "lcsc": "C277636",
+   "mpn": "430451200",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 4747,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 1.1456,
+   "line_usd": 1.1456,
+   "height_mm": 9.0,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "J11"
+   ],
+   "qty": 1,
+   "value": "BRAKE COPY",
+   "footprint": "Connector_Molex:Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal",
+   "package": "Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal",
+   "lcsc": "C277684",
+   "mpn": "436500400",
+   "class": "hand",
+   "hand": "reference prefix J",
+   "library": "extended",
+   "stock": 4592,
+   "catalogue_package": "Push-Pull,P=3mm",
+   "package_ok": null,
+   "unit_usd": 0.5262,
+   "line_usd": 0.5262,
+   "height_mm": 5.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6"
+   ],
+   "qty": 6,
+   "value": "G2RL-1A-E DC12",
+   "footprint": "Relay_THT:Relay_SPST_Omron_G2RL-1A-E",
+   "package": "Relay_SPST_Omron_G2RL-1A-E",
+   "lcsc": "C1564126",
+   "mpn": "G2RL-1A-E DC12",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 3629,
+   "catalogue_package": "DIP,28.8x12.5mm",
+   "package_ok": null,
+   "unit_usd": 1.2418,
+   "line_usd": 7.4508,
+   "height_mm": 15.7,
+   "sides": {
+    "top": 6
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6"
+   ],
+   "qty": 6,
+   "value": "SZNUD3124",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C233433",
+   "mpn": "SZNUD3124LT1G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 3405,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.3105,
+   "line_usd": 1.863,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 6
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "Q7"
+   ],
+   "qty": 1,
+   "value": "FDD5614P",
+   "footprint": "Package_TO_SOT_SMD:TO-252-2",
+   "package": "TO-252-2",
+   "lcsc": "C236892",
+   "mpn": "FDD5614P",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 3044,
+   "catalogue_package": "TO-252-2",
+   "package_ok": null,
+   "unit_usd": 0.6684,
+   "line_usd": 0.6684,
+   "height_mm": null,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "Q8",
+    "Q10"
+   ],
+   "qty": 2,
+   "value": "MMBT3904",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C81464",
+   "mpn": "MMBT3904LT1G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 988912,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0162,
+   "line_usd": 0.0324,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "Q9"
+   ],
+   "qty": 1,
+   "value": "MMBT3906",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C53444",
+   "mpn": "MMBT3906LT1G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 338009,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.0175,
+   "line_usd": 0.0175,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R1",
+    "R7",
+    "R9",
+    "R11",
+    "R13",
+    "R14",
+    "R16",
+    "R24",
+    "R26",
+    "R27",
+    "R28",
+    "R29",
+    "R34",
+    "R39",
+    "R52",
+    "R65",
+    "R66",
+    "R68",
+    "R69",
+    "R71",
+    "R72",
+    "R76",
+    "R77",
+    "R84",
+    "R87",
+    "R89",
+    "R96",
+    "R97",
+    "R98",
+    "R100",
+    "R114",
+    "R123"
+   ],
+   "qty": 32,
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C25804",
+   "mpn": "0603WAF1002T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 46282699,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0017,
+   "line_usd": 0.0544,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 32
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ],
+   "qty": 4,
+   "value": "100 1W",
+   "footprint": "Resistor_SMD:R_2512_6332Metric",
+   "package": "R_2512_6332Metric",
+   "lcsc": "C35218",
+   "mpn": "25121WF1000T4E",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 54894,
+   "catalogue_package": "2512",
+   "package_ok": true,
+   "unit_usd": 0.034,
+   "line_usd": 0.136,
+   "height_mm": 0.6,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R6",
+    "R8",
+    "R10",
+    "R12"
+   ],
+   "qty": 4,
+   "value": "100k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C25803",
+   "mpn": "0603WAF1003T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 17367767,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.002,
+   "line_usd": 0.008,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R15",
+    "R17",
+    "R18",
+    "R19",
+    "R23",
+    "R25",
+    "R41",
+    "R54",
+    "R60",
+    "R61",
+    "R64",
+    "R75",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R120",
+    "R121",
+    "R122",
+    "R124",
+    "R125",
+    "R126",
+    "R127"
+   ],
+   "qty": 24,
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C21190",
+   "mpn": "0603WAF1001T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 32778111,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0015,
+   "line_usd": 0.036,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 24
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R20",
+    "R22"
+   ],
+   "qty": 2,
+   "value": "1.5k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C22843",
+   "mpn": "0603WAF1501T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 1944262,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0015,
+   "line_usd": 0.003,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R21"
+   ],
+   "qty": 1,
+   "value": "45.3k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C227910",
+   "mpn": "AC0603FR-0745K3L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 24034,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0033,
+   "line_usd": 0.0033,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R30",
+    "R91",
+    "R92",
+    "R93",
+    "R94",
+    "R95"
+   ],
+   "qty": 6,
+   "value": "4.7k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C23162",
+   "mpn": "0603WAF4701T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 21843710,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0016,
+   "line_usd": 0.0096,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 6
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R31",
+    "R45"
+   ],
+   "qty": 2,
+   "value": "37.4k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C326727",
+   "mpn": "RT0603BRD0737K4L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 11813,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0301,
+   "line_usd": 0.0602,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R32",
+    "R42",
+    "R46",
+    "R55"
+   ],
+   "qty": 4,
+   "value": "10k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C95204",
+   "mpn": "RT0603BRD0710KL",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 1723977,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0251,
+   "line_usd": 0.1004,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "C25804",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R33",
+    "R38",
+    "R47"
+   ],
+   "qty": 3,
+   "value": "1M",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C22935",
+   "mpn": "0603WAF1004T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 5296609,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0016,
+   "line_usd": 0.0048,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R35",
+    "R37"
+   ],
+   "qty": 2,
+   "value": "11.8k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C861089",
+   "mpn": "RT0603BRD0711K8L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 8721,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0304,
+   "line_usd": 0.0608,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R36"
+   ],
+   "qty": 1,
+   "value": "26.7k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C728587",
+   "mpn": "RT0603BRD0726K7L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 8058,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0417,
+   "line_usd": 0.0417,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R40",
+    "R53"
+   ],
+   "qty": 2,
+   "value": "1M 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C335092",
+   "mpn": "ARG03BTC1004",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 62154,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0254,
+   "line_usd": 0.0508,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "C22935",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R43",
+    "R56"
+   ],
+   "qty": 2,
+   "value": "19.6k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C855670",
+   "mpn": "AT0603BRD0719K6L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 2814,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0653,
+   "line_usd": 0.1306,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R44",
+    "R57",
+    "R80"
+   ],
+   "qty": 3,
+   "value": "22k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C31850",
+   "mpn": "0603WAF2202T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 2166716,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.002,
+   "line_usd": 0.006,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R48",
+    "R50"
+   ],
+   "qty": 2,
+   "value": "23.2k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C861768",
+   "mpn": "RT0603BRE0723K2L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 5010,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0304,
+   "line_usd": 0.0608,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "R49"
+   ],
+   "qty": 1,
+   "value": "3.57k 0.1%",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C861380",
+   "mpn": "RT0603BRD073K57L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 4011,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0391,
+   "line_usd": 0.0391,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R51"
+   ],
+   "qty": 1,
+   "value": "4.7M",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C123423",
+   "mpn": "RC0603FR-074M7L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 278391,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0017,
+   "line_usd": 0.0017,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R58",
+    "R59",
+    "R62",
+    "R63",
+    "R73",
+    "R74",
+    "R79",
+    "R88",
+    "R90",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113"
+   ],
+   "qty": 21,
+   "value": "47k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C25819",
+   "mpn": "0603WAF4702T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 4582597,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0033,
+   "line_usd": 0.0693,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 21
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "R67"
+   ],
+   "qty": 1,
+   "value": "2.2k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C4190",
+   "mpn": "0603WAF2201T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 4077827,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0015,
+   "line_usd": 0.0015,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R70"
+   ],
+   "qty": 1,
+   "value": "13.3k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C185373",
+   "mpn": "RC0603FR-0713K3L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 222722,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0017,
+   "line_usd": 0.0017,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R78"
+   ],
+   "qty": 1,
+   "value": "1.2k 1206",
+   "footprint": "Resistor_SMD:R_1206_3216Metric",
+   "package": "R_1206_3216Metric",
+   "lcsc": "C17891",
+   "mpn": "1206W4F1201T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 101034,
+   "catalogue_package": "1206",
+   "package_ok": true,
+   "unit_usd": 0.0047,
+   "line_usd": 0.0047,
+   "height_mm": 0.6,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R81"
+   ],
+   "qty": 1,
+   "value": "75k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C23242",
+   "mpn": "0603WAF7502T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 595347,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0014,
+   "line_usd": 0.0014,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R82"
+   ],
+   "qty": 1,
+   "value": "16.5k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C22812",
+   "mpn": "0603WAF1652T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 60038,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0016,
+   "line_usd": 0.0016,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R83"
+   ],
+   "qty": 1,
+   "value": "8.06k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C131052",
+   "mpn": "RC0603FR-078K06L",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 53254,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0027,
+   "line_usd": 0.0027,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R85"
+   ],
+   "qty": 1,
+   "value": "73.2k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C14890",
+   "mpn": "0603WAF7322T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 133634,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0019,
+   "line_usd": 0.0019,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R86"
+   ],
+   "qty": 1,
+   "value": "150k",
+   "footprint": "Resistor_SMD:R_0603_1608Metric",
+   "package": "R_0603_1608Metric",
+   "lcsc": "C22807",
+   "mpn": "0603WAF1503T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 907199,
+   "catalogue_package": "0603",
+   "package_ok": true,
+   "unit_usd": 0.0015,
+   "line_usd": 0.0015,
+   "height_mm": 0.5,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.min-qty"
+   ]
+  },
+  {
+   "refs": [
+    "R99",
+    "R101"
+   ],
+   "qty": 2,
+   "value": "1k 1206",
+   "footprint": "Resistor_SMD:R_1206_3216Metric",
+   "package": "R_1206_3216Metric",
+   "lcsc": "C4410",
+   "mpn": "1206W4F1001T5E",
+   "class": "smd",
+   "hand": "",
+   "library": "basic",
+   "stock": 1592992,
+   "catalogue_package": "1206",
+   "package_ok": true,
+   "unit_usd": 0.0047,
+   "line_usd": 0.0094,
+   "height_mm": 0.6,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": []
+  },
+  {
+   "refs": [
+    "U1",
+    "U2",
+    "U3",
+    "U4"
+   ],
+   "qty": 4,
+   "value": "NCV4264-2C",
+   "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+   "package": "SOT-223-3_TabPin2",
+   "lcsc": "C513030",
+   "mpn": "NCV4264-2CST50T3G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 14349,
+   "catalogue_package": "SOT-223-3",
+   "package_ok": true,
+   "unit_usd": 0.3301,
+   "line_usd": 1.3204,
+   "height_mm": 1.8,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.msl"
+   ]
+  },
+  {
+   "refs": [
+    "U5",
+    "U6",
+    "U7"
+   ],
+   "qty": 3,
+   "value": "TLE4250-2G",
+   "footprint": "fsae_s:Infineon_PG-SCT595-5",
+   "package": "Infineon_PG-SCT595-5",
+   "lcsc": "C976300",
+   "mpn": "TLE4250-2G",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 8682,
+   "catalogue_package": "SCT595-5",
+   "package_ok": null,
+   "unit_usd": 0.3694,
+   "line_usd": 1.1082,
+   "height_mm": null,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U8"
+   ],
+   "qty": 1,
+   "value": "MCP6002",
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "package": "SOIC-8_3.9x4.9mm_P1.27mm",
+   "lcsc": "C125816",
+   "mpn": "MCP6002T-E/SN",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 11120,
+   "catalogue_package": "SOIC-8",
+   "package_ok": true,
+   "unit_usd": 0.3105,
+   "line_usd": 0.3105,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U12",
+    "U13",
+    "U14",
+    "U15"
+   ],
+   "qty": 4,
+   "value": "TLV9024",
+   "footprint": "Package_DFN_QFN:WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+   "package": "WQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm",
+   "lcsc": "C3658714",
+   "mpn": "TLV9024RTER",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 581,
+   "catalogue_package": "WQFN-16(3x3)",
+   "package_ok": true,
+   "unit_usd": 1.2452,
+   "line_usd": 4.9808,
+   "height_mm": 1.0,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U16",
+    "U17"
+   ],
+   "qty": 2,
+   "value": "74HC02",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "package": "SOIC-14_3.9x8.7mm_P1.27mm",
+   "lcsc": "C5588",
+   "mpn": "74HC02D,653",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 66892,
+   "catalogue_package": "SO-14",
+   "package_ok": true,
+   "unit_usd": 0.1131,
+   "line_usd": 0.2262,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U18",
+    "U19",
+    "U20",
+    "U21",
+    "U25"
+   ],
+   "qty": 5,
+   "value": "74HC74",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "package": "SOIC-14_3.9x8.7mm_P1.27mm",
+   "lcsc": "C547153",
+   "mpn": "74HC74D-Q100,118",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 18639,
+   "catalogue_package": "SO-14",
+   "package_ok": true,
+   "unit_usd": 0.1388,
+   "line_usd": 0.694,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 5
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U22",
+    "U23"
+   ],
+   "qty": 2,
+   "value": "TLV9022",
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "package": "SOIC-8_3.9x4.9mm_P1.27mm",
+   "lcsc": "C3658791",
+   "mpn": "TLV9022QDRQ1",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 251,
+   "catalogue_package": "SOIC-8",
+   "package_ok": true,
+   "unit_usd": 1.6685,
+   "line_usd": 3.337,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 2
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U24"
+   ],
+   "qty": 1,
+   "value": "74HC4060",
+   "footprint": "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "package": "SOIC-16_3.9x9.9mm_P1.27mm",
+   "lcsc": "C5649",
+   "mpn": "74HC4060D,653",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 16472,
+   "catalogue_package": "SO-16",
+   "package_ok": true,
+   "unit_usd": 0.2367,
+   "line_usd": 0.2367,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U26"
+   ],
+   "qty": 1,
+   "value": "74HC10",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "package": "SOIC-14_3.9x8.7mm_P1.27mm",
+   "lcsc": "C6816",
+   "mpn": "SN74HC10DR",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 13435,
+   "catalogue_package": "SOIC-14",
+   "package_ok": true,
+   "unit_usd": 0.3924,
+   "line_usd": 0.3924,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U27"
+   ],
+   "qty": 1,
+   "value": "74HC00",
+   "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
+   "package": "SOIC-14_3.9x8.7mm_P1.27mm",
+   "lcsc": "C5586",
+   "mpn": "74HC00D,653",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 197484,
+   "catalogue_package": "SO-14",
+   "package_ok": true,
+   "unit_usd": 0.1048,
+   "line_usd": 0.1048,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U28"
+   ],
+   "qty": 1,
+   "value": "BTS5200-4EKA",
+   "footprint": "fsae_s:Infineon_PG-DSO-14-48-EP",
+   "package": "Infineon_PG-DSO-14-48-EP",
+   "lcsc": "C534815",
+   "mpn": "BTS5200-4EKA",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 2227,
+   "catalogue_package": "DSO-14-EP",
+   "package_ok": null,
+   "unit_usd": 1.2044,
+   "line_usd": 1.2044,
+   "height_mm": null,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part",
+    "dfa.msl"
+   ]
+  },
+  {
+   "refs": [
+    "U29"
+   ],
+   "qty": 1,
+   "value": "74HCS244",
+   "footprint": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+   "package": "TSSOP-20_4.4x6.5mm_P0.65mm",
+   "lcsc": "C2864779",
+   "mpn": "SN74HCS244QPWRQ1",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 1338,
+   "catalogue_package": "TSSOP-20",
+   "package_ok": true,
+   "unit_usd": 0.505,
+   "line_usd": 0.505,
+   "height_mm": 1.75,
+   "sides": {
+    "top": 1
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U30",
+    "U31",
+    "U32",
+    "U33"
+   ],
+   "qty": 4,
+   "value": "MAX809L",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "package": "SOT-23",
+   "lcsc": "C143595",
+   "mpn": "MAX809LEUR+T",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 3647,
+   "catalogue_package": "SOT-23",
+   "package_ok": true,
+   "unit_usd": 0.6472,
+   "line_usd": 2.5888,
+   "height_mm": 1.2,
+   "sides": {
+    "top": 4
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  },
+  {
+   "refs": [
+    "U34",
+    "U35",
+    "U36"
+   ],
+   "qty": 3,
+   "value": "74HC1G14",
+   "footprint": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+   "package": "SOT-353_SC-70-5",
+   "lcsc": "C426700",
+   "mpn": "74HC1G14GW,125",
+   "class": "smd",
+   "hand": "",
+   "library": "extended",
+   "stock": 74399,
+   "catalogue_package": "TSSOP-5",
+   "package_ok": false,
+   "unit_usd": 0.0968,
+   "line_usd": 0.2904,
+   "height_mm": null,
+   "sides": {
+    "top": 3
+   },
+   "alternative": "",
+   "findings": [
+    "dfa.extended-part"
+   ]
+  }
+ ]
+}

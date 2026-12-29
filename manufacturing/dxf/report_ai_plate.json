@@ -1,0 +1,171 @@
+[
+ {
+  "part": "ai_plate",
+  "n": 1,
+  "thickness": 1.6,
+  "size": [
+   310.0,
+   400.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_box",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_lid",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   540.0,
+   380.0
+  ],
+  "ratio": 1.004
+ },
+ {
+  "part": "battery_mounts",
+  "n": 1,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 2,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 3,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 4,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_mounts",
+  "n": 5,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 6,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 7,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 8,
+  "thickness": 4.8,
+  "size": [
+   65.8,
+   46.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "battery_mounts",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "carrier_left",
+  "n": 1,
+  "thickness": 16.0,
+  "size": [
+   287.9,
+   196.6
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "carrier_right",
+  "n": 1,
+  "thickness": 16.0,
+  "size": [
+   287.9,
+   196.6
+  ],
+  "ratio": 1.0
+ }
+]

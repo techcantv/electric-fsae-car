@@ -1,0 +1,17 @@
+partdown 3
+part "Pedal mounting plate" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by laser
+  or made by waterjet
+  designation "6061 plate 4.8 mm"
+  sketch plate_plan on xy(150.576 mm) { o = rect(300 mm, 242 mm, center: [0, -276 mm], corner: 8 mm) }
+  plate = extrude(plate_plan, 4.8 mm)
+  // two bolts into tabs on each cross tube
+  slots = hole(plate.top, at: [[-120 mm, -380 mm], [120 mm, -380 mm], [-120 mm, -170 mm], [120 mm, -170 mm]], d: 8.4 mm)
+  // the six 5/16 bolts of the pedal box
+  pedal_bolts = hole(plate.top, at: [[88 mm, -292 mm], [88 mm, -342.8 mm], [-0.9 mm, -292 mm], [-0.9 mm, -342.8 mm], [-64.4 mm, -292 mm], [-64.4 mm, -342.8 mm]], d: 8.4 mm)
+  sketch lb_plan on plate.top { o = rect(150 mm, 46 mm, center: [0, -238 mm], corner: 10 mm) }
+  window = cut(lb_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

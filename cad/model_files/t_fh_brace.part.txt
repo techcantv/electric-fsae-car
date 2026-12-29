@@ -1,0 +1,16 @@
+partdown 3
+part "Tube fh brace" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.065 in"
+  // F.6.3 front hoop brace
+  pipe = tube(along: [[200.982 mm, 229.059 mm, 679.661 mm], [187.318 mm, -484.059 mm, 422.639 mm]], d: 25.4 mm, wall: 1.651 mm)
+  // notch to fit front_hoop
+  notch_0 = cut(along: [[240 mm, 230 mm, 78 mm], [288 mm, 230 mm, 365 mm], [205 mm, 230 mm, 707 mm], [-205 mm, 230 mm, 707 mm], [-288 mm, 230 mm, 365 mm], [-240 mm, 230 mm, 78 mm]], d: 25.7 mm, bend: 82.55 mm)
+  // notch to fit fbh_top
+  notch_1 = cut(along: [[200.5 mm, -485 mm, 422.3 mm], [-200.5 mm, -485 mm, 422.3 mm]], d: 25.87 mm)
+  // notch to fit fbh_side_L
+  notch_2 = cut(along: [[187.3 mm, -485 mm, 137.2 mm], [187.3 mm, -485 mm, 422.8 mm]], d: 26.04 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

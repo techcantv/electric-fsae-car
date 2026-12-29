@@ -1,0 +1,9 @@
+partdown 3
+part "Cockpit stop bracket" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by laser
+  sketch p on xz(-259.5 mm) { o = rect(66 mm, 66 mm, center: [-172 mm, 560 mm], corner: 8 mm) + polygon([[-262 mm, 440 mm], [-235 mm, 440 mm], [-150 mm, 560 mm], [-200 mm, 580 mm]]) }
+  plate = extrude(p, 2.5 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

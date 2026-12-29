@@ -1,0 +1,17 @@
+partdown 3
+part "Rocker front" {
+  material "7075-T6"
+  color "#b7bcc2"
+  made by machine
+  or made by machine, material "6061-T6"
+  // two arms joined by the pivot hub; needle bearings press into the hub
+  sketch arm_a_plan on xy(6.6 mm) { a = round(stroke([[0, 0], [42 mm, -36 mm]], width: 20 mm) + stroke([[0, 0], [0, -56 mm]], width: 20 mm) + stroke([[42 mm, -36 mm], [0, -56 mm]], width: 12 mm) + circle(d: 34 mm) + circle(d: 22 mm, center: [42 mm, -36 mm]) + circle(d: 22 mm, center: [0, -56 mm]), 3 mm) }
+  arm_a = extrude(arm_a_plan, 6 mm)
+  sketch arm_b_plan on xy(-12.6 mm) { a = round(stroke([[0, 0], [42 mm, -36 mm]], width: 20 mm) + stroke([[0, 0], [0, -56 mm]], width: 20 mm) + stroke([[42 mm, -36 mm], [0, -56 mm]], width: 12 mm) + circle(d: 34 mm) + circle(d: 22 mm, center: [42 mm, -36 mm]) + circle(d: 22 mm, center: [0, -56 mm]), 3 mm) }
+  arm_b = extrude(arm_b_plan, 6 mm)
+  sketch hub_plan on xy(-14 mm) { h = circle(d: 30 mm) }
+  hub = extrude(hub_plan, 28 mm)
+  pivot_bore = hole(xy(30 mm), at: [0, 0], d: 21 mm)
+  rod_bolt = hole(xy(30 mm), at: [[42 mm, -36 mm], [0, -56 mm]], d: 8 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

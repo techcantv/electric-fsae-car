@@ -1,0 +1,8 @@
+partdown 3
+part "Side panel" {
+  material "glass fibre and epoxy" (density: 1750 kg/m3)
+  color "#f2f3f4"
+  made by layup as "Glass fibre, two layers, quarter-turn fasteners"
+  panel = skin([[[258.879 mm, 236 mm, 66 mm], [273.372 mm, 400 mm, 66 mm], [291.047 mm, 600 mm, 66 mm], [308.721 mm, 800 mm, 66 mm], [326.395 mm, 1000 mm, 66 mm], [337.707 mm, 1128 mm, 66 mm]], [[269.194 mm, 236 mm, 130 mm], [289.36 mm, 400 mm, 130 mm], [310.062 mm, 600 mm, 130 mm], [323.752 mm, 800 mm, 130 mm], [330.751 mm, 1000 mm, 130 mm], [333.248 mm, 1128 mm, 130 mm]], [[282.086 mm, 236 mm, 210 mm], [304.509 mm, 400 mm, 210 mm], [325.34 mm, 600 mm, 210 mm], [334.438 mm, 800 mm, 210 mm], [332.338 mm, 1000 mm, 210 mm], [327.676 mm, 1128 mm, 210 mm]], [[294.979 mm, 236 mm, 290 mm], [311.335 mm, 400 mm, 290 mm], [326.006 mm, 600 mm, 290 mm], [331.178 mm, 800 mm, 290 mm], [327.282 mm, 1000 mm, 290 mm], [322.103 mm, 1128 mm, 290 mm]], [[310.128 mm, 236 mm, 384 mm], [311.126 mm, 400 mm, 384 mm], [312.343 mm, 600 mm, 384 mm], [313.559 mm, 800 mm, 384 mm], [314.776 mm, 1000 mm, 384 mm], [315.555 mm, 1128 mm, 384 mm]]], thick: 1.8 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

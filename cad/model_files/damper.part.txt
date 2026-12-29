@@ -1,0 +1,31 @@
+partdown 3
+part "Damper with spring" {
+  material "6061-T6"
+  color "#2b2e33"
+  bought
+  mass 394 g
+  designation "Ohlins TTX25 MkII FSAE, 200 mm open, 57 mm stroke"
+  param length = 176 mm in 143..200 mm "Eye to eye"
+  // body, shaft, eyes
+  sketch eye_a_plan on xy(-6.35 mm) { e = circle(d: 20 mm) + rect(14 mm, 12 mm, center: [10 mm, 0]) }
+  eye_a = extrude(eye_a_plan, 12.7 mm)
+  sketch eye_b_plan on xy(-6.35 mm) { e = circle(d: 20 mm, center: [length, 0]) + rect(14 mm, 12 mm, center: [length - 10 mm, 0]) }
+  eye_b = extrude(eye_b_plan, 12.7 mm)
+  sketch shaft_plan on yz(14 mm) { s = circle(d: 10 mm) }
+  shaft = extrude(shaft_plan, length - 60 mm)
+  sketch perch_plan on yz(16 mm) { s = circle(d: 48 mm) - circle(d: 9 mm) }
+  perch_a = extrude(perch_plan, 5 mm)
+  sketch body_plan on yz(length - 96 mm) { s = circle(d: 34 mm) }
+  body = extrude(body_plan, 80 mm)
+  sketch collar_plan on yz(length - 40 mm) { s = circle(d: 49.5 mm) }
+  collar = extrude(collar_plan, 9 mm)
+  sketch res_plan on yz(length - 32 mm) { s = circle(d: 32 mm, center: [0, -40 mm]) + rect(22 mm, 40 mm, center: [0, -20 mm]) }
+  bridge = extrude(res_plan, 16 mm)
+  sketch can_plan on yz(length - 100 mm) { s = circle(d: 30 mm, center: [0, -44 mm]) }
+  reservoir = extrude(can_plan, 80 mm)
+  bores = hole(xy(20 mm), at: [[0, 0], [length, 0]], d: 8 mm)
+  color perch_a "#c9a227"
+  color collar "#c9a227"
+  color reservoir "#c9a227"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

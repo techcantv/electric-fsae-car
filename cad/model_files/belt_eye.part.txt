@@ -1,0 +1,15 @@
+partdown 3
+part "Belt eyebolt with insert" {
+  material "alloy steel" (density: 7850 kg/m3)
+  color "#b9b08a"
+  bought
+  designation "7/16-20 one piece harness eyebolt and weld-in insert, 15 kN each"
+  // threaded insert welded through the tube at both ends
+  sketch i on xy(-13 mm) { o = circle(d: 19 mm) }
+  insert = extrude(i, 29 mm)
+  sketch c on xy(16 mm) { o = circle(d: 22 mm) }
+  collar = extrude(c, 5 mm)
+  sketch e on xz { o = circle(d: 38 mm, center: [0, 37 mm]) - circle(d: 23 mm, center: [0, 37 mm]) }
+  eye = extrude(e, 9.5 mm, both: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "part": "pedal_plate",
+  "n": 1,
+  "thickness": 4.8,
+  "size": [
+   300.0,
+   242.0
+  ],
+  "ratio": 1.0
+ },
+ {
+  "part": "rack_cover",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "rack_mount",
+  "n": 1,
+  "thickness": 4.8,
+  "size": [
+   63.1,
+   40.0
+  ],
+  "ratio": 1.077
+ },
+ {
+  "part": "rack_mount",
+  "n": 2,
+  "thickness": 4.8,
+  "size": [
+   63.1,
+   40.0
+  ],
+  "ratio": 1.077
+ },
+ {
+  "part": "shelf",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "status_lights",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "stop_bracket",
+  "n": 1,
+  "thickness": 2.5,
+  "size": [
+   153.0,
+   123.0
+  ],
+  "ratio": 1.0
+ }
+]

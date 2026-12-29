@@ -1,0 +1,19 @@
+partdown 3
+part "High voltage disconnect" {
+  material "PA12"
+  color "#ff7a00"
+  bought
+  mass 700 g
+  designation "Amphenol MSDXLF000F base with MSDXLM000 plug"
+  sketch foot_plan on xy(408 mm) { o = rect(56 mm, 48 mm, center: [186 mm, 1476 mm], corner: 3 mm) }
+  foot = extrude(foot_plan, 32 mm)
+  sketch base_plan on xy(440 mm) { o = rect(80 mm, 34 mm, center: [186 mm, 1483 mm], corner: 6 mm) }
+  base = extrude(base_plan, 70 mm)
+  sketch plug_plan on xy(450 mm) { o = rect(68 mm, 30 mm, center: [186 mm, 1515 mm], corner: 6 mm) }
+  plug = extrude(plug_plan, 52 mm)
+  handle = tube(along: [[160 mm, 1520 mm, 476 mm], [160 mm, 1556 mm, 476 mm], [212 mm, 1556 mm, 476 mm], [212 mm, 1520 mm, 476 mm]], d: 11 mm, bend: 9 mm)
+  color base "#2a2d31"
+  color foot "#8d949b"
+  cope_t = cut(along: [[256 mm, 1460 mm, 400 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

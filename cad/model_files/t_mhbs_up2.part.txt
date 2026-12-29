@@ -1,0 +1,12 @@
+partdown 3
+part "Tube mhbs up2" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.120 in"
+  // brace support upper
+  pipe = tube(along: [[255.955 mm, 1460.993 mm, 399.887 mm], [240.045 mm, 1809.007 mm, 360.113 mm]], d: 25.4 mm, wall: 3.048 mm)
+  // notch to fit mhbs_up1_L
+  notch_0 = cut(along: [[298.142 mm, 1145.507 mm, 364.945 mm], [255.934 mm, 1460.493 mm, 400.055 mm]], d: 25.7 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

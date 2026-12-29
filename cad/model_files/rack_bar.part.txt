@@ -1,0 +1,20 @@
+partdown 3
+part "Rack bar with clevises and stops" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#b9bec4"
+  bought
+  mass 500 g
+  bar = tube(along: [[-193 mm, -62 mm, 185 mm], [193 mm, -62 mm, 185 mm]], d: 22.2 mm)
+  sketch ends on xz(53 mm) { e = rect(34 mm, 20 mm, center: [207 mm, 185 mm], corner: 4 mm) + rect(34 mm, 20 mm, center: [-207 mm, 185 mm], corner: 4 mm) }
+  clevis = extrude(ends, 18 mm)
+  // stop collars: 28 mm of travel each way, before a wheel can reach an arm
+  stop_l = tube(along: [[174 mm, -62 mm, 185 mm], [190 mm, -62 mm, 185 mm]], d: 36 mm)
+  stop_r = tube(along: [[-190 mm, -62 mm, 185 mm], [-174 mm, -62 mm, 185 mm]], d: 36 mm)
+  sketch slot_plan on xy(191 mm) { s = rect(30 mm, 40 mm, center: [213.5 mm, -62 mm]) + rect(30 mm, 40 mm, center: [-213.5 mm, -62 mm]) }
+  slot = cut(slot_plan, depth: 12 mm)
+  pins = hole(xy(205 mm), at: [[213.5 mm, -62 mm], [-213.5 mm, -62 mm]], d: 6.5 mm, depth: 40 mm)
+  frame slide = place(origin: [0, -62 mm, 185 mm], z: [1, 0, 0], x: [0, 1, 0])
+  frame tie_l = place(origin: [213.5 mm, -62 mm, 185 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame tie_r = place(origin: [-213.5 mm, -62 mm, 185 mm], z: [0, 0, 1], x: [-1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 3
+part "12 V battery" {
+  material "AGM battery" (density: 2300 kg/m3)
+  color "#1e2023"
+  bought
+  mass 3500 g
+  designation "YTX14 size AGM, 12 V 12 Ah"
+  sketch case_plan on xy(411.2 mm) { o = rect(87 mm, 134 mm, center: [-178.5 mm, 1267 mm], corner: 5 mm) }
+  case = extrude(case_plan, 144.8 mm)
+  sketch terms_plan on xy(556 mm) { o = rect(16 mm, 120 mm, center: [-207 mm, 1266 mm]) }
+  terms = extrude(terms_plan, 7 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

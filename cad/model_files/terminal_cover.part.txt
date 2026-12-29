@@ -1,0 +1,15 @@
+partdown 3
+part "Terminal cover" {
+  material "PC-ABS V-0" (density: 1180 kg/m3)
+  color "#ff7a00"
+  made by print(process: "SLS")
+  designation "Flame rated plastic, with gland seals, IP65"
+  // closed insulating box over the five live studs, cables enter through glands at the top
+  sketch outer_plan on xy(497.2 mm) { o = rect(176 mm, 67 mm, center: [84 mm, 1333.5 mm], corner: 6 mm) }
+  outer = extrude(outer_plan, 68.8 mm)
+  hollow = shell(open: outer.bottom, wall: 3 mm)
+  glands = hole(outer.top, at: [[51 mm, 1344 mm], [117 mm, 1346 mm]], d: 20 mm)
+  sketch pg_plan on yz(2 mm) { g = circle(d: 14 mm, center: [1312.5 mm, 546 mm]) + circle(d: 14 mm, center: [1327.8 mm, 546 mm]) + circle(d: 14 mm, center: [1343.2 mm, 546 mm]) }
+  phase_glands = cut(pg_plan, depth: 10 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

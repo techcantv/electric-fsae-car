@@ -1,0 +1,91 @@
+{
+ "good case: field weakening on, Kt 0.22": {
+  "0-100 km/h s": 8.9,
+  "75 m s": 5.97,
+  "0-50 km/h s": 3.18,
+  "0-80 km/h s": 5.7,
+  "top speed km/h": 116,
+  "peak shaft kW": 29.5,
+  "peak battery kW": 33.2,
+  "torque curve Nm": {
+   "500": 119,
+   "1000": 119,
+   "1500": 119,
+   "2000": 119,
+   "2500": 110,
+   "3000": 92,
+   "3500": 80,
+   "4000": 69,
+   "4500": 62
+  }
+ },
+ "high voltage constant (factory test 0.0239 V/rpm), field weakening on": {
+  "0-100 km/h s": 7.9,
+  "75 m s": 5.93,
+  "0-50 km/h s": 3.18,
+  "0-80 km/h s": 5.4,
+  "top speed km/h": 116,
+  "peak shaft kW": 34.5,
+  "peak battery kW": 37.2,
+  "torque curve Nm": {
+   "500": 119,
+   "1000": 119,
+   "1500": 119,
+   "2000": 119,
+   "2500": 119,
+   "3000": 108,
+   "3500": 92,
+   "4000": 80,
+   "4500": 73
+  }
+ },
+ "worst case: high constant, no field weakening": {
+  "0-100 km/h s": "not reached",
+  "75 m s": 6.1,
+  "0-50 km/h s": 3.22,
+  "0-80 km/h s": 7.9,
+  "top speed km/h": 83,
+  "peak shaft kW": 26.6,
+  "peak battery kW": 28.9,
+  "torque curve Nm": {
+   "500": 118,
+   "1000": 118,
+   "1500": 118,
+   "2000": 118,
+   "2500": 87,
+   "3000": 51,
+   "3500": 5,
+   "4000": 0,
+   "4500": 0
+  }
+ },
+ "driving time at 6 kW average, 85 % of the pack, min": 46,
+ "driving time at 9 kW average, 85 % of the pack, min": 31,
+ "driving time at 12 kW average, 85 % of the pack, min": 23,
+ "brakes grip 1.0 pad 0.35": {
+  "front_bar": 63.7,
+  "rear_bar": 39.3,
+  "foot_N": 410,
+  "front_share": 0.53
+ },
+ "brakes grip 1.0 pad 0.45": {
+  "front_bar": 49.5,
+  "rear_bar": 30.6,
+  "foot_N": 319,
+  "front_share": 0.53
+ },
+ "brakes grip 1.5 pad 0.35": {
+  "front_bar": 109.7,
+  "rear_bar": 41.3,
+  "foot_N": 577,
+  "front_share": 0.65
+ },
+ "brakes grip 1.5 pad 0.45": {
+  "front_bar": 85.3,
+  "rear_bar": 32.1,
+  "foot_N": 449,
+  "front_share": 0.65
+ },
+ "2000 N on the pedal, front line bar": 351.63483340990194,
+ "disc temperature rise one stop from 100 km/h, front, K": 180.08690880988007
+}

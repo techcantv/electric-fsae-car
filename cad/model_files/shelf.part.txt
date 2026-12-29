@@ -1,0 +1,26 @@
+partdown 3
+part "Electronics shelf" {
+  material "5052-H32"
+  color "#c3c8cd"
+  made by laser then bend
+  designation "5052 sheet 3.2 mm with feet bolted to tabs on the upper rails"
+  sketch sheet_plan on xy(408 mm) { o = rect(480 mm, 250 mm, center: [0, 1321 mm], corner: 10 mm) }
+  sheet = extrude(sheet_plan, 3.2 mm)
+  // opening for the motor's three phase leads
+  sketch w on sheet.top { o = rect(40 mm, 180 mm, center: [-107 mm, 1349 mm], corner: 10 mm) + rect(24 mm, 70 mm, center: [22 mm, 1430 mm]) }
+  window = cut(w)
+  // four feet on the upper rails
+  sketch foot_a_plan on xy(372 mm) { o = rect(18 mm, 30 mm, center: [-231 mm, 1221 mm]) }
+  foot_a = extrude(foot_a_plan, 36 mm)
+  sketch foot_b_plan on xy(372 mm) { o = rect(18 mm, 30 mm, center: [231 mm, 1221 mm]) }
+  foot_b = extrude(foot_b_plan, 36 mm)
+  sketch foot_c_plan on xy(398 mm) { o = rect(18 mm, 30 mm, center: [-231 mm, 1415 mm]) }
+  foot_c = extrude(foot_c_plan, 10 mm)
+  sketch foot_d_plan on xy(398 mm) { o = rect(18 mm, 30 mm, center: [231 mm, 1415 mm]) }
+  foot_d = extrude(foot_d_plan, 10 mm)
+  cope_t1 = cut(along: [[298.076 mm, 1146 mm, 365 mm], [256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  cope_t2 = cut(along: [[-298.076 mm, 1146 mm, 365 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.7 mm)
+  cope_sb1 = cut(along: [[277.069 mm, 1146 mm, 640 mm], [256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  cope_sb2 = cut(along: [[-277.069 mm, 1146 mm, 640 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.7 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

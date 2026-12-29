@@ -1,0 +1,626 @@
+# Product Studio config for FSAE EV vehicle controller (made by product_studio.py --init product on 2026-12-28; every key: README.md).
+# The circuit is code (hardware/gen_sch.py), the board is code (hardware/gen_pcb.py); both build on the shared
+# npi package of Product Studio. Open the dashboard from the hub, or: ProductStudio studio studio.toml
+# (source version: python3 <Product Studio folder>/product_studio.py studio.toml)
+
+[project]
+name = "FSAE EV vehicle controller"
+subtitle = "rev {product.rev} · board V: STM32G473, pedals, brake light, pump and fan, two CAN, 120 x 100 mm, 12 V only"
+tidy = false                    # npi.sch draws the sheet in framed, wired blocks: keep that drawing (tidy redraws it as labels)
+
+[product]
+rev = "A"                       # board revision
+version = "1"                   # product version
+phase = "concept"               # concept | proto | evt | dvt | pvt | production
+quantities = [10, 50, 100]      # what DFA (the first: the prototype run) and cost evaluate
+fab = "jlcpcb-4l"               # PCB manufacturer profile (profiles/): 4 layers, GND plane on In1 (gen_pcb.py LAYERS).
+                                # Two layers: "jlcpcb-2l" here, profile below and LAYERS = 2 in hardware/gen_pcb.py
+# outer_oz = 2                  # copper weight in ounces, once for power, thermal, DFM and the order sheet; without it
+# inner_oz = 1                  # the board's stackup says it, else the profile's default (1 outer, 0.5 inner)
+assembly = "jlcpcb"
+parts = "parts.toml"
+requirements = "requirements.toml"
+# release_gate = "warn"         # warn (default): release, but mark it | strict: refuse unmet requirements / phase concept
+
+# [profile]                     # the day-one profile: in phase concept only these steps (ids or kinds) gate the order
+# gating = ["schematic", "pcb", "drc", "dfm", "dfa", "cost", "fab", "release"]   # the default; "all" = every step
+#                               # the others run and report, their failure blocks nothing, their tabs go to "More"
+
+[board]                         # the outline (hardware/gen_pcb.py reads it)
+recipe = "rect"
+size = [120, 100]               # mm
+holes = 0                       # the four M4 holes are pinned below
+
+[placement]
+mode = "optimize"
+sides = ["front"]               # one assembly side
+max_fanout = 12
+weights = { "BK_SW" = 4, "BK_BOOT" = 3, "BK_FB" = 3, "OSC_IN" = 6, "OSC_OUT" = 6, "USB_C?" = 3, "VCAP" = 6, "VGATE" = 6, "SPARE?_IN" = 5, "BUZZER_IN" = 5, "BRAKE_LIGHT_IN" = 5, "PUMP_IN" = 5, "FAN_IN" = 5, "*_DEN" = 4, "*_DSEL" = 4, "IS_PUMP" = 4, "IS_FAN" = 4, "IS_BB" = 4, "IS_SP" = 4, "PG_*" = 4, "BL_TH" = 3, "THR_FB" = 3, "BUZZ_EN" = 3, "SNS_EN" = 3, "SNS_SEL" = 3, "SP?_EN" = 3, "PUMP_EN" = 3, "FAN_EN" = 3 }
+group_weight = 0.3
+keepouts = [[10, 9.6, 76.5, 12.3], [77, 9.6, 107, 15.2], [56.5, 12.3, 77, 17.6], [104.3, 10.4, 107.6, 24.6], [107.4, 26, 110.2, 49], [61, 84.6, 104.5, 87.3], [8, 19, 25, 29], [14, 80, 39, 87], [16, 66, 36, 74], [19.9, 40, 52, 74], [0, 32, 20, 72], [60, 97, 119, 100], [40, 76, 61.5, 90]]
+judge = false
+seed = 5
+
+[placement.pins]                # footprint origin, mm from the top left corner; rot in degrees
+H1 = [5, 5]
+H2 = [115, 5]
+H3 = [5, 95]
+H4 = [115, 95]
+J1 = [8, 50]                    # +12 V stud
+J2 = [8, 65]                    # 0 V stud
+Q1 = [22, 50]
+U2 = [22, 43.3, 0]
+D1 = [8, 38.5, 0]
+C2 = [18, 41.2]
+C1 = [15.5, 37.5]
+C3 = [33, 46, 90]
+C4 = [43, 46, 90]
+C5 = [50, 46, 90]
+TP2 = [49.5, 53]
+C32 = [12.6, 86.3, 180]
+C36 = [39, 84.5, 0]
+F1 = [22.5, 59, 270]            # pump
+F2 = [31, 59, 270]              # fan
+F3 = [39.5, 59, 270]            # lights
+F4 = [48, 59, 270]              # logic
+U9 = [20, 78.2, 270]              # pump switch
+U10 = [32, 78.2, 270]             # fan switch
+U11 = [44, 80, 270]             # brake light, buzzer
+U12 = [56, 80, 270]             # spares
+R9 = [23.6, 73.26, 180]         # round the pump switch: input, diagnosis, sense, ground resistor, capacitors
+R10 = [20.35, 73.26, 0]
+R11 = [17.1, 73.26, 180]
+R7 = [24.1, 76.3, 270]
+C29 = [24.1, 79.75, 90]
+C30 = [16.2, 77.5, 270]
+R15 = [35.6, 73.26, 180]        # the same round the fan switch
+R16 = [32.35, 73.26, 0]
+R17 = [29.1, 73.26, 180]
+R13 = [36.1, 76.3, 270]
+C33 = [36.1, 79.75, 90]
+C34 = [28.2, 77.5, 270]
+R21 = [40.7, 75.18, 0]           # brake light and buzzer
+R24 = [44, 75.18, 180]
+R19 = [47.3, 75.18, 180]
+R22 = [45.7, 73.44, 180]
+R23 = [42.4, 73.44, 0]
+R26 = [48, 78.4, 270]
+C38 = [48, 81.85, 90]
+C37 = [40.2, 79, 270]
+C41 = [40, 86.25, 180]
+C40 = [48.3, 84.8, 0]
+R30 = [52.7, 75.18, 0]           # spares
+R33 = [56, 75.18, 180]
+R28 = [59.3, 75.18, 180]
+R31 = [57.7, 73.44, 180]
+R32 = [54.4, 73.44, 0]
+R35 = [60, 78.4, 270]
+C43 = [60, 81.85, 90]
+C42 = [52.2, 79, 270]
+C46 = [51.55, 83.3, 180]
+C45 = [60.3, 85, 0]
+U1 = [74, 37]                   # controller
+U3 = [59, 62, 0]                # 5 V converter: input capacitors left, diode right, coil above
+C9 = [53.6, 61.4, 180]
+C7 = [52.8, 58.2, 180]
+C8 = [53.3, 66.6, 180]
+R3 = [53.6, 63.5, 180]
+C11 = [59, 58.17, 0]
+D2 = [66.6, 60.1, 0]
+L1 = [63.5, 51.9, 0]
+C12 = [73.1, 52.3, 270]
+C13 = [76.6, 52.3, 270]
+C14 = [80.1, 52.3, 270]
+R4 = [65.2, 63.2, 180]
+R5 = [65.2, 64.9, 0]
+D5 = [57.8, 14.2, 90]            # lamps in a row under the display connector
+D36 = [61.4, 14.2, 90]
+D37 = [65.1, 14.2, 90]
+D38 = [68.8, 14.2, 90]
+D39 = [72.4, 14.2, 90]
+D40 = [76, 14.2, 90]
+C77 = [63.6, 42.5, 180]         # one 100 nF at each supply pin of the controller
+C78 = [79.5, 47.4, 270]
+C79 = [84.4, 36.5, 0]
+C80 = [84.4, 31, 0]
+C81 = [68, 26.6, 90]
+C82 = [63.6, 33.5, 180]
+C86 = [74.3, 47.4, 270]         # analog supply and reference
+C87 = [72.3, 47.4, 270]
+# shutdown status: one column for each line, in the order of the connector
+R77 = [74.6, 83.4, 180]
+R78 = [74.6, 81.68, 0]
+C66 = [74.6, 79.96, 0]
+D26 = [74.6, 72.95, 270]
+R75 = [77.82, 83.4, 180]
+R76 = [77.82, 81.68, 0]
+C65 = [77.82, 79.96, 0]
+D25 = [77.82, 77.05, 270]
+R73 = [81.04, 83.4, 180]
+R74 = [81.04, 81.68, 0]
+C64 = [81.04, 79.96, 0]
+D24 = [81.04, 72.95, 270]
+R69 = [84.26, 83.4, 180]
+R70 = [84.26, 81.68, 0]
+C62 = [84.26, 79.96, 0]
+D22 = [84.26, 77.05, 270]
+R71 = [87.48, 83.4, 180]
+R72 = [87.48, 81.68, 0]
+C63 = [87.48, 79.96, 0]
+D23 = [87.48, 72.95, 270]
+R67 = [90.7, 83.4, 180]
+R68 = [90.7, 81.68, 0]
+C61 = [90.7, 79.96, 0]
+D21 = [90.7, 77.05, 270]
+R81 = [93.92, 83.4, 180]
+R82 = [93.92, 81.68, 0]
+C68 = [93.92, 79.96, 0]
+D28 = [93.92, 72.95, 270]
+R65 = [97.14, 83.4, 180]
+R66 = [97.14, 81.68, 0]
+C60 = [97.14, 79.96, 0]
+D20 = [97.14, 77.05, 270]
+R79 = [100.36, 83.4, 180]
+R80 = [100.36, 81.68, 0]
+C67 = [100.36, 79.96, 0]
+D27 = [100.36, 72.95, 270]
+J11 = [21, 91.5, 180]           # bottom edge
+J12 = [33, 91.5, 180]
+J13 = [51, 91.5, 180]
+J10 = [73.5, 91.5, 180]
+J6 = [100, 91.5, 180]
+J3 = [14, 8.5]                  # top edge
+J4 = [28.5, 8.5]
+J5 = [43, 8.5]
+J14 = [60.5, 8.5]
+J8 = [81.2, 8.5]
+J9 = [111.5, 14.5, 270]         # right edge
+J7 = [111.5, 30, 270]
+J15 = [116.6, 56, 90]           # USB-C
+J16 = [111.25, 71, 90]           # memory card
+
+[vars]
+py = "{kicad_python}"           # a Python that imports pcbnew (/usr/bin/python3, KiCad's on Windows, the app itself)
+hw = "{root}/hardware"
+out = "{build}"                 # the generators write where PRODUCT_STUDIO_BUILD points (the engine exports it)
+pcb = "{out}/vehicle_controller.kicad_pcb"
+sch = "{out}/vehicle_controller.kicad_sch"
+bom = "{out}/bom.csv"
+
+[builds]
+default = "{root}/hardware/vehicle_controller"
+dir = "{root}/builds"
+seed = ["vehicle_controller.kicad_pro"]
+
+[[steps]]
+id = "calc"
+title = "Calculations"
+what = "thresholds, timing, heat at worst case -> docs/CALCULATIONS.md"
+cmd = ["/usr/bin/python3", "{root}/calc/vcu_calc.py"]
+inputs = ["{root}/calc/vcu_calc.py", "{root}/fw/src/car_config.h"]
+outputs = ["{root}/calc/vcu_calc.json", "{root}/docs/CALCULATIONS.md"]
+summary_regex = { checks = '(\d+) checks', failed = 'checks, (\d+) failed' }
+ok_when = ["failed == 0"]
+
+[[steps]]
+id = "schematic"
+title = "Schematic"
+what = "gen_sch.py -> sheets, netlist parity, ERC, BOM"
+cmd = ["{py}", "-m", "npi.sch.check", "{hw}/gen_sch.py"]
+env = { PYTHONPATH = "{studio_home}" }
+inputs = ["{hw}/gen_sch.py", "{hw}/sheets_*.py", "{hw}/pins.py", "{hw}/draw.py", "{hw}/gen_lib.py", "{hw}/sch_lib.py", "{studio_home}/npi/sch/*.py"]
+outputs = ["{sch}", "{bom}", "{out}/placement_groups.json"]
+summary_regex = { parts = 'netlist: (\d+) components', nets = 'components, (\d+) nets', mismatches = 'mismatches: (.+)', erc = 'ERC: (\d+) violations' }
+ok_when = ["erc == 0", "mismatches == none"]
+
+[[steps]]
+id = "pinmap"
+title = "Pin map"
+what = "npi.fw.pinmap -> fw/pinmap.h, pinmap.json (+ .ioc / .overlay once the board has an MCU)"
+cmd = ["{py}", "-m", "npi.fw.pinmap", "--sch", "{sch}", "--out", "{root}/fw", "--name", "vehicle_controller"]
+env = { PYTHONPATH = "{studio_home}" }
+inputs = ["{out}/*.kicad_sch", "{studio_home}/npi/fw/pinmap.py"]
+outputs = ["{root}/fw/pinmap.h", "{root}/fw/pinmap.json"]
+summary_regex = { signals = '(\d+) signal pins', nets = '(\d+) nets' }
+
+[[steps]]
+id = "firmware"
+title = "Firmware and rule tests"
+what = "one test per rule clause on the PC, planted mistakes, pins against the schematic, build for the STM32G473"
+cmd = ["bash", "-c", "cd '{root}/fw' && make test && make mutants && make all"]
+inputs = ["{root}/fw/src/*", "{root}/fw/test/*", "{root}/fw/Makefile", "{hw}/pins.py"]
+outputs = ["{root}/fw/build/vehicle_controller.bin", "{root}/fw/build/vehicle_controller.hex"]
+summary_regex = { tests = '(\d+) tests', failures = 'checks, (\d+) failures', planted = '(\d+) planted', missed = 'mistakes, (\d+) missed' }
+ok_when = ["failures == 0", "missed == 0"]
+
+[[steps]]
+id = "pcb"
+title = "Place & route"
+what = "gen_pcb.py -> 4-layer board (GND plane on In1), placement, pcbroute, GND pours, DRC"
+cmd = ["{py}", "{hw}/gen_pcb.py", "--work", "{out}/work"]
+env = { PYTHONPATH = "{studio_home}" }
+route_events = "{out}/work/route_events.jsonl"   # the Router tab's live view (exported as PCB_ROUTE_EVENTS)
+inputs = ["{hw}/gen_pcb.py", "{hw}/silk.py", "{root}/studio.toml", "{out}/*.kicad_sch", "{out}/placement_groups.json", "{studio_home}/npi/pcb/*.py"]
+outputs = ["{pcb}"]
+summary_regex = { parts = 'saved \S+: (\d+) parts', errors = 'DRC: (\d+) errors', unconnected = '(\d+) unconnected, \d+ parity' }
+confirm = "Place and route the board again? This overwrites the board file (reload it in KiCad afterwards)."
+
+[[steps.options]]
+name = "mode"
+label = "Stages"
+help = "full = place and route; no-route = placement only (checks the floorplan)"
+values = ["full", "no-route"]
+args = { "no-route" = ["--no-route"] }
+
+[[steps.options]]
+name = "prestep"
+label = "Placement pre-step"
+help = "engine = the studio's own placer; PlaceNet = the learned placer's portfolio (argmax + 6 seeds, polished, pcbroute keeps the best, ~2 min with a GPU) as the engine's start; PlaceNet fast = 3 seeds (~1 min); Retrieval = the 5 most similar designer boards lend their placements, the best one routed against the engine's (no GPU, ~30 s). Without what a recipe needs, the engine's placement stays"
+values = ["engine", "PlaceNet", "PlaceNet fast", "Retrieval"]
+env = { "PlaceNet" = { PCB_PLACEMENT_PRESTEP = "placenet" }, "PlaceNet fast" = { PCB_PLACEMENT_PRESTEP = "placenet-fast" }, "Retrieval" = { PCB_PLACEMENT_PRESTEP = "retrieve" } }
+# offered only where the learned placer is installed (PLACENET_HOME, default ~/ai/motor/router/ml)
+when_exists = { "PlaceNet" = "{home}/models/placenet.pt", "PlaceNet fast" = "{home}/models/placenet.pt", "Retrieval" = "{home}/data/retrieve_index.npz" }
+
+[[steps.options]]
+name = "router"
+label = "Router"
+help = "pcbroute = the usual router, seconds to a minute; pcbroute-hard = the slow, thorough one: a grid fitted to the pads, missing connections repaired by moving others out of the way, fewer vias, pcbroute itself as one of up to five attempts, the best one kept. Takes minutes on a dense board; for one that pcbroute leaves unfinished"
+values = ["pcbroute", "pcbroute-hard"]
+env = { "pcbroute-hard" = { PCB_ROUTE_HARD = "1" } }
+
+[[steps]]
+id = "drc"
+title = "DRC"
+kind = "kicad-drc"
+pcb = "{pcb}"
+sch = "{sch}"
+ok_when = ["errors == 0", "unconnected == 0", "parity == 0"]
+
+[[steps]]
+id = "replay"
+title = "Board replay"
+kind = "board-replay"
+pcb = "{pcb}"
+
+[[steps]]
+id = "fab"
+title = "Fab outputs"
+what = "npi.fab -> Gerbers zip, JLCPCB BOM + CPL, hand-solder list, renders"
+cmd = ["{py}", "-m", "npi.fab", "--pcb", "{pcb}", "--sch", "{sch}", "--out", "{out}/fab", "--name", "vehicle_controller",
+       "--not-assembled", "J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12,J13,J14,H"]     # J15 USB, J16 card and J17 debug are surface mount: the factory places them
+env = { PYTHONPATH = "{studio_home}" }
+inputs = ["{pcb}", "{sch}", "{root}/parts.toml", "{studio_home}/npi/fab/*.py", "{studio_home}/npi/parts/fitted.py"]
+outputs = ["{out}/fab/vehicle_controller_gerbers.zip", "{out}/fab/jlc_bom.csv", "{out}/fab/jlc_cpl.csv",
+           "{out}/fab/renders/front.png", "{out}/fab/renders/back.png"]
+requires = ["drc"]
+summary_regex = { parts = '\((\d+) parts in', lines = 'parts in (\d+) lines', hand = 'hand_solder.csv \((\d+)\)' }
+
+[[steps]]
+id = "dfm"
+title = "DFM"
+kind = "dfm"
+pcb = "{pcb}"
+profile = "jlcpcb-4l"           # profiles/jlcpcb-*.toml: the manufacturer's published capabilities; a board with
+                                # another layer count is checked against its sibling (jlcpcb-2l...): match_layers
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "creepage"
+title = "Creepage"
+kind = "creepage"
+pcb = "{pcb}"
+# IPC-2221B Table 6-1 spacing between nets at different voltages ([[net]] entries in parts.toml or nets.toml;
+# GND, +12V-style names and VIN from requirements.toml are inferred). Nothing to check below 30 V, so it stays in
+# the pipeline; on a mains product set condition = "B2" (uncoated) or "B4" / "A5" (coated) and ok_when = ["high == 0"].
+condition = "B2"
+
+[[steps]]
+id = "dfa"
+title = "DFA"
+kind = "dfa"
+pcb = "{pcb}"
+sch = "{sch}"
+bom = "{bom}"
+parts = "{root}/parts.toml"
+# quantity = 10                 # boards for the stock and minimum-order checks; default: the first of [product] quantities
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "dft"
+title = "DFT"
+kind = "dft"
+pcb = "{pcb}"
+sch = "{sch}"
+
+[[steps]]
+id = "si"
+title = "SI / EMC"
+kind = "si"
+pcb = "{pcb}"
+# targets = { USB = 90, ETH = 100 }   # ohms per net-class name (differential for pair nets, single-ended otherwise);
+#                                     # classes named USB, ETH, DDR, PCIE, HDMI, LVDS, CAN or "Z50" need no table
+# Waived by the designer (Claude), not by a person: the owner still has to agree.
+waive = [
+  { rule = "si.return-path", nets = ["BMS_IN", "BP2", "BP2_AD", "CAN2_H", "DISP_TXD", "FAN_EN", "IS_BB_AD", "IS_FAN_AD", "IS_SP_AD", "KEY_5V", "LED_HB", "RESET_IN", "SDC1_IN", "SDC2_IN", "SDC3_IN", "SNS_EN", "SNS_SEL", "SP1_EN", "THR_DAC", "THR_RB"], note = "switch, sensor and status lines that change at most a few thousand times a second behind RC filters or 1 k resistors, a 115200 baud line and 250 kbit/s CAN: a few mm over a gap in the power layer does not matter to them; In1 is one whole ground plane" },
+  { rule = "si.decoupling", refs = ["C108"], note = "the memory card socket's own capacitor, it sits at J16; U1 has its own capacitors at its pins" },
+  { rule = "si.decoupling", refs = ["C6"], note = "RC filter of the 12 V measurement, a slow reading with a long sample time, not a supply pin" },
+]
+
+[[steps]]
+id = "bringup"
+title = "Bring-up plan"
+kind = "bringup"                # {build}/test/bringup.md + bringup.json (the results form) from the netlist, the DFT
+sch = "{sch}"                   # test points, fw/pinmap.json, requirements.toml (verify = "test") and parts.toml
+# python3 -m npi.test.bringup --results builds/.../test/bringup.json --requirements requirements.toml  # measured -> reqs
+
+[[steps]]
+id = "prodtest"
+title = "Production test"
+kind = "prodtest"               # test/prodtest/prodtest.py (yours after the first run), label SVG, results log
+# bringup = "{build}/test/bringup.json"; dir = "{root}/test/prodtest" (defaults)
+
+[[steps]]
+id = "dfmea"
+title = "DFMEA"
+kind = "dfmea"
+pcb = "{pcb}"
+sch = "{sch}"
+worksheet = "{root}/dfmea.toml"      # the engineer's rows and edits, merged by id (start from {studio}/dfmea.generated.toml)
+
+
+[[steps]]
+id = "power"
+title = "Power nets"
+kind = "verify-power"
+pcb = "{pcb}"
+sch = "{sch}"
+# Worst case with every load at its rated current at once (docs/CALCULATIONS.md), not typical ones.
+currents = { VIN = 26, "+12V" = 26, "+12V_PUMP" = 10, "+12V_FAN" = 10, "+12V_OUT" = 6.5, "+12V_LOG" = 1.3, PUMP_OUT = 10, FAN_OUT = 10, BRAKE_LIGHT = 1.5, BUZZER = 1, SPARE1 = 2, SPARE2 = 2, "+5V" = 1.35, "+3V3" = 0.3, BK_SW = 1.7, V33_IN = 0.3, "+12V_AUX" = 0.5, "+3V3A" = 0.03, "5V_A1" = 0.02, "5V_A2" = 0.02, "5V_WS" = 0.05, "5V_BL" = 0.01 }
+voltages = { VIN = 14, "+12V" = 14, "+12V_PUMP" = 14, "+12V_FAN" = 14, "+12V_OUT" = 14, "+12V_LOG" = 14, PUMP_OUT = 14, FAN_OUT = 14, BRAKE_LIGHT = 14, BUZZER = 14, SPARE1 = 14, SPARE2 = 14, "+5V" = 5, "+3V3" = 3.3, V33_IN = 4.6, "+3V3A" = 3.3, VBUS = 5 }
+sources = { VIN = ["J1"], "+12V" = ["Q1"], "+12V_PUMP" = ["F1"], "+12V_FAN" = ["F2"], "+12V_OUT" = ["F3"], "+12V_LOG" = ["F4"], PUMP_OUT = ["U9"], FAN_OUT = ["U10"], BRAKE_LIGHT = ["U11"], BUZZER = ["U11"], SPARE1 = ["U12"], SPARE2 = ["U12"], "+5V" = ["L1"], "+3V3" = ["U4"], BK_SW = ["U3"], V33_IN = ["D3"] }
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "thermal"
+title = "Thermal"
+kind = "verify-thermal"
+pcb = "{pcb}"
+sch = "{sch}"
+# What the board can do for hours by itself, in a vented box at 40 C: pump 7 A, fan 8 A, brake light half the time, spares 0.3 A.
+# Pump and fan at 10 A each need the board's back on an aluminium floor (docs/CALCULATIONS.md): this step cannot model that.
+currents = { VIN = 18, "+12V" = 18, "+12V_PUMP" = 7, "+12V_FAN" = 8, "+12V_OUT" = 1.5, "+12V_LOG" = 1.3, PUMP_OUT = 7, FAN_OUT = 8, BRAKE_LIGHT = 0.75, BUZZER = 0.01, SPARE1 = 0.3, SPARE2 = 0.3, "+5V" = 1.35, "+3V3" = 0.3, BK_SW = 1.7, V33_IN = 0.3 }
+voltages = { VIN = 14, "+12V" = 14, "+12V_PUMP" = 14, "+12V_FAN" = 14, "+12V_OUT" = 14, "+12V_LOG" = 14, PUMP_OUT = 14, FAN_OUT = 14, BRAKE_LIGHT = 14, BUZZER = 14, SPARE1 = 14, SPARE2 = 14, "+5V" = 5, "+3V3" = 3.3, V33_IN = 4.6 }
+sources = { VIN = ["J1"], "+12V" = ["Q1"], "+12V_PUMP" = ["F1"], "+12V_FAN" = ["F2"], "+12V_OUT" = ["F3"], "+12V_LOG" = ["F4"], PUMP_OUT = ["U9"], FAN_OUT = ["U10"], BRAKE_LIGHT = ["U11"], BUZZER = ["U11"], SPARE1 = ["U12"], SPARE2 = ["U12"], "+5V" = ["L1"], "+3V3" = ["U4"], BK_SW = ["U3"], V33_IN = ["D3"] }
+# switches at their hot resistance + 5 mA of their own; a blade fuse drops 0.108 V at its rating; the rest from docs/CALCULATIONS.md
+losses = { U9 = 0.47, U10 = 0.59, U11 = 0.12, U12 = 0.10, Q1 = 0.75, F1 = 0.53, F2 = 0.69, F3 = 0.04, F4 = 0.06, U3 = 0.6, D2 = 0.45, L1 = 0.06, U4 = 0.39, U1 = 0.25, U13 = 0.1, U14 = 0.1, U5 = 0.19, U6 = 0.19, U7 = 0.4, U8 = 0.05 }
+ambient_c = 40                       # a hot day in the dash
+enclosure = "vented"
+parts = "{root}/parts.toml"
+ok_when = ["high == 0"]
+
+[[steps]]
+id = "cost"
+title = "Cost"
+kind = "cost"
+pcb = "{pcb}"
+sch = "{sch}"
+bom = "{bom}"
+# quantities = [10, 50, 100]    # default: [product] quantities
+
+[[steps]]
+id = "cad"
+title = "3D files"
+kind = "kicad-3d"               # {out}/3d/: the board as STEP, GLB, WRL + a zip with the enclosure's STEP/STL
+pcb = "{pcb}"
+formats = ["step", "glb", "wrl"]   # also "stl"; parts without a 3D model are counted: ok_when = ["missing_models == 0"]
+
+[[steps]]
+id = "docs"
+title = "Documents"
+kind = "docs"                   # npi.docs in the venv: datasheet, manual, assembly and ordering guides from the
+sch = "{sch}"                   # pipeline's files (Markdown; PDF when typst is installed: scripts/get-typst.py)
+pcb = "{pcb}"
+bom = "{bom}"
+prose = "{root}/docs"           # intro.md, theory.md, safety.md: the prose you write; everything else is generated
+
+
+[[steps]]
+id = "trace"
+title = "Traceability"
+kind = "trace"                  # requirements.toml against the DFMEA rows, test points, test/bringup.json and docs/
+# requirements, dfmea, testpoints, bringup, mech, docs default to the steps above; ok_when = ["uncovered == 0"] to gate
+
+
+[[steps]]
+id = "release"
+title = "Release"
+kind = "release"                # release/rev-{product.rev}/: fabrication, assembly, review, docs, mechanical + zip
+# requires: every gated step above (default); tag = true also git-tags rev-X when the tree is clean.
+# The summary's `dirty` counts uncommitted changes in the product (gitignored build outputs and release/ excluded):
+# phase concept records them in release.json, from phase proto on the step refuses to release until they are committed.
+
+[[steps]]
+id = "report"
+title = "Build report"
+kind = "report"                 # {build}/docs/build_report.pdf: every step's images (schematic sheets, copper layers,
+pcb = "{pcb}"                   # renders, maps, enclosure, figures, perspective 3D views) and the time each step took;
+sch = "{sch}"                   # extra = "{root}/docs/report_extra.json" adds hand-written rows (design time, fix rounds)
+
+[[views]]
+id = "board"
+title = "Board"
+type = "board"                  # the findings on the board (board_view.js); #board?f=<finding id> links to one
+files = ["{studio}/drc.json", "{studio}/dfm.json", "{studio}/creepage.json", "{studio}/dft.json", "{studio}/si.json"]
+geom = "{studio}/board_geom.json"   # written by the DRC step
+follow = "drc"
+
+[[views]]
+id = "router"
+title = "Router"
+type = "route"                  # the board filling in while the router runs (npi.pcb.route_events)
+follow = "pcb"
+
+[[views]]
+id = "placement"
+title = "Placement"
+type = "placement"              # the placement simulation as a graph (parts gather around their nets), replayable;
+file = "{out}/placement_sim.json"   # Board.optimize() writes it next to the board ([placement] mode = "optimize")
+follow = "pcb"
+
+[[views]]
+title = "Renders"
+type = "images"
+files = ["{out}/fab/renders/front.png", "{out}/fab/renders/back.png"]
+
+[[views]]
+title = "DRC"
+type = "findings"
+file = "{studio}/drc.json"
+stats = "{studio}/board_stats.json"
+
+[[views]]
+title = "DFM"
+type = "findings"
+file = "{studio}/dfm.json"
+
+[[views]]
+title = "Creepage"
+type = "findings"
+file = "{studio}/creepage.json"
+help = "IPC-2221B spacing between nets at different voltages; the pairs table is in creepage.json"
+
+[[views]]
+title = "DFA"
+type = "findings"
+file = "{studio}/dfa.json"
+help = "BOM against the parts database and JLCPCB's assembly rules; bom_review.csv is next to it"
+
+[[views]]
+title = "DFMEA"
+file = "{studio}/dfmea.md"
+help = "design FMEA: failure modes per part and rail with S/O/D and RPN; edit dfmea.toml to review, add actions or mark rows done"
+
+[[views]]
+title = "DFMEA findings"
+type = "findings"
+file = "{studio}/dfmea.json"
+
+[[views]]
+title = "DFT"
+type = "findings"
+file = "{studio}/dft.json"
+help = "probe access per rail and bus, debug header, current break, power LED; testpoints.csv is next to it"
+
+[[views]]
+title = "Power"
+type = "findings"
+file = "{studio}/power.json"
+help = "copper resistance, voltage drop, loss and the track / via / pour current limits of the power nets, and the switching-loop areas; power.md has the per-net table"
+[[views]]
+title = "Power map"
+type = "images"
+files = ["{studio}/power.png"]
+
+[[views]]
+title = "Thermal"
+type = "findings"
+file = "{studio}/thermal.json"
+help = "loss budget per part and the board's temperature; thermal.md has the part table"
+
+[[views]]
+title = "Thermal map"
+type = "images"
+files = ["{studio}/thermal.png"]
+
+[[views]]
+title = "SI / EMC"
+type = "findings"
+file = "{studio}/si.json"
+help = "impedance against the stackup, pair length and via matching, return-path splits, decoupling distance, switching hot loops"
+
+[[views]]
+title = "Bring-up"
+file = "{build}/test/bringup.md"
+help = "power-up order, expected rail voltages, supply limits, probe points and the requirement each step verifies; bringup.json next to it is the results form"
+
+[[views]]
+title = "Cost"
+file = "{studio}/cost.md"
+help = "JLCPCB estimate: PCB + assembly + parts per quantity (profiles/cost-jlcpcb.toml)"
+
+[[views]]
+id = "model3d"
+title = "3D view"
+type = "model3d"                # the cad step's GLB in three.js (orbit, presets, wireframe), with the enclosure's
+                                # enclosure.glb when the mech step wrote one; offline: python3 scripts/get-three.py
+
+[[views]]
+title = "3D files"
+type = "downloads"              # the 3d and mech steps' files, each a download (Board / Enclosure / Assembly / Bundle)
+
+[[views]]
+title = "Traceability"
+file = "{studio}/traceability.md"
+help = "per requirement: DFMEA rows, test points, bring-up results and documents that cover it; what traces to nothing"
+
+[[views]]
+title = "Traceability findings"
+type = "findings"
+file = "{studio}/traceability.json"
+
+[[views]]
+title = "Docs"
+file = "{out}/docs/datasheet.md"
+help = "the generated datasheet; manual.md, assembly.md, ordering.md, the PDFs and figures/ are next to it in the build's docs/ folder"
+
+[[views]]
+title = "Build report"
+type = "frame"
+file = "{build}/docs/build_report.pdf"
+help = "the report step's PDF: every generated image step by step, with the time each step took"
+
+[[views]]
+title = "README"
+file = "{root}/README.md"
+
+[[views]]
+title = "Calculations"
+file = "{root}/docs/CALCULATIONS.md"
+
+[[views]]
+title = "Connectors"
+file = "{root}/docs/CONNECTORS.md"
+
+[[views]]
+title = "CAN"
+file = "{root}/docs/can.md"
+
+[[views]]
+title = "Bench test"
+file = "{root}/docs/BENCH_TEST.md"
+
+[placement] mode = "optimize" places every part that is not pinned. Pin only connectors and edge parts in
+[placement.pins] (J1 = { x = 4, y = 15, rot = 90, side = "front" }, footprint origin in mm from the top-left, y
+down), put switching loops in [placement] hot_loops = [["C1", "U1", "L1"]]; decoupling caps go to their IC by
+themselves. After pinning a connector, check that all its holes and pegs are inside the outline: only its shell may
+overhang the edge. Keep ceramic capacitors 2 mm from the outline (5 mm if the panel is V-cut), or turn them parallel
+to it: snapping the panel apart cracks them. The DFM step checks both. hardware/gen_pcb.py rarely needs editing beyond net classes and pours.
+- Symbols are KiCad library ids ("Lib:Name"): only use ones that exist, and look each one up BEFORE you use it with
+`python3 -m npi.sch.symbols WORDS` (e.g. `SHT4`, `USB_C_Receptacle`, `--lib Regulator_Linear 3.3`): it prints each
+id, its pins (number=name) and default footprint; `--fp WORDS` lists footprint ids for footprint=... (a symbol id is
+not a footprint). Never read or grep the KiCad library files: they are huge.
+- After editing the circuit, run `python3 -m npi.sch.check hardware/gen_sch.py` and fix what it reports until it
+shows 0 netlist mismatches and 0 ERC violations.
+- After editing the board, check the floorplan with `python3 hardware/gen_pcb.py --no-route` (placement
+only, after a passing npi.sch.check: it reads the schematic that wrote). Never run gen_pcb.py without --no-route.
+- Your runs of the generators write to $PRODUCT_STUDIO_BUILD (a scratch folder), not the studio's build: read their
+output there, and leave the build to the studio.
+- Run the commands exactly as written here (no PYTHONPATH= prefix, no `cd`): the studio sets the path.
+- requirements.toml lists what the product must do (numbered); parts.toml the part decisions (LCSC numbers, heights).
+- Never guess an LCSC number. Find one with `python3 -m npi.parts search "22uF 0805" --basic` (JLCPCB basic parts are
+cheapest) and confirm it with `python3 -m npi.parts get C12345`: the MPN and package must be the part you mean."""
+suggestions = [
+  "Add a second LED on the input rail",
+  "Replace the screw terminal with a USB-C power input",
+  "Add a requirement for the output ripple and a test point to measure it",
+]

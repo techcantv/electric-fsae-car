@@ -1,0 +1,16 @@
+partdown 3
+part "Brake light" {
+  material "6061-T6"
+  color "#17181a"
+  bought
+  designation "Red LED bar on black, 156 x 26 mm lit"
+  sketch p on xz(-1844 mm) { o = rect(170 mm, 40 mm, center: [0, 340 mm], corner: 5 mm) }
+  plate = extrude(p, 6 mm)
+  sketch l on plate.back { o = rect(156 mm, 26 mm, center: [0, 340 mm], corner: 3 mm) }
+  lens = extrude(l, 6 mm)
+  sketch stem_plan on xy(345 mm) { o = rect(30 mm, 26 mm, center: [0, 1827 mm]) }
+  stem = extrude(stem_plan, 11 mm)
+  cope_t = cut(along: [[240 mm, 1810 mm, 360 mm], [-240 mm, 1810 mm, 360 mm]], d: 25.6 mm)
+  color lens "#ff1a1a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

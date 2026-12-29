@@ -1,0 +1,18 @@
+partdown 3
+part "Column sleeve with two bearings" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then laser then weld
+  designation "4130 tube 1.375 x 0.095 in, two 3/4 in flanged bearings"
+  // welded to the centre post: the two bearings stand 110 mm apart
+  sleeve = tube(along: [[0, 231.762 mm, 443.646 mm], [0, 334.495 mm, 503.704 mm]], d: 34.9 mm, wall: 2.4 mm)
+  bearing_low = tube(along: [[0, 231.762 mm, 443.646 mm], [0, 242.122 mm, 449.702 mm]], d: 33 mm)
+  bearing_high = tube(along: [[0, 324.135 mm, 497.648 mm], [0, 334.495 mm, 503.704 mm]], d: 33 mm)
+  // gusset between the post and the sleeve
+  sketch g on yz(-2.4 mm) { w = polygon([[238 mm, 560 mm], [238 mm, 457.646 mm], [315.343 mm, 508.725 mm]]) }
+  gusset = extrude(g, 4.8 mm)
+  bore = cut(along: [[0, 223.129 mm, 438.599 mm], [0, 343.127 mm, 508.751 mm]], d: 19.3 mm)
+  cope_a = cut(along: [[0, 230 mm, 707 mm], [0, 230 mm, 466 mm]], d: 25.6 mm)
+  cope_b = cut(along: [[0, 0, 597.103 mm], [0, 230 mm, 466 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

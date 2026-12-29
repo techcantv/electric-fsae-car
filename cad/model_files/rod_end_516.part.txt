@@ -1,0 +1,17 @@
+partdown 3
+part "Rod end 5/16" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#9aa1a8"
+  bought
+  designation "Aurora AB-AMT-5 rod end, 5/16-24, with AN315-5 jam nut"
+  sketch eye on xy(-4.3 mm) { ring = circle(d: 22.2 mm) + slot(from: [0, 0], to: [22 mm, 0], width: 11 mm) }
+  head = extrude(eye, 8.6 mm)
+  sketch shank_plan on yz(16 mm) { rod = circle(d: 7.94 mm) }
+  shank = extrude(shank_plan, 31.6 mm)
+  sketch ball_half on xz { b = path([7.9 mm, -5.55 mm], arc([7.9 mm, 5.55 mm], through: [9.7 mm, 0]), line([3.97 mm, 5.55 mm]), line([3.97 mm, -5.55 mm])) }
+  ball = revolve(ball_half, axis: y)
+  bore = hole(xy(20 mm), at: [0, 0], d: 7.94 mm)
+  sketch nut_plan on yz(24 mm) { hex = ngon(6, across: 12.7 mm) }
+  jam_nut = extrude(nut_plan, 5 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

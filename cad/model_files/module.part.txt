@@ -1,0 +1,29 @@
+partdown 3
+part "Battery module 6s14p" {
+  material "cells" (density: 1950 kg/m3)
+  color "#9aa2aa"
+  bought
+  designation "12 x Enepaq 1s7p P45B brick, 25.2 V max, 5.7 MJ, FR4 plates, four M6 hold-down rods into the box floor"
+  // two layers of six bricks, each 7 cells in parallel, insulating plates between and above, held down by four M6 rods
+  sketch base_plan on xy(0) { o = rect(162 mm, 146 mm, center: [0, 0], corner: 3 mm) }
+  base = extrude(base_plan, 3 mm)
+  sketch low_plan on xy(3 mm) { b = rect(160 mm, 22.6 mm, center: [0, -60 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, -36 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, -12 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 12 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 36 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 60 mm], corner: 3 mm) }
+  bricks_low = extrude(low_plan, 76 mm)
+  sketch mid_plate_plan on xy(79 mm) { o = rect(162 mm, 146 mm, center: [0, 0], corner: 3 mm) }
+  mid_plate = extrude(mid_plate_plan, 4 mm)
+  sketch up_plan on xy(83 mm) { b = rect(160 mm, 22.6 mm, center: [0, -60 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, -36 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, -12 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 12 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 36 mm], corner: 3 mm) + rect(160 mm, 22.6 mm, center: [0, 60 mm], corner: 3 mm) }
+  bricks_up = extrude(up_plan, 76 mm)
+  sketch bus_plan on xy(159 mm) { b = rect(148 mm, 12 mm, center: [0, -60 mm], corner: 2 mm) + rect(148 mm, 12 mm, center: [0, -36 mm], corner: 2 mm) + rect(148 mm, 12 mm, center: [0, -12 mm], corner: 2 mm) + rect(148 mm, 12 mm, center: [0, 12 mm], corner: 2 mm) + rect(148 mm, 12 mm, center: [0, 36 mm], corner: 2 mm) + rect(148 mm, 12 mm, center: [0, 60 mm], corner: 2 mm) }
+  busbars = extrude(bus_plan, 3 mm)
+  sketch clamp_plan on xy(164 mm) { o = rect(162 mm, 146 mm, center: [0, 0], corner: 3 mm) }
+  clamp = extrude(clamp_plan, 6 mm)
+  sketch rods_plan on xy { r = circle(d: 6 mm, center: [-76 mm, -69 mm]) + circle(d: 6 mm, center: [76 mm, -69 mm]) + circle(d: 6 mm, center: [-76 mm, 69 mm]) + circle(d: 6 mm, center: [76 mm, 69 mm]) }
+  rods = extrude(rods_plan, 176 mm)
+  color busbars "#c77b3a"
+  color bricks_low "#3b7a57"
+  color bricks_up "#3b7a57"
+  color base "#e8e2c8"
+  color mid_plate "#e8e2c8"
+  color clamp "#e8e2c8"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

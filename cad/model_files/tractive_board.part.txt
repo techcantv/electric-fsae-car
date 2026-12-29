@@ -1,0 +1,16 @@
+partdown 3
+part "Tractive board" {
+  material "FR4" (density: 1850 kg/m3)
+  color "#1c6b3f"
+  bought
+  designation "Tractive board, own design, rev A"
+  sketch pcb_plan on xy(225 mm) { o = rect(120 mm, 100 mm, center: [0, 872 mm]) }
+  pcb = extrude(pcb_plan, 1.6 mm)
+  sketch parts_plan on xy(226.6 mm) { o = rect(40 mm, 32 mm, center: [-20 mm, 851 mm]) }
+  parts = extrude(parts_plan, 14.4 mm)
+  sketch parts2_plan on xy(226.6 mm) { o = rect(35 mm, 40 mm, center: [32.5 mm, 890 mm]) }
+  parts2 = extrude(parts2_plan, 10.4 mm)
+  color parts "#22252a"
+  color parts2 "#e8a13a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "Steering column" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#59616a"
+  made by saw then weld
+  designation "4130 tube 3/4 x 0.065 in, two KAZ U-joints, Pegasus 3400-104 quick release"
+  lower = tube(along: [[0, 7.746 mm, 219.528 mm], [0, 189.88 mm, 412.02 mm]], d: 19.05 mm, wall: 1.65 mm)
+  upper = tube(along: [[0, 223.993 mm, 439.103 mm], [0, 360.288 mm, 518.784 mm]], d: 19.05 mm, wall: 1.65 mm)
+  joint_a = tube(along: [[0, -11.498 mm, 199.189 mm], [0, 10.495 mm, 222.433 mm]], d: 30 mm)
+  joint_b = tube(along: [[0, 187.13 mm, 409.114 mm], [0, 202.251 mm, 425.094 mm]], d: 30 mm)
+  joint_c = tube(along: [[0, 208.453 mm, 430.019 mm], [0, 227.446 mm, 441.122 mm]], d: 30 mm)
+  sketch cross_plan on yz(-9 mm) { c = circle(d: 22 mm, center: [205 mm, 428 mm]) }
+  spider = extrude(cross_plan, 18 mm)
+  quick_release = tube(along: [[0, 355.109 mm, 515.756 mm], [0, 389.64 mm, 535.944 mm]], d: 46 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

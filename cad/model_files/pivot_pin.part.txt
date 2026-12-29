@@ -1,0 +1,16 @@
+partdown 3
+part "Rocker pivot" {
+  material "alloy steel" (density: 7850 kg/m3)
+  color "#b9b08a"
+  bought
+  designation "Hardened 15 mm sleeve, AN6 bolt, 2 Nadella bearings Pegasus 3080-15mm + washers"
+  sketch s on xy(-14.4 mm) { c = circle(d: 15 mm) }
+  sleeve = extrude(s, 28.8 mm)
+  sketch b on xy(-29 mm) { c = circle(d: 9.5 mm) }
+  bolt = extrude(b, 50 mm)
+  sketch h on xy(19.3 mm) { c = ngon(6, across: 14.3 mm) }
+  head = extrude(h, 6 mm)
+  sketch n on xy(-19.3 mm) { c = ngon(6, across: 14.3 mm) }
+  nut = extrude(n, 8 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

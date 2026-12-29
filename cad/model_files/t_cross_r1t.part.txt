@@ -1,0 +1,18 @@
+partdown 3
+part "Tube cross r1t" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.065 in"
+  // motor and differential mount
+  pipe = tube(along: [[255 mm, 1460 mm, 400 mm], [-255 mm, 1460 mm, 400 mm]], d: 25.4 mm, wall: 1.651 mm)
+  // notch to fit mhbs_up1_L
+  notch_0 = cut(along: [[298.142 mm, 1145.507 mm, 364.945 mm], [255.934 mm, 1460.493 mm, 400.055 mm]], d: 25.7 mm)
+  // notch to fit mhbs_up1_R
+  notch_1 = cut(along: [[-298.142 mm, 1145.507 mm, 364.945 mm], [-255.934 mm, 1460.493 mm, 400.055 mm]], d: 25.87 mm)
+  // notch to fit mhbs_up2_L
+  notch_2 = cut(along: [[256.023 mm, 1459.504 mm, 400.057 mm], [239.977 mm, 1810.496 mm, 359.943 mm]], d: 26.04 mm)
+  // notch to fit mhbs_up2_R
+  notch_3 = cut(along: [[-256.023 mm, 1459.504 mm, 400.057 mm], [-239.977 mm, 1810.496 mm, 359.943 mm]], d: 26.21 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

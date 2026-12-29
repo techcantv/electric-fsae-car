@@ -1,0 +1,132 @@
+[
+ {
+  "name": "normal start, 5 mF, 100 ohm",
+  "ok": true,
+  "result": "minus relay at 0.33 s, plus relay ordered at 1.83 s with 95.7 V (94.9 %), 1.01 A peak, 25 J in the resistor, step at the plus relay 144 A"
+ },
+ {
+  "name": "normal start, 20 mF, 47 ohm",
+  "ok": true,
+  "result": "minus relay at 0.33 s, plus relay ordered at 3.07 s with 95.3 V (94.5 %), 2.14 A peak, 101 J in the resistor, step at the plus relay 157 A"
+ },
+ {
+  "name": "shutdown circuit opens",
+  "ok": true,
+  "result": "both isolation relays open after 12 ms, under 60 V after 3.42 s, 79 J in the discharge resistor"
+ },
+ {
+  "name": "short or heavy load on the vehicle side",
+  "ok": true,
+  "result": "plus relay never closes, all off after 5.78 s, 1066 J in the precharge resistor; stays off"
+ },
+ {
+  "name": "discharge relay stuck closed",
+  "ok": true,
+  "result": "stops at 88.1 V, off after 5.78 s"
+ },
+ {
+  "name": "plus relay welded, auxiliary contacts wired",
+  "ok": true,
+  "result": "minus relay never closes: no inrush"
+ },
+ {
+  "name": "plus relay welded, relays WITHOUT auxiliary contacts (JP1 closed)",
+  "ok": null,
+  "result": "NOT found: 2880 A inrush through the minus relay (35 mohm loop taken)"
+ },
+ {
+  "name": "minus relay welded, auxiliary contacts wired",
+  "ok": true,
+  "result": "nothing starts"
+ },
+ {
+  "name": "pack sense fuse (blown, open or missing) at the start",
+  "ok": true,
+  "result": "plus relay never closes, off after 5.78 s"
+ },
+ {
+  "name": "pack sense fuse while driving",
+  "ok": true,
+  "result": "all relays off 100 ms later, stays off"
+ },
+ {
+  "name": "vehicle sense fuse (blown, open or missing) at the start",
+  "ok": true,
+  "result": "plus relay never closes, off after 5.78 s"
+ },
+ {
+  "name": "vehicle sense fuse while driving",
+  "ok": true,
+  "result": "all relays off 100 ms later, stays off"
+ },
+ {
+  "name": "vehicle divider open (blown, open or missing) at the start",
+  "ok": true,
+  "result": "plus relay never closes, off after 5.78 s"
+ },
+ {
+  "name": "vehicle divider open while driving",
+  "ok": true,
+  "result": "all relays off 100 ms later, stays off"
+ },
+ {
+  "name": "5 V of the car (blown, open or missing) at the start",
+  "ok": true,
+  "result": "plus relay never closes, off after 5.78 s"
+ },
+ {
+  "name": "5 V of the car while driving",
+  "ok": true,
+  "result": "all relays off 100 ms later, stays off"
+ },
+ {
+  "name": "plus relay's coil wire breaks at 200 A",
+  "ok": true,
+  "result": "voltage falls, all off 112 ms later"
+ },
+ {
+  "name": "plus relay's coil wire off from the start, only the lights (12 mA) drawing",
+  "ok": true,
+  "result": "K1 lets go when the plus relay is ordered, the voltage sinks, all off 3.01 s later"
+ },
+ {
+  "name": "plus relay's coil wire off from the start, the Sevcon's key input drawing 1 A",
+  "ok": true,
+  "result": "K1 lets go when the plus relay is ordered, the voltage sinks, all off 0.13 s later"
+ },
+ {
+  "name": "minus relay's coil wire breaks at 200 A",
+  "ok": true,
+  "result": "off 112 ms later"
+ },
+ {
+  "name": "switch U16 shorted (closes the plus relay with the shutdown circuit)",
+  "ok": null,
+  "result": "NOT prevented: 2880 A inrush; the relays still open with the shutdown circuit"
+ },
+ {
+  "name": "shutdown circuit blinks for 5 ms",
+  "ok": true,
+  "result": "restarts by itself, plus relay closes again at 0.34 s, step 157 A"
+ },
+ {
+  "name": "shutdown circuit blinks for 50 ms",
+  "ok": true,
+  "result": "restarts by itself, plus relay closes again at 0.38 s, step 157 A"
+ },
+ {
+  "name": "shutdown circuit blinks for 400 ms",
+  "ok": true,
+  "result": "restarts by itself, plus relay closes again at 1.35 s, step 157 A"
+ },
+ {
+  "name": "start with the capacitors still full",
+  "ok": true,
+  "result": "plus relay 0.31 s after the shutdown circuit, step 181 A"
+ },
+ {
+  "name": "motor still turning, vehicle side above the pack",
+  "ok": true,
+  "result": "plus relay ordered at 3.00 s with 105.6 V"
+ }
+]

@@ -1,0 +1,19 @@
+partdown 3
+part "Front upper arm" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#22262b"
+  made by saw then weld then machine as "Jig welded, cup reamed after welding"
+  designation "4130 tube 5/8 x 0.058 in, cup 1825-150-0812"
+  // outer cup for the 3/8 in spherical bearing
+  frame cup_seat = place(origin: [574 mm, 10 mm, 366.3 mm], z: [0, 0, 1], x: [1, 0, 0])
+  sketch cup_plan on cup_seat { ring = circle(d: 30.2 mm) }
+  cup = extrude(cup_plan, 17.4 mm)
+  // front leg, 5/8 x 0.058 in 4130 tube with a threaded end
+  leg_front = tube(along: [[280.202 mm, -139.62 mm, 348.703 mm], [566.005 mm, 5.929 mm, 374.284 mm]], d: 15.875 mm, wall: 1.47 mm)
+  bung_front = tube(along: [[277.537 mm, -140.977 mm, 348.465 mm], [294.414 mm, -132.382 mm, 349.975 mm]], d: 13.6 mm, wall: 2.6 mm)
+  // rear leg, 5/8 x 0.058 in 4130 tube with a threaded end
+  leg_rear = tube(along: [[294.555 mm, 88.818 mm, 345.443 mm], [565.382 mm, 12.431 mm, 374.089 mm]], d: 15.875 mm, wall: 1.47 mm)
+  bung_rear = tube(along: [[291.683 mm, 89.628 mm, 345.139 mm], [309.875 mm, 84.497 mm, 347.064 mm]], d: 13.6 mm, wall: 2.6 mm)
+  bore = cut(along: [[574 mm, 10 mm, 363 mm], [574 mm, 10 mm, 387 mm]], d: 20.64 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

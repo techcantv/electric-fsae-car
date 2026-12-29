@@ -1,0 +1,18 @@
+partdown 3
+part "Drive chain" {
+  material "alloy steel" (density: 5000 kg/m3)
+  color "#8b7d52"
+  bought
+  designation "530 chain without O-rings, 20.5 mm wide at most, 68 links, cut to length"
+  // 5/8 in pitch, shown as its outer and inner plates
+  sketch outer on yz(52.4 mm) { c = path([1330.998 mm, 275.771 mm], line([1531.073 mm, 392.819 mm]), arc([1560.782 mm, 144.255 mm], through: [1735.535 mm, 291.199 mm]), line([1338.757 mm, 210.853 mm]), arc([1330.998 mm, 275.771 mm], through: [1313.602 mm, 240.769 mm]))
+    o = offset(c, 7.4 mm) - offset(c, -7.4 mm) }
+  plate_a = extrude(outer, 3.6 mm)
+  sketch outer2 on yz(66 mm) { c = path([1330.998 mm, 275.771 mm], line([1531.073 mm, 392.819 mm]), arc([1560.782 mm, 144.255 mm], through: [1735.535 mm, 291.199 mm]), line([1338.757 mm, 210.853 mm]), arc([1330.998 mm, 275.771 mm], through: [1313.602 mm, 240.769 mm]))
+    o = offset(c, 7.4 mm) - offset(c, -7.4 mm) }
+  plate_b = extrude(outer2, 3.6 mm)
+  sketch core on yz(55 mm) { c = path([1330.998 mm, 275.771 mm], line([1531.073 mm, 392.819 mm]), arc([1560.782 mm, 144.255 mm], through: [1735.535 mm, 291.199 mm]), line([1338.757 mm, 210.853 mm]), arc([1330.998 mm, 275.771 mm], through: [1313.602 mm, 240.769 mm]))
+    o = offset(c, 0.6 mm) - offset(c, -0.6 mm) }
+  rollers = extrude(core, 12 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

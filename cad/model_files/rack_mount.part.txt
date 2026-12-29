@@ -1,0 +1,21 @@
+partdown 3
+part "Rack mounting brackets" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 4.8 mm"
+  // two 45 degree faces for the maker's clamps, 228.6 mm apart, bolts 47.6 mm apart
+  frame face0 = place(origin: [114.3 mm, -83.355 mm, 163.645 mm], z: [0, 0.707107, 0.707107], x: [1, 0, 0])
+  sketch plate0_plan on face0 { p = rect(40 mm, 78 mm, corner: 6 mm) - circle(d: 6.6 mm, center: [0, 23.8 mm]) - circle(d: 6.6 mm, center: [0, -23.8 mm]) }
+  plate0 = extrude(plate0_plan, 4.8 mm)
+  sketch web0_plan on yz(111.9 mm) { w = polygon([[-99.76 mm, 181.182 mm], [-61.576 mm, 142.998 mm], [-59 mm, 137 mm], [-74 mm, 137 mm]]) }
+  web0 = extrude(web0_plan, 4.8 mm)
+  frame face1 = place(origin: [-114.3 mm, -83.355 mm, 163.645 mm], z: [0, 0.707107, 0.707107], x: [1, 0, 0])
+  sketch plate1_plan on face1 { p = rect(40 mm, 78 mm, corner: 6 mm) - circle(d: 6.6 mm, center: [0, 23.8 mm]) - circle(d: 6.6 mm, center: [0, -23.8 mm]) }
+  plate1 = extrude(plate1_plan, 4.8 mm)
+  sketch web1_plan on yz(-116.7 mm) { w = polygon([[-99.76 mm, 181.182 mm], [-61.576 mm, 142.998 mm], [-59 mm, 137 mm], [-74 mm, 137 mm]]) }
+  web1 = extrude(web1_plan, 4.8 mm)
+  clear = cut(along: [[-160 mm, -62 mm, 185 mm], [160 mm, -62 mm, 185 mm]], d: 37 mm)
+  cope_t = cut(along: [[194.907 mm, -62 mm, 137.202 mm], [-194.907 mm, -62 mm, 137.202 mm]], d: 25.6 mm)
+  cope_u = cut(along: [[-194.907 mm, -62 mm, 137.202 mm], [198 mm, 110 mm, 137 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

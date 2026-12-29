@@ -1,0 +1,32 @@
+partdown 3
+part "Rear lower arm" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#22262b"
+  made by saw then weld then machine as "Jig welded, cup reamed after welding"
+  designation "4130 tube 5/8 x 0.058 in, cup 1825-150-0812"
+  // outer cup for the 3/8 in spherical bearing
+  frame cup_seat = place(origin: [571 mm, 1600 mm, 134.3 mm], z: [0, 0, 1], x: [1, 0, 0])
+  sketch cup_plan on cup_seat { ring = circle(d: 30.2 mm) }
+  cup = extrude(cup_plan, 17.4 mm)
+  // front leg, 5/8 x 0.058 in 4130 tube with a threaded end
+  leg_front = tube(along: [[283.819 mm, 1491.97 mm, 138.499 mm], [562.577 mm, 1596.832 mm, 142.868 mm]], d: 15.875 mm, wall: 1.47 mm)
+  bung_front = tube(along: [[281.012 mm, 1490.914 mm, 138.455 mm], [298.793 mm, 1497.602 mm, 138.733 mm]], d: 13.6 mm, wall: 2.6 mm)
+  // rear leg, 5/8 x 0.058 in 4130 tube with a threaded end
+  leg_rear = tube(along: [[283.308 mm, 1721.75 mm, 138.491 mm], [562.713 mm, 1603.507 mm, 142.87 mm]], d: 15.875 mm, wall: 1.47 mm)
+  bung_rear = tube(along: [[280.546 mm, 1722.919 mm, 138.447 mm], [298.042 mm, 1715.515 mm, 138.722 mm]], d: 13.6 mm, wall: 2.6 mm)
+  // ear 1 for the pushrod
+  frame ear0_at = place(origin: [544.736 mm, 1636.386 mm, 172 mm], z: [-0.521414, -0.853304, 0], x: [-0.853304, 0.521414, 0])
+  sketch ear0_plan on ear0_at { e = polygon([[-13 mm, 29 mm], [34 mm, 29 mm], [11 mm, -9 mm], [-11 mm, -9 mm]], corner: 5 mm) }
+  ear0 = extrude(ear0_plan, 4 mm)
+  // ear 2 for the pushrod
+  frame ear1_at = place(origin: [535.35 mm, 1621.027 mm, 172 mm], z: [-0.521414, -0.853304, 0], x: [-0.853304, 0.521414, 0])
+  sketch ear1_plan on ear1_at { e = polygon([[-13 mm, 29 mm], [34 mm, 29 mm], [11 mm, -9 mm], [-11 mm, -9 mm]], corner: 5 mm) }
+  ear1 = extrude(ear1_plan, 4 mm)
+  // web plate under the ears, welded to both legs: it carries the pushrod load into the arm
+  sketch web_plan on xy(140 mm) { w = polygon([[507.2 mm, 1576 mm], [561.43 mm, 1596.4 mm], [561.43 mm, 1604.05 mm], [542.651 mm, 1611.878 mm], [514.017 mm, 1655.157 mm], [502.546 mm, 1636.385 mm], [507.2 mm, 1627 mm]]) }
+  web = extrude(web_plan, 5 mm)
+  frame rod_bolt = place(origin: [523.358 mm, 1601.401 mm, 172 mm], z: [-0.521414, -0.853304, 0], x: [-0.853304, 0.521414, 0])
+  rod_hole = hole(rod_bolt, at: [0, 0], d: 8 mm)
+  bore = cut(along: [[571 mm, 1600 mm, 131 mm], [571 mm, 1600 mm, 155 mm]], d: 20.64 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

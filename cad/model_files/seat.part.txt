@@ -1,0 +1,17 @@
+partdown 3
+part "Seat" {
+  material "glass fibre and epoxy" (density: 1750 kg/m3)
+  color "#23262a"
+  made by layup as "Glass fibre shell with poured foam insert"
+  // side line of the seat, 30 degrees reclined
+  sketch line on yz(-190 mm) { s = stroke([300 mm, 150 mm], spline([[400 mm, 118 mm], [500 mm, 101 mm], [590 mm, 97.5 mm], [655 mm, 124 mm], [700 mm, 192 mm], [800 mm, 365 mm], [915 mm, 566 mm], [935 mm, 606 mm]]), width: 4 mm) }
+  shell = extrude(line, 380 mm)
+  sketch side_plan on yz(-194 mm) { b = path([300 mm, 150 mm], spline([[400 mm, 118 mm], [500 mm, 101 mm], [590 mm, 97.5 mm], [655 mm, 124 mm], [700 mm, 192 mm], [800 mm, 365 mm], [915 mm, 566 mm], [935 mm, 606 mm]]), line([905 mm, 600 mm]), spline([[820 mm, 520 mm], [700 mm, 330 mm], [590 mm, 240 mm], [450 mm, 205 mm], [300 mm, 165 mm]])) }
+  bolster_r = extrude(side_plan, 4 mm)
+  sketch side_plan2 on yz(190 mm) { b = path([300 mm, 150 mm], spline([[400 mm, 118 mm], [500 mm, 101 mm], [590 mm, 97.5 mm], [655 mm, 124 mm], [700 mm, 192 mm], [800 mm, 365 mm], [915 mm, 566 mm], [935 mm, 606 mm]]), line([905 mm, 600 mm]), spline([[820 mm, 520 mm], [700 mm, 330 mm], [590 mm, 240 mm], [450 mm, 205 mm], [300 mm, 165 mm]])) }
+  bolster_l = extrude(side_plan2, 4 mm)
+  // openings with rolled edges for the lap and crotch belts and their eyes
+  sketch belt_open on xy(170 mm) { s = rect(74 mm, 96 mm, center: [186 mm, 622 mm], corner: 12 mm) + rect(74 mm, 96 mm, center: [-186 mm, 622 mm], corner: 12 mm) + rect(58 mm, 84 mm, center: [110 mm, 622 mm], corner: 12 mm) + rect(58 mm, 84 mm, center: [-110 mm, 622 mm], corner: 12 mm) }
+  belt_openings = cut(belt_open, depth: 90 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

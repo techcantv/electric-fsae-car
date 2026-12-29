@@ -1,0 +1,12 @@
+partdown 3
+part "Front pushrod" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#22262b"
+  made by saw then weld as "Welded tube link"
+  designation "4130 tube 5/8 x 0.058 in"
+  // 4130 tube with threaded weld-in ends
+  rod = tube(along: [[531.953 mm, -3.754 mm, 199.417 mm], [289.047 mm, -0.246 mm, 618.583 mm]], d: 15.875 mm, wall: 1.47 mm)
+  end_a = tube(along: [[533.457 mm, -3.776 mm, 196.821 mm], [523.931 mm, -3.638 mm, 213.26 mm]], d: 13.6 mm, wall: 2.6 mm)
+  end_b = tube(along: [[297.069 mm, -0.362 mm, 604.74 mm], [287.543 mm, -0.224 mm, 621.179 mm]], d: 13.6 mm, wall: 2.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

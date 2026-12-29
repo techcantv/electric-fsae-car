@@ -1,0 +1,31 @@
+* 74HC4060 RC oscillator: 73.2 k, 100 nF, 150 k into the RS pin with its protection diodes. vtk = switching point / 5 V
+.param vtk=0.5
+V5 vcc 0 5
+.model cl d(is=1e-14 n=1 rs=50)
+RS x rs 150k
+DU rs vcc cl
+DL 0 rs cl
+CP rs 0 5p
+BR rtc0 0 V = v(rs) > {vtk*5} ? 0 : 5
+RR rtc0 rtc 130
+CR rtc 0 20p
+BC ctc0 0 V = v(rtc) > 2.5 ? 0 : 5
+RC ctc0 ctc 130
+CC ctc 0 20p
+RT rtc x 73.2k
+CT x ctc 100n ic=0
+.tran 5u 120m uic
+.control
+foreach k 0.2 0.35 0.5 0.65 0.8
+  alterparam vtk = $k
+  reset
+  run
+  meas tran t1 when v(rtc)=2.5 rise=2
+  meas tran t2 when v(rtc)=2.5 rise=4
+  let f=2/(t2-t1)
+  let flash=f/16
+  echo switching point $k
+  print f flash
+end
+.endc
+.end

@@ -1,0 +1,74 @@
+* BSPD channel from the sensor pins to the relay contact, component values of the board (hardware/gen_sch.py)
+* 0.5 s: braking with 60 bar for 0.30 s while 100 A flows: must not trip
+* 2.5 s: braking again, 100 A keeps flowing: must open 0.40 to 0.48 s later
+.param v5=5 PBAR=60 IBAT=100
+V5 vcc 0 {v5}
+* sensors: MLH 0.5 V + 19.34 mV/bar, LEM output 1: 2.5 V + 26.7 mV/A, clamp 4.75 V, 70 Hz
+BP psrc 0 V = 0.5 + 4*v(pbar)/206.843
+VP pbar 0 PWL(0 0 0.499 0 0.5 {PBAR} 0.8 {PBAR} 0.801 0 2.5 0 2.502 {PBAR} 3.5 {PBAR} 3.501 0)
+BI isrc0 0 V = min(4.75, max(0.25, 2.5 + 0.0267*v(ibat)))
+RI isrc0 isrc 1k
+CI isrc 0 2.27u
+VI ibat 0 PWL(0 0 0.2 0 0.201 {IBAT} 3.5 {IBAT} 3.501 0)
+EI isig 0 isrc 0 1
+* input filters
+R1 psrc sp 10k
+C1 sp 0 100n
+R2 isig si 10k
+C2 si 0 100n
+* thresholds with hysteresis
+RP1 vcc vp 37.4k
+RP2 vp 0 10k
+CP vp 0 10n
+RPF vp brake_n 1Meg
+RA1 vcc vih 11.8k
+RA2 vih vil 26.7k
+RA3 vil 0 11.8k
+RAF vih ia_n 1Meg
+CA1 vih 0 10n
+CA2 vil 0 10n
+* open drain comparators: a switch to ground when - is above +
+.model od sw(vt=0 vh=0.0002 ron=30 roff=1G)
+S1 brake_n 0 sp vp od
+S2 ia_n 0 si vih od
+S3 ia_n 0 vil si od
+RU1 vcc brake_n 10k
+RU2 vcc ia_n 10k
+* NOR gate 74HC02, 100 ohm output
+BN dem0 0 V = (v(brake_n) < 2.5 && v(ia_n) < 2.5) ? v(vcc) : 0
+RN dem0 dem 100
+* timer
+RT dem tim 1Meg
+CT tim 0 400n
+.model bav d(is=1e-13 n=1.7 rs=1 cjo=2p)
+D1 tim fast bav
+RD fast dem 1k
+RK1 vcc vt 10k
+RK2 vt 0 19.6k
+S4 trip_n 0 tim vt od
+RU3 vcc trip_n 22k
+* latch: set by the reset edge at 0.1 s, cleared by trip_n low (level sensitive, as /CLR)
+VR rst 0 PULSE(0 5 0.1 1u 1u 0.05 10)
+BQ q0 0 V = v(trip_n) < 1.35 ? 0 : (v(rst) > 2.5 ? 5 : v(q))
+RQ q0 q 1k
+CQ q 0 1n
+* relay coil 360 ohm, 0.6 H, driver SZNUD3124 with 34 V clamp
+V12 bat 0 12.6
+LK bat ck 0.6
+RK ck dr 360
+.model nud sw(vt=1.8 vh=0.1 ron=1 roff=10Meg)
+SQ dr 0 q 0 nud
+DZ 0 dr zz
+.model zz d(bv=34 ibv=10m rs=2 is=1e-12)
+.tran 0.2m 3.6 uic
+.control
+run
+meas tran t_brake when v(sp)=1.086 rise=2
+meas tran t_trip when v(trip_n)=1.35 fall=1
+meas tran t_coil when i(LK)=3.3m fall=1
+meas tran tim_300ms max v(tim) from=0.45 to=0.95
+meas tran trip_early min v(trip_n) from=0.2 to=2.4
+print t_trip-t_brake t_coil-t_trip
+wrdata bspd.dat v(sp) v(si) v(dem) v(tim) v(vt) v(trip_n) v(q) i(LK)
+.endc
+.end

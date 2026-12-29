@@ -1,0 +1,15 @@
+partdown 3
+part "Limited slip differential" {
+  material "differential" (density: 2300 kg/m3)
+  color "#9aa2aa"
+  bought
+  mass 2600 g
+  designation "Drexler Formula Student V2 adjustable, DSD-100-100-00712"
+  end_a = tube(along: [[-85.5 mm, 1600 mm, 275 mm], [129.5 mm, 1600 mm, 275 mm]], d: 50 mm)
+  case = tube(along: [[-46 mm, 1600 mm, 275 mm], [90 mm, 1600 mm, 275 mm]], d: 102 mm)
+  sketch fl on yz(64.6 mm) { o = circle(d: 146 mm, center: [1600 mm, 275 mm]) }
+  flange = extrude(fl, 8 mm)
+  boss = tube(along: [[72.6 mm, 1600 mm, 275 mm], [91 mm, 1600 mm, 275 mm]], d: 84 mm)
+  bore = cut(along: [[-96 mm, 1600 mm, 275 mm], [140 mm, 1600 mm, 275 mm]], d: 35 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

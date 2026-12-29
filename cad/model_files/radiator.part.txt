@@ -1,0 +1,22 @@
+partdown 3
+part "Radiator and fan" {
+  material "6061-T6"
+  color "#3a3f45"
+  bought
+  mass 2600 g
+  designation "Radiator with fan from the drive kit, plain water"
+  sketch core_plan on xy(448 mm) { o = rect(260 mm, 38 mm, center: [0, 1481 mm], corner: 4 mm) }
+  core = extrude(core_plan, 240 mm)
+  sketch fan_plan on xz(-1500 mm) { r = circle(d: 220 mm, center: [0, 568 mm]) - circle(d: 200 mm, center: [0, 568 mm]) }
+  shroud = extrude(fan_plan, 22 mm, down: true)
+  sketch blades on xz(-1510 mm) { b = move(spin(slot(from: [20 mm, 0], to: [96 mm, 14 mm], width: 26 mm), count: 7) + circle(d: 60 mm), by: [0, 568 mm]) }
+  fan = extrude(blades, 6 mm, down: true)
+  sketch tanks on xy(688 mm) { t = rect(264 mm, 42 mm, center: [0, 1481 mm], corner: 4 mm) }
+  tank = extrude(tanks, 22 mm)
+  sketch leg_a_plan on xy(406 mm) { o = rect(11 mm, 38 mm, center: [-124.5 mm, 1481 mm]) }
+  leg_a = extrude(leg_a_plan, 42 mm)
+  sketch leg_b_plan on xy(406 mm) { o = rect(11 mm, 38 mm, center: [124.5 mm, 1481 mm]) }
+  leg_b = extrude(leg_b_plan, 42 mm)
+  cope_t = cut(along: [[256 mm, 1460 mm, 400 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

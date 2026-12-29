@@ -1,0 +1,29 @@
+partdown 3
+part "Motor and differential tabs" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 6.35 mm"
+  // laser cut tabs welded to the frame tubes, two M8 bolts in each
+  sketch m1_plan on yz(17.65 mm) { o = polygon([[1246.143 mm, 69.199 mm], [1273.889 mm, 105.889 mm], [1235.604 mm, 134.841 mm], [1207.857 mm, 98.151 mm]]) - circle(d: 8.4 mm, center: [1256.067 mm, 100.56 mm]) - circle(d: 8.4 mm, center: [1235.33 mm, 116.242 mm]) }
+  m1 = extrude(m1_plan, 6.35 mm)
+  sketch m2_plan on yz(17.65 mm) { o = polygon([[1479.057 mm, 114.589 mm], [1451.096 mm, 151.115 mm], [1412.981 mm, 121.938 mm], [1440.943 mm, 85.411 mm]]) - circle(d: 8.4 mm, center: [1451.479 mm, 132.518 mm]) - circle(d: 8.4 mm, center: [1430.834 mm, 116.713 mm]) }
+  m2 = extrude(m2_plan, 6.35 mm)
+  sketch m3_plan on yz(17.65 mm) { o = polygon([[1440.487 mm, 413.974 mm], [1413.705 mm, 376.574 mm], [1452.73 mm, 348.627 mm], [1479.513 mm, 386.026 mm]]) - circle(d: 8.4 mm, center: [1431.382 mm, 382.365 mm]) - circle(d: 8.4 mm, center: [1452.52 mm, 367.227 mm]) }
+  m3 = extrude(m3_plan, 6.35 mm)
+  sketch dl1_plan on yz(108 mm) { o = polygon([[1624 mm, 100 mm], [1624 mm, 146 mm], [1576 mm, 146 mm], [1576 mm, 100 mm]]) - circle(d: 8.4 mm, center: [1613 mm, 131 mm]) - circle(d: 8.4 mm, center: [1587 mm, 131 mm]) }
+  dl1 = extrude(dl1_plan, 6.35 mm)
+  sketch dl2_plan on yz(108 mm) { o = polygon([[1444.016 mm, 382.097 mm], [1478.329 mm, 351.461 mm], [1510.298 mm, 387.266 mm], [1475.984 mm, 417.903 mm]]) - circle(d: 8.4 mm, center: [1474.466 mm, 369.656 mm]) - circle(d: 8.4 mm, center: [1491.782 mm, 389.051 mm]) }
+  dl2 = extrude(dl2_plan, 6.35 mm)
+  sketch dr1_plan on yz(-70.35 mm) { o = polygon([[1624 mm, 100 mm], [1624 mm, 146 mm], [1576 mm, 146 mm], [1576 mm, 100 mm]]) - circle(d: 8.4 mm, center: [1613 mm, 131 mm]) - circle(d: 8.4 mm, center: [1587 mm, 131 mm]) }
+  dr1 = extrude(dr1_plan, 6.35 mm)
+  sketch dr2_plan on yz(-70.35 mm) { o = polygon([[1444.016 mm, 382.097 mm], [1478.329 mm, 351.461 mm], [1510.298 mm, 387.266 mm], [1475.984 mm, 417.903 mm]]) - circle(d: 8.4 mm, center: [1474.466 mm, 369.656 mm]) - circle(d: 8.4 mm, center: [1491.782 mm, 389.051 mm]) }
+  dr2 = extrude(dr2_plan, 6.35 mm)
+  cope_pack_rear = cut(along: [[294.72 mm, 1227 mm, 83.675 mm], [-294.72 mm, 1227 mm, 83.675 mm]], d: 25.6 mm)
+  cope_cross_r1b = cut(along: [[222 mm, 1460 mm, 100 mm], [-222 mm, 1460 mm, 100 mm]], d: 25.6 mm)
+  cope_cross_r1t = cut(along: [[256 mm, 1460 mm, 400 mm], [-256 mm, 1460 mm, 400 mm]], d: 25.6 mm)
+  cope_cross_rmb = cut(along: [[222 mm, 1600 mm, 100 mm], [-222 mm, 1600 mm, 100 mm]], d: 25.6 mm)
+  cope_floor_x5 = cut(along: [[-222 mm, 1460 mm, 100 mm], [222 mm, 1600 mm, 100 mm]], d: 25.6 mm)
+  cope_floor_x6 = cut(along: [[-294.72 mm, 1227 mm, 83.675 mm], [222 mm, 1460 mm, 100 mm]], d: 25.6 mm)
+  cope_floor_x4 = cut(along: [[222 mm, 1600 mm, 100 mm], [-222 mm, 1810 mm, 100 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

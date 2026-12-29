@@ -1,0 +1,13 @@
+partdown 3
+part "Motor sprocket" {
+  material "1045 steel" (density: 7850 kg/m3)
+  color "#7f868d"
+  bought
+  designation "ANSI 50 sprocket 50BS14, 7/8 in bore, 3/16 in key"
+  sketch s on yz(56.7 mm) { o = move(gear(14, module: 5.093 mm), by: [1349 mm, 245 mm]) - circle(d: 22.3 mm, center: [1349 mm, 245 mm]) }
+  teeth = extrude(s, 8.6 mm)
+  sketch h on yz(39 mm) { o = circle(d: 48 mm, center: [1349 mm, 245 mm]) - circle(d: 22.3 mm, center: [1349 mm, 245 mm]) }
+  hub = extrude(h, 18 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame spin = place(origin: [0, 1349 mm, 245 mm], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,118 @@
+# Part decisions for board V that no catalogue knows. Voltages of nets for the spacing check at the end.
+[[part]]
+value = "+12V IN"
+mpn = "74651194"
+manufacturer = "Wuerth Elektronik"
+height_mm = 15.5
+hand_solder = "M4 stud with 9 pins: not stocked at LCSC. Digikey / Mouser / Wuerth. Solder with a big tip, preheat"
+[[part]]
+value = "0V IN"
+mpn = "74651194"
+manufacturer = "Wuerth Elektronik"
+height_mm = 15.5
+hand_solder = "M4 stud with 9 pins: not stocked at LCSC. Digikey / Mouser / Wuerth. Solder with a big tip, preheat"
+[[part]]
+value = "FUSE 10A"
+tmax_c = 125
+height_mm = 17.0
+note = "Keystone 3568 holder; put the mini blade fuse in after assembly"
+hand_solder = "through-hole fuse holder: two big pins each side, the factory places it off its holes (drawing origin is pin 1)"
+[[part]]
+value = "FUSE 7.5A"
+tmax_c = 125
+height_mm = 17.0
+note = "Keystone 3568 holder; put the mini blade fuse in after assembly"
+hand_solder = "through-hole fuse holder: two big pins each side, the factory places it off its holes (drawing origin is pin 1)"
+[[part]]
+value = "FUSE 3A"
+tmax_c = 125
+height_mm = 17.0
+note = "Keystone 3568 holder; put the mini blade fuse in after assembly"
+hand_solder = "through-hole fuse holder: two big pins each side, the factory places it off its holes (drawing origin is pin 1)"
+[[part]]
+value = "APPS1"
+lcsc = "C503478"
+height_mm = 5.6
+[[part]]
+value = "APPS2"
+lcsc = "C503478"
+height_mm = 5.6
+[[part]]
+value = "BRAKE PRESSURE"
+lcsc = "C277684"
+height_mm = 5.6
+[[part]]
+value = "DISPLAY"
+lcsc = "C492351"
+height_mm = 5.6
+[[part]]
+value = "COCKPIT"
+lcsc = "C492352"
+height_mm = 5.6
+[[part]]
+value = "BMS CAN"
+lcsc = "C127367"
+height_mm = 8.8
+[[part]]
+value = "TRACTIVE BOARD"
+lcsc = "C122421"
+height_mm = 8.8
+[[part]]
+value = "SHUTDOWN BOARD"
+lcsc = "C277636"
+height_mm = 8.8
+[[part]]
+value = "WHEELS + WATER"
+lcsc = "C277731"
+height_mm = 8.8
+[[part]]
+value = "PUMP"
+lcsc = "C5362472"
+height_mm = 8.8
+[[part]]
+value = "FAN"
+lcsc = "C5362472"
+height_mm = 8.8
+[[part]]
+value = "LIGHTS"
+lcsc = "C3294385"
+height_mm = 8.8
+[[part]]
+value = "10uH 8A"
+tmax_c = 125
+[[part]]
+value = "B5819W"
+tmax_c = 125
+note = "junction limit from the maker's sheet (docs/datasheets/B5819W.txt)"
+[[part]]
+value = "2N7002"
+tmax_c = 150
+[[part]]
+value = "AO3401A"
+tmax_c = 150
+
+# Net voltages for the spacing check: battery at most 16 V, clamped at 29 V
+[[net]]
+net = "VIN"
+voltage = 29
+[[net]]
+net = "PUMP_OUT"
+voltage = 29
+[[net]]
+net = "FAN_OUT"
+voltage = 29
+[[net]]
+net = "BRAKE_LIGHT"
+voltage = 29
+[[net]]
+net = "BUZZER"
+voltage = 29
+[[net]]
+net = "SPARE1"
+voltage = 29
+[[net]]
+net = "SPARE2"
+voltage = 29
+[[net]]
+net = "START_LAMP"
+voltage = 29

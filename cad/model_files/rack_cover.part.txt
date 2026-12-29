@@ -1,0 +1,11 @@
+partdown 3
+part "Rack and joint cover" {
+  material "6061-T6"
+  color "#aeb6bd"
+  made by laser then bend as "6061, 1.0 mm"
+  // solid sheet over the moving rack, clevises and lower joint, four quarter-turn screws
+  sketch s on yz(-175.5 mm) { o = stroke([[-122 mm, 151 mm], [-119 mm, 213 mm], [-22 mm, 213 mm], [22 mm, 151 mm]], width: 1 mm) }
+  sheet = extrude(s, 351 mm)
+  column_slot = cut(along: [[0, -36.928 mm, 172.313 mm], [0, 205 mm, 428 mm]], d: 48 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

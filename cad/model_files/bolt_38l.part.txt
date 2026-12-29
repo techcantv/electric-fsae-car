@@ -1,0 +1,16 @@
+partdown 3
+part "Bolt AN6 x 50" {
+  material "alloy steel" (density: 7850 kg/m3)
+  color "#b9b08a"
+  bought
+  designation "AN6 bolt, 44 mm grip, MS21042-6 all-metal lock nut"
+  sketch hexh on xy(24 mm) { h = ngon(6, across: 14.3 mm) }
+  head = extrude(hexh, 6 mm)
+  sketch wash on xy(22 mm) { w = circle(d: 17 mm) }
+  washer = extrude(wash, 2 mm)
+  sketch rod on xy(-33 mm) { s = circle(d: 9.5 mm) }
+  shank = extrude(rod, 57 mm)
+  sketch nutp on xy(-31 mm) { n = ngon(6, across: 14.3 mm) }
+  nut = extrude(nutp, 9 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

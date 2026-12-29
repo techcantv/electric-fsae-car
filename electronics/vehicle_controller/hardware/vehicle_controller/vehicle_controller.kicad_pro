@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "filename": "vehicle_controller.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "368cdf8d-f3ad-5fbe-bde3-628f5f52f71c",
+      "Root"
+    ],
+    [
+      "b5dc92a8-571f-5fca-abe3-3ff382e37158",
+      "12 V in: reverse polarity, surge, one fuse for each branch"
+    ],
+    [
+      "b9594fa1-49c8-5688-b19b-e91a1f966642",
+      "5 V and 3.3 V, separate 5 V for each sensor group"
+    ],
+    [
+      "446860df-3625-5cc7-af4d-af5d69331085",
+      "High-side switches: pump and fan"
+    ],
+    [
+      "2f588838-5f61-5726-8903-76797549b70b",
+      "High-side switches: brake light, buzzer, two spares"
+    ],
+    [
+      "addd760b-4954-50b2-950d-97a7fdd3cbf8",
+      "Accelerator sensors, brake pressure"
+    ],
+    [
+      "f8a5a87d-b658-5872-8d65-54f41971707d",
+      "Brake light from the brake pressure, without software"
+    ],
+    [
+      "5856c3d1-8b61-5ac3-8907-9abf11d87bd9",
+      "Shutdown board status"
+    ],
+    [
+      "d5099f08-9747-5be7-91d0-4bed2d737b0f",
+      "Wheel speed, water temperature, start button, LED bar"
+    ],
+    [
+      "78c95314-c973-52f1-8350-9899f366031d",
+      "Controller, clock, reset, debug, status lamps"
+    ],
+    [
+      "a1e187d4-f0c6-5a80-ae09-b7d9e07c0772",
+      "CAN 1: battery, charger. CAN 2: motor controller"
+    ],
+    [
+      "1bcd85f0-44ba-5d24-b115-03522c0c20aa",
+      "Signals to and from the tractive board"
+    ],
+    [
+      "1a69702b-9db2-57fa-813d-b3cb30c30e96",
+      "Display, USB, memory card"
+    ]
+  ],
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.13,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_resolved_spokes": 1,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08
+      },
+      "rule_severities": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.15,
+        "clearance": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 2147483647,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Rail",
+        "track_width": 0.25,
+        "clearance": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Power",
+        "track_width": 1.0,
+        "clearance": 0.2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 1,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Feed",
+        "track_width": 0.5,
+        "clearance": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 2,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      },
+      {
+        "name": "Out",
+        "track_width": 0.4,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "priority": 3,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)"
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Rail",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+3V3A"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "5V_*"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "APPS?_5V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "WS_5V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "BP_REF"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "V33_IN"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "DISP_5V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "LEDBAR_5V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+12V_AUX"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "START_LAMP"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "VIN"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+12V_PUMP"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+12V_FAN"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "+12V_OUT"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "PUMP_OUT"
+      },
+      {
+        "netclass": "Rail",
+        "pattern": "FAN_OUT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "BK_SW"
+      },
+      {
+        "netclass": "Feed",
+        "pattern": "+12V_LOG"
+      },
+      {
+        "netclass": "Feed",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Out",
+        "pattern": "BRAKE_LIGHT"
+      },
+      {
+        "netclass": "Out",
+        "pattern": "BUZZER"
+      },
+      {
+        "netclass": "Out",
+        "pattern": "SPARE?"
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "text_variables": {
+    "STACKUP": "JLC04161H-7628"
+  }
+}

@@ -1,0 +1,153 @@
+# Part facts no catalogue knows (npi.parts.product_parts).
+[[part]]
+value = "G2RL-1A-E DC12"
+height_mm = 15.7
+tmax_c = 98
+note = "Limit: Omron allows 85 C air around the relay; its own 0.44 W adds 13 C in this check. Omron, 16 A at 24 V DC, pulls in at 8.4 V, 360 ohm. Not sealed: brush the coating around it, do not dip"
+alternates = ["C5190217"]
+
+[[part]]
+value = "BTS5200-4EKA"
+tmax_c = 125
+note = "0.17 W with one lamp at 0.5 A (0.4 ohm hot) plus its own supply"
+
+[[part]]
+value = "M4"
+dnp = true
+note = "bare hole, not connected"
+
+[[part]]
+value = "12V IN"
+manufacturer = "Molex"
+height_mm = 5.6
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BSPD"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "IMD"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BMS"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BRAKE 1"
+manufacturer = "Molex"
+height_mm = 5.6
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BRAKE 2"
+manufacturer = "Molex"
+height_mm = 5.6
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "CURRENT"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BMS IMD RESET"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "LAMPS"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "TO VCU"
+manufacturer = "Molex"
+height_mm = 9
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "BRAKE COPY"
+manufacturer = "Molex"
+height_mm = 5.6
+note = "Micro-Fit 3.0, right angle, through hole"
+
+[[part]]
+value = "74HC1G14"
+waive = ["dfa.package-mismatch"]
+note = "Nexperia calls SOT353-1 'TSSOP5': 2.1 x 1.25 mm body, 0.65 mm pitch, the same land as SOT-353 / SC-70-5"
+
+# highest voltage in use, for the spacing check
+[[net]]
+net = "+12V_IN"
+voltage = 16
+
+[[net]]
+net = "V_FUSED"
+voltage = 16
+
+[[net]]
+net = "+12VP"
+voltage = 16
+
+[[net]]
+net = "BSPD_1"
+voltage = 16
+
+[[net]]
+net = "BSPD_MID"
+voltage = 16
+
+[[net]]
+net = "BSPD_2"
+voltage = 16
+
+[[net]]
+net = "IMD_1"
+voltage = 16
+
+[[net]]
+net = "IMD_MID"
+voltage = 16
+
+[[net]]
+net = "SDC1"
+voltage = 16
+
+[[net]]
+net = "SDC2"
+voltage = 16
+
+[[net]]
+net = "BMS_MID"
+voltage = 16
+
+[[net]]
+net = "BMS_2"
+voltage = 16
+
+[[net]]
+net = "LAMP_GREEN"
+voltage = 16
+
+[[net]]
+net = "LAMP_RED"
+voltage = 16
+
+[[net]]
+net = "LAMP_BMS"
+voltage = 16
+
+[[net]]
+net = "LAMP_IMD"
+voltage = 16

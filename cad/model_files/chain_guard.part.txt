@@ -1,0 +1,20 @@
+partdown 3
+part "Chain guard" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#4a5057"
+  made by laser then bend then weld as "4130, 3.2 mm (0.125 in)"
+  // 4130, 62 mm wide and centred on the chain (3 x 20.5 mm), all the way round to the lowest point of both sprockets
+  sketch g on yz(30.4 mm) { c = path([1330.998 mm, 275.771 mm], line([1531.073 mm, 392.819 mm]), arc([1560.782 mm, 144.255 mm], through: [1735.535 mm, 291.199 mm]), line([1338.757 mm, 210.853 mm]), arc([1330.998 mm, 275.771 mm], through: [1313.602 mm, 240.769 mm]))
+    low = rect(700 mm, 200 mm, center: [1474.5 mm, 38.5 mm])
+    o = offset(c, 21.2 mm) - offset(c, 18 mm) - low }
+  band = extrude(g, 61.2 mm)
+  // four ears with 6 mm bolts: two to the motor plate, two to the rear bulkhead tube
+  sketch ears_plan on yz(30.4 mm) { e = polygon([[1287 mm, 275 mm], [1309 mm, 297 mm], [1283 mm, 307 mm], [1265 mm, 287 mm]]) + polygon([[1287 mm, 215 mm], [1309 mm, 193 mm], [1283 mm, 183 mm], [1265 mm, 203 mm]]) }
+  ears = extrude(ears_plan, 3.2 mm)
+  sketch rear_ear_plan on yz(51 mm) { e = polygon([[1710 mm, 383 mm], [1722 mm, 365 mm], [1810 mm, 352 mm], [1810 mm, 372 mm]]) }
+  rear_ear = extrude(rear_ear_plan, 20 mm)
+  cope_b = cut(along: [[222 mm, 1460 mm, 100 mm], [-222 mm, 1460 mm, 100 mm]], d: 26.9 mm)
+  cope_c = cut(along: [[256 mm, 1460 mm, 400 mm], [-256 mm, 1460 mm, 400 mm]], d: 26.9 mm)
+  cope_d = cut(along: [[240 mm, 1810 mm, 360 mm], [-240 mm, 1810 mm, 360 mm]], d: 25.8 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

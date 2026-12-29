@@ -1,0 +1,69 @@
+partdown 3
+part "Battery mounts" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "4130, laser cut, welded to the frame; M8 class 10.9 bolts, two at each corner"
+  sketch fl0_plan on yz(222.8 mm) { g = polygon([[757 mm, 82 mm], [778 mm, 87 mm], [803 mm, 104 mm], [803 mm, 152 mm], [764 mm, 152 mm], [757 mm, 122 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  fl0 = extrude(fl0_plan, 4.8 mm)
+  sketch rl0_plan on yz(222.8 mm) { g = polygon([[1235 mm, 87.675 mm], [1214 mm, 92.675 mm], [1189 mm, 109.675 mm], [1189 mm, 157.675 mm], [1228 mm, 157.675 mm], [1235 mm, 127.675 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  rl0 = extrude(rl0_plan, 4.8 mm)
+  sketch fl1_plan on yz(236.4 mm) { g = polygon([[757 mm, 82 mm], [778 mm, 87 mm], [803 mm, 104 mm], [803 mm, 152 mm], [764 mm, 152 mm], [757 mm, 122 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  fl1 = extrude(fl1_plan, 4.8 mm)
+  sketch rl1_plan on yz(236.4 mm) { g = polygon([[1235 mm, 87.675 mm], [1214 mm, 92.675 mm], [1189 mm, 109.675 mm], [1189 mm, 157.675 mm], [1228 mm, 157.675 mm], [1235 mm, 127.675 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  rl1 = extrude(rl1_plan, 4.8 mm)
+  sketch ul_plan on yz(270 mm) { g = rect(60 mm, 66 mm, center: [840 mm, 317 mm], corner: 4 mm) - circle(d: 8.4 mm, center: [822 mm, 300 mm]) - circle(d: 8.4 mm, center: [858 mm, 300 mm]) }
+  ul = extrude(ul_plan, 6.35 mm)
+  sketch ulg0_plan on xz(-815 mm) { g = polygon([[274 mm, 312 mm], [274 mm, 350 mm], [286.655 mm, 362 mm], [300.655 mm, 352 mm], [279 mm, 312 mm]]) }
+  ulg0 = extrude(ulg0_plan, 5 mm)
+  sketch ulg1_plan on xz(-842.5 mm) { g = polygon([[274 mm, 312 mm], [274 mm, 350 mm], [286.655 mm, 362 mm], [300.655 mm, 352 mm], [279 mm, 312 mm]]) }
+  ulg1 = extrude(ulg1_plan, 5 mm)
+  sketch ulg2_plan on xz(-870 mm) { g = polygon([[274 mm, 312 mm], [274 mm, 350 mm], [286.655 mm, 362 mm], [300.655 mm, 352 mm], [279 mm, 312 mm]]) }
+  ulg2 = extrude(ulg2_plan, 5 mm)
+  sketch hl_plan on yz(270 mm) { g = rect(56 mm, 60 mm, center: [1156 mm, 308 mm], corner: 4 mm) - circle(d: 8.4 mm, center: [1160 mm, 300 mm]) - circle(d: 8.4 mm, center: [1176 mm, 300 mm]) }
+  hl = extrude(hl_plan, 6.35 mm)
+  sketch hfl0_plan on xy(284 mm) { g = polygon([[273 mm, 1130 mm], [273 mm, 1180 mm], [303.042 mm, 1160 mm], [303.042 mm, 1130 mm]]) }
+  hfl0 = extrude(hfl0_plan, 6 mm)
+  sketch hfl1_plan on xy(326 mm) { g = polygon([[273 mm, 1130 mm], [273 mm, 1180 mm], [303.042 mm, 1160 mm], [303.042 mm, 1130 mm]]) }
+  hfl1 = extrude(hfl1_plan, 6 mm)
+  sketch fr0_plan on yz(-227.6 mm) { g = polygon([[757 mm, 82 mm], [778 mm, 87 mm], [803 mm, 104 mm], [803 mm, 152 mm], [764 mm, 152 mm], [757 mm, 122 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  fr0 = extrude(fr0_plan, 4.8 mm)
+  sketch rr0_plan on yz(-227.6 mm) { g = polygon([[1235 mm, 87.675 mm], [1214 mm, 92.675 mm], [1189 mm, 109.675 mm], [1189 mm, 157.675 mm], [1228 mm, 157.675 mm], [1235 mm, 127.675 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  rr0 = extrude(rr0_plan, 4.8 mm)
+  sketch fr1_plan on yz(-241.2 mm) { g = polygon([[757 mm, 82 mm], [778 mm, 87 mm], [803 mm, 104 mm], [803 mm, 152 mm], [764 mm, 152 mm], [757 mm, 122 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  fr1 = extrude(fr1_plan, 4.8 mm)
+  sketch rr1_plan on yz(-241.2 mm) { g = polygon([[1235 mm, 87.675 mm], [1214 mm, 92.675 mm], [1189 mm, 109.675 mm], [1189 mm, 157.675 mm], [1228 mm, 157.675 mm], [1235 mm, 127.675 mm]], corner: 3 mm) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  rr1 = extrude(rr1_plan, 4.8 mm)
+  sketch ur_plan on yz(-276.35 mm) { g = rect(60 mm, 66 mm, center: [840 mm, 317 mm], corner: 4 mm) - circle(d: 8.4 mm, center: [822 mm, 300 mm]) - circle(d: 8.4 mm, center: [858 mm, 300 mm]) }
+  ur = extrude(ur_plan, 6.35 mm)
+  sketch urg0_plan on xz(-815 mm) { g = polygon([[-274 mm, 312 mm], [-274 mm, 350 mm], [-286.655 mm, 362 mm], [-300.655 mm, 352 mm], [-279 mm, 312 mm]]) }
+  urg0 = extrude(urg0_plan, 5 mm)
+  sketch urg1_plan on xz(-842.5 mm) { g = polygon([[-274 mm, 312 mm], [-274 mm, 350 mm], [-286.655 mm, 362 mm], [-300.655 mm, 352 mm], [-279 mm, 312 mm]]) }
+  urg1 = extrude(urg1_plan, 5 mm)
+  sketch urg2_plan on xz(-870 mm) { g = polygon([[-274 mm, 312 mm], [-274 mm, 350 mm], [-286.655 mm, 362 mm], [-300.655 mm, 352 mm], [-279 mm, 312 mm]]) }
+  urg2 = extrude(urg2_plan, 5 mm)
+  sketch hr_plan on yz(-276.35 mm) { g = rect(56 mm, 60 mm, center: [1156 mm, 308 mm], corner: 4 mm) - circle(d: 8.4 mm, center: [1160 mm, 300 mm]) - circle(d: 8.4 mm, center: [1176 mm, 300 mm]) }
+  hr = extrude(hr_plan, 6.35 mm)
+  sketch hfr0_plan on xy(284 mm) { g = polygon([[-273 mm, 1130 mm], [-273 mm, 1180 mm], [-303.042 mm, 1160 mm], [-303.042 mm, 1130 mm]]) }
+  hfr0 = extrude(hfr0_plan, 6 mm)
+  sketch hfr1_plan on xy(326 mm) { g = polygon([[-273 mm, 1130 mm], [-273 mm, 1180 mm], [-303.042 mm, 1160 mm], [-303.042 mm, 1130 mm]]) }
+  hfr1 = extrude(hfr1_plan, 6 mm)
+  cope_pf = cut(along: [[286.725 mm, 765 mm, 78 mm], [-286.725 mm, 765 mm, 78 mm]], d: 25.6 mm)
+  cope_pr = cut(along: [[294.72 mm, 1227 mm, 83.675 mm], [-294.72 mm, 1227 mm, 83.675 mm]], d: 25.6 mm)
+  cope_x6 = cut(along: [[-294.72 mm, 1227 mm, 83.675 mm], [222 mm, 1460 mm, 100 mm]], d: 25.6 mm)
+  cope_sis_up_a = cut(along: [[288 mm, 230 mm, 365 mm], [294.655 mm, 835 mm, 365 mm]], d: 25.6 mm)
+  cope_sis_up_a_m = cut(along: [[-288 mm, 230 mm, 365 mm], [-294.655 mm, 835 mm, 365 mm]], d: 25.7 mm)
+  cope_sis_up_b = cut(along: [[294.655 mm, 835 mm, 365 mm], [298.076 mm, 1146 mm, 365 mm]], d: 25.6 mm)
+  cope_sis_up_b_m = cut(along: [[-294.655 mm, 835 mm, 365 mm], [-298.076 mm, 1146 mm, 365 mm]], d: 25.7 mm)
+  cope_sis_diag2 = cut(along: [[275.808 mm, 640 mm, 78 mm], [294.655 mm, 835 mm, 365 mm]], d: 25.6 mm)
+  cope_sis_diag2_m = cut(along: [[-275.808 mm, 640 mm, 78 mm], [-294.655 mm, 835 mm, 365 mm]], d: 25.7 mm)
+  cope_sis_diag3 = cut(along: [[294.655 mm, 835 mm, 365 mm], [320 mm, 1146 mm, 78 mm]], d: 25.6 mm)
+  cope_sis_diag3_m = cut(along: [[-294.655 mm, 835 mm, 365 mm], [-320 mm, 1146 mm, 78 mm]], d: 25.7 mm)
+  cope_sis_low_c = cut(along: [[286.725 mm, 765 mm, 78 mm], [320 mm, 1146 mm, 78 mm]], d: 25.6 mm)
+  cope_sis_low_c_m = cut(along: [[-286.725 mm, 765 mm, 78 mm], [-320 mm, 1146 mm, 78 mm]], d: 25.7 mm)
+  cope_mhbs_low1 = cut(along: [[320 mm, 1146 mm, 78 mm], [294.72 mm, 1227 mm, 83.675 mm]], d: 25.6 mm)
+  cope_mhbs_low1_m = cut(along: [[-320 mm, 1146 mm, 78 mm], [-294.72 mm, 1227 mm, 83.675 mm]], d: 25.7 mm)
+  cope_side_r_diag = cut(along: [[298.076 mm, 1146 mm, 365 mm], [222 mm, 1460 mm, 100 mm]], d: 25.6 mm)
+  cope_side_r_diag_m = cut(along: [[-298.076 mm, 1146 mm, 365 mm], [-222 mm, 1460 mm, 100 mm]], d: 25.7 mm)
+  cope_mh = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.05 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

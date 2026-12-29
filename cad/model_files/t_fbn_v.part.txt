@@ -1,0 +1,20 @@
+partdown 3
+part "Tube fbn v" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // rocker node support
+  pipe = tube(along: [[196.739 mm, 0.43 mm, 596.212 mm], [233.854 mm, 109.57 mm, 369.891 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit fbs_up_L
+  notch_0 = cut(along: [[187.261 mm, -485.498 mm, 385.013 mm], [234.039 mm, 110.498 mm, 368.987 mm]], d: 25.7 mm)
+  // notch to fit fbs_up3_L
+  notch_1 = cut(along: [[233.795 mm, 109.544 mm, 369.015 mm], [288.205 mm, 230.456 mm, 364.985 mm]], d: 25.87 mm)
+  // notch to fit fbs_vert2_L
+  notch_2 = cut(along: [[197.923 mm, 110 mm, 136.506 mm], [234.077 mm, 110 mm, 369.494 mm]], d: 26.04 mm)
+  // notch to fit fbs_diag3_L
+  notch_3 = cut(along: [[233.99 mm, 109.809 mm, 369.462 mm], [240.01 mm, 230.191 mm, 77.538 mm]], d: 26.21 mm)
+  // notch to fit fh_brace_L
+  notch_4 = cut(along: [[201.009 mm, 230.47 mm, 680.17 mm], [187.291 mm, -485.47 mm, 422.13 mm]], d: 26.38 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

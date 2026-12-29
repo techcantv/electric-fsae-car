@@ -1,0 +1,14 @@
+partdown 3
+part "Wheel spacer" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by turn then drill
+  or made by machine
+  param bore = 50.8 mm in 49..51 mm "Hub pilot bore"
+  sketch p on yz(36 mm) { d = circle(d: 150 mm) - circle(d: bore) }
+  disc = extrude(p, 10 mm)
+  sketch s on yz(46 mm) { d = circle(d: 56 mm) - circle(d: bore) }
+  spigot = extrude(s, 5 mm)
+  studs = hole(yz(60 mm), at: ring(center: [0, 0], d: 100 mm, count: 4, start: 45 deg), d: 10 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

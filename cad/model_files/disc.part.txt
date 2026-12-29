@@ -1,0 +1,17 @@
+partdown 3
+part "Brake disc 9 in" {
+  material "410 stainless" (density: 7750 kg/m3)
+  color "#9fa5ab"
+  bought
+  mass 510 g
+  designation "RCV D5107 9 in floating disc, in the hub kit"
+  sketch d on yz(11.55 mm) {
+    outer = circle(d: 228.6 mm) - circle(d: 104 mm)
+    windows = spin(polygon([[60 mm, -12 mm], [60 mm, 14 mm], [84 mm, 26 mm], [84 mm, -8 mm]], corner: 5 mm), count: 12)
+    outline = outer - windows - spin(circle(d: 6 mm, center: [97 mm, 10 mm]), count: 18) - spin(circle(d: 6 mm, center: [106 mm, 20 mm]), count: 18)
+  }
+  disc = extrude(d, 4.57 mm)
+  sketch lugs_plan on yz(11.55 mm) { l = spin(slot(from: [46 mm, 0], to: [58 mm, 0], width: 16 mm), count: 6) - spin(circle(d: 10.8 mm, center: [43.5 mm, 0]), count: 6) }
+  lugs = extrude(lugs_plan, 4.57 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,1127 @@
+# Written by hardware/make_config.py: edit that, not this.
+
+[[part]]
+value = "100"
+mpn = "0603WAF1000T5E"
+
+[[part]]
+value = "499"
+mpn = "0603WAF4990T5E"
+
+[[part]]
+value = "1k"
+mpn = "0603WAF1001T5E"
+
+[[part]]
+value = "1.65k"
+mpn = "0603WAF1651T5E"
+
+[[part]]
+value = "82"
+mpn = "0603WAF820JT5E"
+
+[[part]]
+value = "2.2k"
+mpn = "0603WAF2201T5E"
+
+[[part]]
+value = "2.7k"
+mpn = "0603WAF2701T5E"
+
+[[part]]
+value = "4.7k"
+mpn = "0603WAF4701T5E"
+
+[[part]]
+value = "6.2k"
+mpn = "0603WAF6201T5E"
+
+[[part]]
+value = "9.31k"
+mpn = "0603WAF9311T5E"
+
+[[part]]
+value = "10k"
+mpn = "0603WAF1002T5E"
+
+[[part]]
+value = "15k"
+mpn = "0603WAF1502T5E"
+
+[[part]]
+value = "22k"
+mpn = "0603WAF2202T5E"
+
+[[part]]
+value = "22.6k"
+mpn = "0603WAF2262T5E"
+
+[[part]]
+value = "24.3k"
+mpn = "0603WAF2432T5E"
+
+[[part]]
+value = "24.9k"
+mpn = "0603WAF2492T5E"
+
+[[part]]
+value = "26.7k"
+mpn = "0603WAF2672T5E"
+
+[[part]]
+value = "47k"
+mpn = "0603WAF4702T5E"
+
+[[part]]
+value = "49.9k"
+mpn = "0603WAF4992T5E"
+
+[[part]]
+value = "54.9k"
+mpn = "0603WAF5492T5E"
+
+[[part]]
+value = "75k"
+mpn = "0603WAF7502T5E"
+
+[[part]]
+value = "100k"
+mpn = "0603WAF1003T5E"
+
+[[part]]
+value = "470k"
+mpn = "0603WAF4703T5E"
+
+[[part]]
+value = "1M"
+mpn = "0603WAF1004T5E"
+
+[[part]]
+value = "2.2M"
+mpn = "0603WAF2204T5E"
+
+[[part]]
+value = "4.02k 0.1%"
+mpn = "RT0603BRD074K02L"
+
+[[part]]
+value = "8.66k 0.1%"
+mpn = "RT0603BRD078K66L"
+
+[[part]]
+value = "10k 0.1%"
+mpn = "RT0603BRD0710KL"
+
+[[part]]
+value = "22.1k 0.1%"
+mpn = "RT0603BRD0722K1L"
+
+[[part]]
+value = "37.4k 0.1%"
+mpn = "RT0603BRD0737K4L"
+
+[[part]]
+value = "40.2k 0.1%"
+mpn = "RT0603BRD0740K2L"
+
+[[part]]
+value = "332k 0.1% 0805"
+mpn = "ARG05BTC3323"
+
+[[part]]
+value = "100k 0.1% 1206"
+mpn = "RT1206BRD07100KL"
+
+[[part]]
+value = "1.6k 1206"
+mpn = "1206W4F1601T5E"
+manufacturer = "UNI-ROYAL"
+height_mm = 0.6
+power_w = 0.062
+tmax_c = 125
+note = "200 V"
+
+[[part]]
+value = "33k 1206"
+mpn = "1206W4F3302T5E"
+manufacturer = "UNI-ROYAL"
+height_mm = 0.6
+power_w = 0.076
+tmax_c = 125
+note = "200 V, at 100.8 V"
+
+[[part]]
+value = "47k 1206"
+mpn = "1206W4F4702T5E"
+manufacturer = "UNI-ROYAL"
+height_mm = 0.6
+power_w = 0.042
+tmax_c = 125
+note = "200 V, at 100.8 V"
+
+[[part]]
+value = "120 1206"
+mpn = "1206W4F1200T5E"
+
+[[part]]
+value = "270pF C0G"
+mpn = "0603CG271J500NT"
+
+[[part]]
+value = "1nF C0G"
+mpn = "CL10C102JB8NNNC"
+
+[[part]]
+value = "4.7nF C0G"
+mpn = "GRM1885C1H472JA01D"
+
+[[part]]
+value = "10nF C0G"
+mpn = "GRM1885C1H103JA01D"
+
+[[part]]
+value = "100nF"
+mpn = "CC0603KRX7R9BB104"
+
+[[part]]
+value = "1uF"
+mpn = "CL10A105KB8NNNC"
+
+[[part]]
+value = "10uF"
+mpn = "CL21A106KAYNNNE"
+
+[[part]]
+value = "10uF 50V"
+mpn = "CL32B106KBJNNNE"
+
+[[part]]
+value = "22uF"
+mpn = "CL31A226KAHNNNE"
+
+[[part]]
+value = "SQD50P06-15L"
+mpn = "SQD50P06-15L_GE3"
+manufacturer = "Vishay"
+height_mm = 2.4
+power_w = 0.03
+tmax_c = 150
+note = "60 V, 15.5 mOhm"
+
+[[part]]
+value = "BSS123"
+mpn = "BSS123"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BSS131"
+mpn = "BSS131H6327"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BSP89"
+mpn = "BSP89 H6327"
+manufacturer = "Infineon"
+height_mm = 1.8
+power_w = 0.36
+tmax_c = 140
+note = "240 V. 0.36 W at 100.8 V with eight LEDs outside, 0.46 W with that lamp shorted, 0.67 W shorted at 135 V"
+
+[[part]]
+value = "MMBT3904"
+mpn = "MMBT3904"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "SMCJ24A"
+mpn = "SMCJ24A"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "SMAJ24A"
+mpn = "SMAJ24A"
+manufacturer = "MDD"
+height_mm = 2.3
+power_w = 0.02
+tmax_c = 125
+note = "carries the LED current (0.16 W) when the outside lamp is missing"
+
+[[part]]
+value = "BZT52C12"
+mpn = "BZT52C12"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BZT52C24"
+mpn = "BZT52C24"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BZT52C5V1"
+mpn = "BZT52C5V1"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "1N4148W"
+mpn = "1N4148W"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "SS36"
+mpn = "SS36"
+manufacturer = "MDD"
+height_mm = 2.3
+power_w = 0.09
+tmax_c = 125
+
+[[part]]
+value = "BAT54"
+mpn = "BAT54,215"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BAT54C"
+mpn = "BAT54C,215"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "BAV99"
+mpn = "BAV99,215"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "ESDCAN24"
+mpn = "ESDCAN24-2BLY"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "red"
+mpn = "NCD0805R1"
+
+[[part]]
+value = "green"
+mpn = "KT-0603G"
+
+[[part]]
+value = "red 0603"
+mpn = "KT-0603R"
+
+[[part]]
+value = "AMC3330"
+mpn = "AMC3330DWER"
+manufacturer = "Texas Instruments"
+height_mm = 2.65
+power_w = 0.17
+tmax_c = 125
+note = "8 mm creepage, reinforced, own isolated supply inside"
+
+[[part]]
+value = "AMC1311B"
+mpn = "AMC1311BDWVR"
+manufacturer = "Texas Instruments"
+height_mm = 2.8
+power_w = 0.08
+tmax_c = 125
+note = "8.5 mm creepage"
+
+[[part]]
+value = "ISO1042"
+mpn = "ISO1042DWR"
+manufacturer = "Texas Instruments"
+height_mm = 2.65
+power_w = 0.13
+tmax_c = 125
+note = "5 kV; bus half the time dominant, most of that power leaves in the terminators"
+
+[[part]]
+value = "UCC12040"
+mpn = "UCC12040DVER"
+manufacturer = "Texas Instruments"
+height_mm = 2.65
+power_w = 0.22
+tmax_c = 125
+note = "3 kV, more than 8 mm creepage; loss at about 45 mA out, a bus dominant half the time"
+
+[[part]]
+value = "TPS1H100A"
+mpn = "TPS1H100AQPWPRQ1"
+manufacturer = "Texas Instruments"
+height_mm = 1.2
+power_w = 0.05
+tmax_c = 140
+note = "coil or lamp at 0.5 A; 1.8 W for 75 ms at pull-in"
+
+[[part]]
+value = "TPS7B6950"
+mpn = "TPS7B6950QDCYRQ1"
+manufacturer = "Texas Instruments"
+height_mm = 1.8
+power_w = 0.13
+tmax_c = 140
+note = "14.4 V, 13 mA"
+
+[[part]]
+value = "TPS3808G01"
+mpn = "TPS3808G01QDBVRQ1"
+manufacturer = "Texas Instruments"
+height_mm = 1.45
+power_w = 0.001
+tmax_c = 125
+
+[[part]]
+value = "LMR16006X"
+mpn = "LMR16006XDDCR"
+manufacturer = "Texas Instruments"
+height_mm = 1.1
+power_w = 0.18
+tmax_c = 125
+note = "0.3 A out, 85 % with diode and coil"
+
+[[part]]
+value = "LM2901B"
+mpn = "LM2901BIPWR"
+manufacturer = "Texas Instruments"
+height_mm = 1.2
+power_w = 0.01
+tmax_c = 125
+
+[[part]]
+value = "TLV9064"
+mpn = "TLV9064IDR"
+manufacturer = "Texas Instruments"
+height_mm = 1.7
+power_w = 0.02
+tmax_c = 125
+
+[[part]]
+value = "TLV9062"
+mpn = "TLV9062IDR"
+manufacturer = "Texas Instruments"
+height_mm = 1.7
+power_w = 0.01
+tmax_c = 125
+
+[[part]]
+value = "TLV1701"
+mpn = "TLV1701AIDBVR"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "LM4040-2.5"
+mpn = "LM4040C25FTA"
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "TJA1051T/3"
+mpn = "TJA1051T/3/1J"
+manufacturer = "NXP"
+height_mm = 1.7
+power_w = 0.13
+tmax_c = 125
+
+[[part]]
+value = "74HC74"
+mpn = "74HC74D,653"
+manufacturer = "Nexperia"
+height_mm = 1.75
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "74HC14"
+mpn = "74HC14D,653"
+manufacturer = "Nexperia"
+height_mm = 1.75
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "74HC00"
+mpn = "74HC00D,653"
+manufacturer = "Nexperia"
+height_mm = 1.75
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "74HC32"
+mpn = "74HC32D,653"
+manufacturer = "Nexperia"
+height_mm = 1.75
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "74HC4060"
+mpn = "74HC4060D,653"
+manufacturer = "Nexperia"
+height_mm = 1.75
+power_w = 0.005
+tmax_c = 125
+
+[[part]]
+value = "LTV-817S-C"
+mpn = "LTV-817S-TA1-C"
+manufacturer = "Lite-On"
+height_mm = 3.5
+power_w = 0.005
+tmax_c = 100
+note = "wide pads, 8 mm between the two sides"
+
+[[part]]
+value = "22uH"
+mpn = "SWPA5040S220MT"
+manufacturer = "Sunlord"
+height_mm = 4.0
+power_w = 0.03
+tmax_c = 125
+
+[[part]]
+value = "1.8k bead"
+mpn = "BLM15HD182SN1D"
+
+[[part]]
+value = "5A slow"
+mpn = "0452005.MRL"
+
+[[part]]
+value = "3A"
+mpn = "0451003.MRL"
+
+[[part]]
+value = "PV 4A 1000V DC"
+mpn = "PV-4A10-2P"
+manufacturer = "Eaton Bussmann"
+height_mm = 12.5
+hand_solder = "axial fuse with two pins per end, not for reflow"
+note = "PV-4A10-2P. gPV, 1000 V DC, breaks 50 kA. Pack plus: precharge current and measuring. Not at LCSC: Digi-Key, Mouser, RS"
+
+[[part]]
+value = "PV 6A 1000V DC"
+mpn = "PV-6A10-2P"
+manufacturer = "Eaton Bussmann"
+height_mm = 12.5
+hand_solder = "axial fuse with two pins per end, not for reflow"
+note = "PV-6A10-2P. Vehicle plus: precharge resistor, Sevcon key, lights"
+
+[[part]]
+value = "PV 1A 1000V DC"
+mpn = "PV-1A10-2P"
+manufacturer = "Eaton Bussmann"
+height_mm = 12.5
+hand_solder = "axial fuse with two pins per end, not for reflow"
+note = "PV-1A10-2P. The two minus wires; they carry milliamperes"
+
+[[part]]
+value = "G2RG-2A4 DC12"
+mpn = "G2RG-2A4 DC12"
+manufacturer = "Omron"
+height_mm = 26.5
+power_w = 0.27
+tmax_c = 85
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "two make contacts in series: 5 A at 110 V DC, 125 V DC at most (J142 page 1). Coil 0.8 W: a third is taken to leave through the pins, the rest through the case. The maker allows 70 C air at the relay"
+
+[[part]]
+value = "G2RL-2 DC12"
+mpn = "G2RL-2-DC12"
+manufacturer = "Omron"
+height_mm = 15.7
+power_w = 0.13
+tmax_c = 100
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "break contacts in series; curve: 0.4 A at 100 V DC for one pole"
+
+[[part]]
+value = "SHUTDOWN"
+mpn = "430450412"
+manufacturer = "Molex"
+height_mm = 9.9
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Micro-Fit 3.0, 2 x 2, 8.5 A. Plug 43025-0400"
+
+[[part]]
+value = "RELAYS"
+mpn = "430450612"
+manufacturer = "Molex"
+height_mm = 9.9
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Micro-Fit 3.0, 2 x 3. Plug 43025-0600"
+
+[[part]]
+value = "SIGNALS"
+mpn = "430451212"
+manufacturer = "Molex"
+height_mm = 9.9
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Micro-Fit 3.0, 2 x 6. Plug 43025-1200"
+
+[[part]]
+value = "LAMP"
+mpn = "430450212"
+manufacturer = "Molex"
+height_mm = 9.9
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Micro-Fit 3.0, 2 x 1. Plug 43025-0200"
+
+[[part]]
+value = "PACK"
+mpn = "39281043"
+manufacturer = "Molex"
+height_mm = 12.8
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Mini-Fit Jr 5566, 2 x 2, 9 A, 600 V: cannot enter a Micro-Fit plug. Plug 39-01-2040"
+
+[[part]]
+value = "VEHICLE"
+mpn = "39281063"
+manufacturer = "Molex"
+height_mm = 12.8
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Mini-Fit Jr, 2 x 3. Plug 39-01-2060"
+
+[[part]]
+value = "PRECHARGE R"
+mpn = "39281023"
+manufacturer = "Molex"
+height_mm = 12.8
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Mini-Fit Jr, 2 x 1. Plug 39-01-2020"
+
+[[part]]
+value = "SEVCON"
+mpn = "39281083"
+manufacturer = "Molex"
+height_mm = 12.8
+hand_solder = "through-hole, soldered by hand after reflow"
+note = "Mini-Fit Jr, 2 x 4. Plug 39-01-2080"
+
+[[part]]
+value = "M4"
+dnp = true
+note = "bare hole, metal or nylon screw"
+
+[[part]]
+value = "NO AUX"
+dnp = true
+note = "solder bridge: close when the isolation relays have no auxiliary contacts"
+
+[[part]]
+value = "KEY ALWAYS"
+dnp = true
+note = "solder bridge: key without the vehicle controller"
+
+[[part]]
+value = "120"
+dnp = true
+note = "terminator, closed; cut it when this board is not the end of the bus"
+
+[[net]]
+net = "GND"
+voltage = 0
+
+[[net]]
+net = "P_M"
+voltage = 135
+
+[[net]]
+net = "P_AGND"
+voltage = 135
+
+[[net]]
+net = "P_SNS"
+voltage = 136
+
+[[net]]
+net = "P_INP"
+voltage = 136
+
+[[net]]
+net = "P_DCO"
+voltage = 140
+
+[[net]]
+net = "P_HLDO"
+voltage = 138
+
+[[net]]
+net = "P_BATN"
+voltage = 135
+
+[[net]]
+net = "P_BATP"
+voltage = 236
+
+[[net]]
+net = "P_HV"
+voltage = 236
+
+[[net]]
+net = "P_D1"
+voltage = 211
+
+[[net]]
+net = "P_D2"
+voltage = 186
+
+[[net]]
+net = "P_D3"
+voltage = 161
+
+[[net]]
+net = "X_MID"
+voltage = 236
+
+[[net]]
+net = "V_M"
+voltage = -270
+
+[[net]]
+net = "V_AGND"
+voltage = -270
+
+[[net]]
+net = "V_SNS"
+voltage = -269
+
+[[net]]
+net = "V_INP"
+voltage = -269
+
+[[net]]
+net = "V_DCO"
+voltage = -265
+
+[[net]]
+net = "V_HLDO"
+voltage = -267
+
+[[net]]
+net = "V_BUSN"
+voltage = -270
+
+[[net]]
+net = "V_DISN"
+voltage = -270
+
+[[net]]
+net = "V_DISM"
+voltage = -270
+
+[[net]]
+net = "V_DISR"
+voltage = -135
+
+[[net]]
+net = "V_BUSP"
+voltage = -135
+
+[[net]]
+net = "V_HV"
+voltage = -135
+
+[[net]]
+net = "V_PRE"
+voltage = -135
+
+[[net]]
+net = "V_KEY"
+voltage = -135
+
+[[net]]
+net = "V_KEYM"
+voltage = -135
+
+[[net]]
+net = "V_D1"
+voltage = -169
+
+[[net]]
+net = "V_D2"
+voltage = -202
+
+[[net]]
+net = "V_D3"
+voltage = -236
+
+[[net]]
+net = "V_LEDP"
+voltage = -153
+
+[[net]]
+net = "V_LEDN"
+voltage = -153
+
+[[net]]
+net = "V_L1"
+voltage = -151
+
+[[net]]
+net = "V_L2"
+voltage = -149
+
+[[net]]
+net = "V_L3"
+voltage = -147
+
+[[net]]
+net = "V_L4"
+voltage = -141
+
+[[net]]
+net = "V_GI"
+voltage = -265
+
+[[net]]
+net = "V_SI"
+voltage = -269
+
+[[net]]
+net = "V_O1"
+voltage = -179
+
+[[net]]
+net = "V_OA2"
+voltage = -135
+
+[[net]]
+net = "V_OK2"
+voltage = -135
+
+[[net]]
+net = "V_SGND"
+voltage = -270
+
+[[net]]
+net = "V_5"
+voltage = -265
+
+[[net]]
+net = "V_CANH"
+voltage = -265
+
+[[net]]
+net = "V_CANL"
+voltage = -265
+
+[[net]]
+net = "V_CAN_T"
+voltage = -265
+
+[[net]]
+net = "V_TP"
+voltage = -267
+
+[[net]]
+net = "V_TN"
+voltage = -267
+
+[[net]]
+net = "V_AP"
+voltage = -267
+
+[[net]]
+net = "V_AN"
+voltage = -267
+
+[[net]]
+net = "V_THO"
+voltage = -265
+
+[[net]]
+net = "V_THR"
+voltage = -265
+
+[[net]]
+net = "V_SPARE"
+voltage = -270
+
+[[net]]
+net = "VSDC"
+voltage = 14
+
+[[net]]
+net = "+12V"
+voltage = 14
+
+[[net]]
+net = "SDC_*"
+voltage = 14
+
+[[net]]
+net = "GLV_*"
+voltage = 14
+
+[[net]]
+net = "COIL_?"
+voltage = 14
+
+[[net]]
+net = "LAMP?"
+voltage = 14
+
+[[net]]
+net = "+5V"
+voltage = 5
+
+[[net]]
+net = "+5VS"
+voltage = 5
+
+[[net]]
+net = "AUX_?"
+voltage = 14
+
+[[net]]
+net = "K?_*"
+voltage = 38
+
+[[net]]
+net = "BUCK_*"
+voltage = 14
+
+[[net]]
+net = "V_Z1"
+voltage = -258
+
+[[net]]
+net = "V_ZF1"
+voltage = -197
+
+[[net]]
+net = "V_REF1"
+voltage = -267
+
+[[net]]
+net = "V_DIV1"
+voltage = -264
+
+[[net]]
+net = "V_DH1"
+voltage = -200
+
+[[net]]
+net = "V_ON1"
+voltage = -258
+
+[[net]]
+net = "V_Z2"
+voltage = -258
+
+[[net]]
+net = "V_ZF2"
+voltage = -197
+
+[[net]]
+net = "V_REF2"
+voltage = -267
+
+[[net]]
+net = "V_DIV2"
+voltage = -264
+
+[[net]]
+net = "V_DH2"
+voltage = -200
+
+[[net]]
+net = "V_ON2"
+voltage = -258
+
+[[net]]
+net = "PACK_*"
+voltage = 5
+
+[[net]]
+net = "VEH_*"
+voltage = 5
+
+[[net]]
+net = "PK_*"
+voltage = 5
+
+[[net]]
+net = "VH_*"
+voltage = 5
+
+[[net]]
+net = "CANH"
+voltage = 5
+
+[[net]]
+net = "CANL"
+voltage = 5
+
+[[net]]
+net = "CAN_T"
+voltage = 5
+
+[[net]]
+net = "TXA"
+voltage = 5
+
+[[net]]
+net = "TXB"
+voltage = 5
+
+[[net]]
+net = "RXA"
+voltage = 5
+
+[[net]]
+net = "RXB"
+voltage = 5
+
+[[net]]
+net = "INH_?"
+voltage = 5
+
+[[net]]
+net = "HOLD_?"
+voltage = 5
+
+[[net]]
+net = "KEY_*"
+voltage = 5
+
+[[net]]
+net = "THR_*"
+voltage = 5
+
+[[net]]
+net = "LAMP_*"
+voltage = 5
+
+[[net]]
+net = "LCHK"
+voltage = 5
+
+[[net]]
+net = "RTM_Q"
+voltage = 5
+
+[[net]]
+net = "RM_*"
+voltage = 5
+
+[[net]]
+net = "TM_*"
+voltage = 5
+
+[[net]]
+net = "TMR_MR"
+voltage = 5
+
+[[net]]
+net = "TOUT"
+voltage = 5
+
+[[net]]
+net = "nTOUT"
+voltage = 5
+
+[[net]]
+net = "nHV60"
+voltage = 5
+
+[[net]]
+net = "OK_*"
+voltage = 5
+
+[[net]]
+net = "OKF"
+voltage = 5
+
+[[net]]
+net = "nOKF"
+voltage = 5
+
+[[net]]
+net = "POR"
+voltage = 5
+
+[[net]]
+net = "POR_*"
+voltage = 5
+
+[[net]]
+net = "CLK"
+voltage = 5
+
+[[net]]
+net = "nCLK"
+voltage = 5
+
+[[net]]
+net = "nCLR"
+voltage = 5
+
+[[net]]
+net = "RUN"
+voltage = 5
+
+[[net]]
+net = "nRUN"
+voltage = 5
+
+[[net]]
+net = "PLUS"
+voltage = 5
+
+[[net]]
+net = "nPLUS"
+voltage = 5
+
+[[net]]
+net = "nSET"
+voltage = 5
+
+[[net]]
+net = "nTRIP"
+voltage = 5
+
+[[net]]
+net = "STOP"
+voltage = 5
+
+[[net]]
+net = "nSTOP"
+voltage = 5
+
+[[net]]
+net = "VREF"
+voltage = 5
+
+[[net]]
+net = "VMIN"
+voltage = 5
+
+[[net]]
+net = "IN_*"
+voltage = 5
+
+[[net]]
+net = "LIM_*"
+voltage = 5
+
+[[net]]
+net = "LED_*"
+voltage = 5
+
+[[net]]
+net = "ST_*"
+voltage = 5

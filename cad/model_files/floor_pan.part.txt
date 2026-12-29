@@ -1,0 +1,14 @@
+partdown 3
+part "Floor panels" {
+  material "6061-T6"
+  color "#cfd4d8"
+  made by laser then bend
+  designation "6061 sheet 1.6 mm"
+  sketch f1 on xy(122.6 mm) { p = polygon([[-174 mm, -485 mm], [174 mm, -485 mm], [183 mm, 104 mm], [-183 mm, 104 mm]]) }
+  front = extrude(f1, 1.6 mm)
+  sketch f2 on xy(61.4 mm) { p = polygon([[-250 mm, 238 mm], [250 mm, 238 mm], [296 mm, 751 mm], [-296 mm, 751 mm]]) }
+  rear = extrude(f2, 1.6 mm)
+  sketch ramp_plan on yz(-183 mm) { s = polygon([[103 mm, 122.6 mm], [103 mm, 124.2 mm], [107 mm, 122.4 mm], [214 mm, 63 mm], [240 mm, 63 mm], [240 mm, 61.4 mm], [212 mm, 61.4 mm]]) }
+  ramp = extrude(ramp_plan, 366 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

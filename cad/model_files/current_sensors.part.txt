@@ -1,0 +1,14 @@
+partdown 3
+part "Current sensors" {
+  material "ABS"
+  color "#2b3a4a"
+  bought
+  designation "Orion current sensor and LEM DHAB S/124"
+  sketch s1_plan on xy(98.2 mm) { o = rect(50 mm, 24 mm, center: [-35 mm, 1072 mm], corner: 4 mm) }
+  s1 = extrude(s1_plan, 62 mm)
+  sketch s2_plan on xy(98.2 mm) { o = rect(50 mm, 24 mm, center: [35 mm, 1072 mm], corner: 4 mm) }
+  s2 = extrude(s2_plan, 62 mm)
+  bar_hole = cut(along: [[-35 mm, 1040 mm, 135 mm], [-35 mm, 1100 mm, 135 mm]], d: 24 mm)
+  bar_hole2 = cut(along: [[35 mm, 1040 mm, 135 mm], [35 mm, 1100 mm, 135 mm]], d: 24 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

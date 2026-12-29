@@ -1,0 +1,60 @@
+partdown 3
+part "Battery container" {
+  material "5052-H32"
+  color "#aeb6bd"
+  made by laser then bend then weld as "5052 aluminium, 3.2 mm, TIG welded"
+  // welded 5052 box: floor, four walls, and an inner wall round every module up to the lid
+  sketch floor_plan on xy(95 mm) { o = rect(540 mm, 380 mm, center: [0, 996 mm]) }
+  floor = extrude(floor_plan, 3.2 mm)
+  sketch wall_l_plan on xy(95 mm) { o = rect(3.2 mm, 380 mm, center: [268.4 mm, 996 mm]) }
+  wall_l = extrude(wall_l_plan, 223.8 mm)
+  sketch wall_r_plan on xy(95 mm) { o = rect(3.2 mm, 380 mm, center: [-268.4 mm, 996 mm]) }
+  wall_r = extrude(wall_r_plan, 223.8 mm)
+  sketch wall_f_plan on xy(95 mm) { o = rect(540 mm, 3.2 mm, center: [0, 807.6 mm]) }
+  wall_f = extrude(wall_f_plan, 223.8 mm)
+  sketch wall_b_plan on xy(95 mm) { o = rect(540 mm, 3.2 mm, center: [0, 1184.4 mm]) }
+  wall_b = extrude(wall_b_plan, 223.8 mm)
+  sketch inner_l_plan on xy(95 mm) { o = rect(2.3 mm, 312.5 mm, center: [94.15 mm, 962.25 mm]) }
+  inner_l = extrude(inner_l_plan, 223.8 mm)
+  sketch inner_r_plan on xy(95 mm) { o = rect(2.3 mm, 312.5 mm, center: [-94.15 mm, 962.25 mm]) }
+  inner_r = extrude(inner_r_plan, 223.8 mm)
+  sketch inner_mid_plan on xy(95 mm) { o = rect(540 mm, 2.3 mm, center: [0, 963.85 mm]) }
+  inner_mid = extrude(inner_mid_plan, 223.8 mm)
+  sketch inner_bms_plan on xy(95 mm) { o = rect(540 mm, 2.3 mm, center: [0, 1119.65 mm]) }
+  inner_bms = extrude(inner_bms_plan, 223.8 mm)
+  // slots for the maintenance links, closed by the plugs themselves
+  sketch slot0_plan on xy(318.8 mm) { s = rect(46 mm, 8 mm, center: [180 mm, 963.8 mm]) }
+  slot0 = cut(slot0_plan, depth: 47 mm)
+  sketch slot1_plan on xy(318.8 mm) { s = rect(46 mm, 8 mm, center: [-180 mm, 963.8 mm]) }
+  slot1 = cut(slot1_plan, depth: 47 mm)
+  sketch slot2_plan on xy(318.8 mm) { s = rect(8 mm, 46 mm, center: [94.1 mm, 1045 mm]) }
+  slot2 = cut(slot2_plan, depth: 47 mm)
+  sketch slot3_plan on xy(318.8 mm) { s = rect(8 mm, 46 mm, center: [-94.1 mm, 1045 mm]) }
+  slot3 = cut(slot3_plan, depth: 47 mm)
+  sketch slot4_plan on xy(318.8 mm) { s = rect(8 mm, 46 mm, center: [94.1 mm, 850 mm]) }
+  slot4 = cut(slot4_plan, depth: 47 mm)
+  sketch slot5_plan on xy(318.8 mm) { s = rect(8 mm, 46 mm, center: [-94.1 mm, 850 mm]) }
+  slot5 = cut(slot5_plan, depth: 47 mm)
+  // one relief vent for every module, into the closed side space that opens to the rear
+  vent_a = hole(yz(290 mm), at: [[900 mm, 292 mm]], d: 40 mm, depth: 60 mm)
+  vent_b = hole(yz(290 mm), at: [[1050 mm, 292 mm]], d: 40 mm, depth: 60 mm)
+  frame vf_c = place(origin: [-290 mm, 900 mm, 292 mm], z: [-1, 0, 0])
+  vent_c = hole(vf_c, at: [0, 0], d: 40 mm, depth: 60 mm)
+  frame vf_d = place(origin: [-290 mm, 1050 mm, 292 mm], z: [-1, 0, 0])
+  vent_d = hole(vf_d, at: [0, 0], d: 40 mm, depth: 60 mm)
+  outlets = hole(xz(-1166 mm), at: [[165 mm, 250 mm], [232 mm, 250 mm]], d: 36 mm, depth: 60 mm)
+  // eight lugs of 8 mm 6061, welded on both sides
+  sketch lug_fl_plan on yz(228 mm) { g = polygon([[808 mm, 100 mm], [779 mm, 104 mm], [779 mm, 148 mm], [808 mm, 152 mm]]) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  lug_fl = extrude(lug_fl_plan, 8 mm)
+  sketch lug_rl_plan on yz(228 mm) { g = polygon([[1184 mm, 105.675 mm], [1213 mm, 109.675 mm], [1213 mm, 153.675 mm], [1184 mm, 157.675 mm]]) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  lug_rl = extrude(lug_rl_plan, 8 mm)
+  frame um_l = place(origin: [290 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  umount_l = hole(um_l, at: [[822 mm, 300 mm], [858 mm, 300 mm], [1160 mm, 300 mm], [1176 mm, 300 mm]], d: 8.4 mm, depth: 60 mm)
+  sketch lug_fr_plan on yz(-236 mm) { g = polygon([[808 mm, 100 mm], [779 mm, 104 mm], [779 mm, 148 mm], [808 mm, 152 mm]]) - circle(d: 8.4 mm, center: [791 mm, 114 mm]) - circle(d: 8.4 mm, center: [791 mm, 138 mm]) }
+  lug_fr = extrude(lug_fr_plan, 8 mm)
+  sketch lug_rr_plan on yz(-236 mm) { g = polygon([[1184 mm, 105.675 mm], [1213 mm, 109.675 mm], [1213 mm, 153.675 mm], [1184 mm, 157.675 mm]]) - circle(d: 8.4 mm, center: [1201 mm, 119.675 mm]) - circle(d: 8.4 mm, center: [1201 mm, 143.675 mm]) }
+  lug_rr = extrude(lug_rr_plan, 8 mm)
+  frame um_r = place(origin: [-290 mm, 0, 0], z: [-1, 0, 0], x: [0, -1, 0])
+  umount_r = hole(um_r, at: [[-822 mm, 300 mm], [-858 mm, 300 mm], [-1160 mm, 300 mm], [-1176 mm, 300 mm]], d: 8.4 mm, depth: 60 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

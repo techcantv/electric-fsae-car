@@ -1,0 +1,122 @@
+[
+ {
+  "part": "tab_front_ur",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   47.8,
+   49.1
+  ],
+  "ratio": 0.988
+ },
+ {
+  "part": "tab_front_ur",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   33.6,
+   51.4
+  ],
+  "ratio": 0.993
+ },
+ {
+  "part": "tab_rear_lf",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   36.4,
+   58.5
+  ],
+  "ratio": 0.996
+ },
+ {
+  "part": "tab_rear_lf",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   50.4,
+   58.6
+  ],
+  "ratio": 0.992
+ },
+ {
+  "part": "tab_rear_lr",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   50.4,
+   58.6
+  ],
+  "ratio": 0.991
+ },
+ {
+  "part": "tab_rear_lr",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   56.8,
+   59.6
+  ],
+  "ratio": 0.991
+ },
+ {
+  "part": "tab_rear_rocker",
+  "n": 1,
+  "thickness": 4.8,
+  "size": [
+   64.3,
+   64.6
+  ],
+  "ratio": 1.002
+ },
+ {
+  "part": "tab_rear_rocker",
+  "n": 2,
+  "thickness": 4.8,
+  "size": [
+   62.4,
+   66.8
+  ],
+  "ratio": 0.98
+ },
+ {
+  "part": "tab_rear_toe",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   50.9,
+   39.9
+  ],
+  "ratio": 0.998
+ },
+ {
+  "part": "tab_rear_toe",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   50.0,
+   40.1
+  ],
+  "ratio": 0.998
+ },
+ {
+  "part": "tab_rear_uf",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   43.9,
+   31.8
+  ],
+  "ratio": 0.983
+ },
+ {
+  "part": "tab_rear_uf",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   48.9,
+   30.2
+  ],
+  "ratio": 0.992
+ }
+]

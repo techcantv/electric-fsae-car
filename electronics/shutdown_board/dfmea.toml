@@ -1,0 +1,82 @@
+# Answers to the generated DFMEA rows of high priority. The single faults of the safety functions are in docs/FAULTS.md.
+[defaults]
+owner = "board design"
+
+[[row]]
+id = "K1.kickback"
+status = "na"
+note = "The clamp (28 to 38 V) is inside each driver SZNUD3124, made for relay coils"
+
+[[row]]
+id = "J1.esd"
+status = "na"
+note = "SMCJ24CA behind the fuse, 20 uF at the supply"
+
+[[row]]
+id = "J2.esd"
+status = "na"
+note = "Only relay contacts and a 47 k resistor hang on these pins"
+
+[[row]]
+id = "J3.esd"
+status = "na"
+note = "Only relay contacts and a 47 k resistor hang on these pins"
+
+[[row]]
+id = "J4.esd"
+status = "na"
+note = "Only relay contacts and a 47 k resistor hang on these pins"
+
+[[row]]
+id = "J5.esd"
+status = "na"
+note = "10 nF at the pin, 10 k, BAV199 to both rails; the supply pin has 2.2 uF"
+
+[[row]]
+id = "J6.esd"
+status = "na"
+note = "10 nF at the pin, 10 k, BAV199 to both rails; the supply pin has 2.2 uF"
+
+[[row]]
+id = "J7.esd"
+status = "na"
+note = "47 nF at the pins, 10 k, BAV199 to both rails; the supply pin has 2.2 uF"
+
+[[row]]
+id = "J8.esd"
+status = "na"
+note = "10 or 100 nF at the pins, 10 k or 47 k in series; sense wires through 47 k into 100 nF"
+
+[[row]]
+id = "J9.esd"
+status = "na"
+note = "10 nF at the pins, protected switches"
+
+[[row]]
+id = "J10.esd"
+status = "na"
+note = "1 k in series with every line; lost status only, the latches are not on this cable"
+
+[[row]]
+id = "J11.esd"
+status = "na"
+note = "1 k and 10 nF per line; the copies cannot act back"
+[[row]]
+id = "F1.rating"
+status = "na"
+note = "5 A against 2.4 A at the worst moment (lamp check), 0.9 A while driving"
+
+[[row]]
+id = "Q7.thermal"
+status = "na"
+note = "0.16 W while driving, 0.6 W for the 5 s of the lamp check"
+
+[[row]]
+id = "Q7.short"
+status = "na"
+note = "Only the reverse battery protection is lost; the fuse and D1 still act"
+
+[[row]]
+id = "K1.contact-weld"
+status = "done"
+action = "Two contacts in series per device; gate test pads find a welded one (docs/FAULTS.md, test 3)"

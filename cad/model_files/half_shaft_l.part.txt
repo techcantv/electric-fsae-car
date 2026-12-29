@@ -1,0 +1,13 @@
+partdown 3
+part "Half shaft with joints" {
+  material "4340 steel" (density: 5200 kg/m3)
+  color "#5b626a"
+  bought
+  designation "RCV axle 2020-1900, D4825 housing, 2 tripods D4672-TA, boots, cut to length"
+  shaft = tube(along: [[147.006 mm, 1600 mm, 275.304 mm], [552.997 mm, 1600 mm, 259.848 mm]], d: 20.3 mm)
+  inner_cup = tube(along: [[129.7 mm, 1600 mm, 275 mm], [180 mm, 1600 mm, 275 mm]], d: 64 mm)
+  boot_in = tube(along: [[180 mm, 1600 mm, 275 mm], [226.948 mm, 1600 mm, 272.261 mm]], d: 40 mm)
+  boot_out = tube(along: [[497.038 mm, 1600 mm, 261.978 mm], [531.013 mm, 1600 mm, 260.685 mm]], d: 44 mm)
+  bore = cut(along: [[531.513 mm, 1600 mm, 260.666 mm], [588.971 mm, 1600 mm, 258.478 mm]], d: 100 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

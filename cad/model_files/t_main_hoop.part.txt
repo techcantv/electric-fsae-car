@@ -1,0 +1,9 @@
+partdown 3
+part "Main roll hoop" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by bend then weld as "Mandrel bent"
+  designation "4130N round 1.250 x 0.095 in"
+  pipe = tube(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 31.75 mm, wall: 2.413 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

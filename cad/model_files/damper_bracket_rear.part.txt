@@ -1,0 +1,30 @@
+partdown 3
+part "Damper centre bracket rear" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 5 mm"
+  frame f0a = place(origin: [109.565 mm, 1812.169 mm, 458 mm], z: [0.275637, 0.961262, 0], x: [0.961262, -0.275637, 0])
+  sketch p0a_plan on f0a { o = polygon([[-12 mm, -11 mm], [11 mm, -11 mm], [11 mm, 90 mm], [-30 mm, 90 mm]], corner: 6 mm) }
+  p0a = extrude(p0a_plan, 5 mm)
+  frame f0b = place(origin: [-109.565 mm, 1812.169 mm, 458 mm], z: [-0.275637, 0.961262, 0], x: [0.961262, 0.275637, 0])
+  sketch p0b_plan on f0b { o = polygon([[-12 mm, -11 mm], [11 mm, -11 mm], [11 mm, 90 mm], [-30 mm, 90 mm]], corner: 6 mm) }
+  p0b = extrude(p0b_plan, 5 mm)
+  frame f1a = place(origin: [114.692 mm, 1830.049 mm, 458 mm], z: [0.275637, 0.961262, 0], x: [0.961262, -0.275637, 0])
+  sketch p1a_plan on f1a { o = polygon([[-12 mm, -11 mm], [11 mm, -11 mm], [11 mm, 90 mm], [-30 mm, 90 mm]], corner: 6 mm) }
+  p1a = extrude(p1a_plan, 5 mm)
+  frame f1b = place(origin: [-114.692 mm, 1830.049 mm, 458 mm], z: [-0.275637, 0.961262, 0], x: [0.961262, 0.275637, 0])
+  sketch p1b_plan on f1b { o = polygon([[-12 mm, -11 mm], [11 mm, -11 mm], [11 mm, 90 mm], [-30 mm, 90 mm]], corner: 6 mm) }
+  p1b = extrude(p1b_plan, 5 mm)
+  // tie strip: the two dampers push against each other through it
+  sketch strip_plan on xz(-1809.512 mm) { s = rect(230 mm, 30 mm, center: [0, 426 mm]) }
+  strip = extrude(strip_plan, 5 mm)
+  // foot that joins both plates to the tube
+  sketch foot_plan on xy(367 mm) { s = rect(290 mm, 34 mm, center: [0, 1822.512 mm], corner: 5 mm) }
+  foot = extrude(foot_plan, 5 mm)
+  frame bolt_a = place(origin: [121.087 mm, 1852.35 mm, 458 mm], z: [0.275637, 0.961262, 0])
+  hole_a = hole(bolt_a, at: [0, 0], d: 8 mm)
+  frame bolt_b = place(origin: [-121.087 mm, 1852.35 mm, 458 mm], z: [-0.275637, 0.961262, 0])
+  hole_b = hole(bolt_b, at: [0, 0], d: 8 mm)
+  cope = cut(along: [[240 mm, 1810 mm, 360 mm], [-240 mm, 1810 mm, 360 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

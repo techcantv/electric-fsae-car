@@ -1,0 +1,36 @@
+partdown 3
+part "Pedal box" {
+  material "6061-T6"
+  color "#2b2e33"
+  bought
+  mass 3300 g
+  designation "Tilton 72-618 with 72-794 linkage, pads in the lowest position, 76-625 and 76-750 cylinders"
+  sketch base_plan on xy(155.376 mm) { o = rect(193 mm, 154 mm, center: [11.5 mm, -350 mm], corner: 6 mm) }
+  base = extrude(base_plan, 12 mm)
+  sketch front_web_plan on xy(155.376 mm) { o = rect(193 mm, 12 mm, center: [11.5 mm, -421 mm], corner: 4 mm) }
+  front_web = extrude(front_web_plan, 56 mm)
+  sketch rear_web_plan on xy(155.376 mm) { o = rect(160 mm, 12 mm, center: [20 mm, -279 mm], corner: 4 mm) }
+  rear_web = extrude(rear_web_plan, 52 mm)
+  sketch brake_arm_plan on yz(36 mm) { o = stroke([[-395 mm, 211.376 mm], [-380 mm, 295.376 mm], [-356 mm, 377.376 mm]], width: 20 mm) + circle(d: 34 mm, center: [-395 mm, 211.376 mm]) }
+  brake_arm = extrude(brake_arm_plan, 12 mm)
+  sketch brake_pad_plan on xz(330 mm) { o = rect(66 mm, 94 mm, center: [42 mm, 358.376 mm], corner: 8 mm) }
+  brake_pad = extrude(brake_pad_plan, 8 mm, down: true)
+  sketch brake_foot_plan on xy(331.376 mm) { o = rect(16 mm, 24 mm, center: [42 mm, -348 mm], corner: 3 mm) }
+  brake_foot = extrude(brake_foot_plan, 54 mm)
+  sketch brake_cheek_plan on yz(26 mm) { o = polygon([[-426 mm, 165.376 mm], [-370 mm, 165.376 mm], [-381 mm, 221.376 mm], [-409 mm, 221.376 mm]], corner: 4 mm) }
+  brake_cheek = extrude(brake_cheek_plan, 32 mm)
+  sketch throttle_arm_plan on yz(-69.7 mm) { o = stroke([[-395 mm, 211.376 mm], [-380 mm, 295.376 mm], [-356 mm, 377.376 mm]], width: 20 mm) + circle(d: 34 mm, center: [-395 mm, 211.376 mm]) }
+  throttle_arm = extrude(throttle_arm_plan, 12 mm)
+  sketch throttle_pad_plan on xz(330 mm) { o = rect(40.6 mm, 94 mm, center: [-63.7 mm, 358.376 mm], corner: 8 mm) }
+  throttle_pad = extrude(throttle_pad_plan, 8 mm, down: true)
+  sketch throttle_foot_plan on xy(331.376 mm) { o = rect(16 mm, 24 mm, center: [-63.7 mm, -348 mm], corner: 3 mm) }
+  throttle_foot = extrude(throttle_foot_plan, 54 mm)
+  sketch throttle_cheek_plan on yz(-79.7 mm) { o = polygon([[-426 mm, 165.376 mm], [-370 mm, 165.376 mm], [-381 mm, 221.376 mm], [-409 mm, 221.376 mm]], corner: 4 mm) }
+  throttle_cheek = extrude(throttle_cheek_plan, 32 mm)
+  mc_a = tube(along: [[18 mm, -280 mm, 189.376 mm], [18 mm, -192 mm, 189.376 mm]], d: 27 mm)
+  mc_b = tube(along: [[66 mm, -280 mm, 189.376 mm], [66 mm, -192 mm, 189.376 mm]], d: 27 mm)
+  sketch sensor_plan on xy(155.376 mm) { o = rect(28 mm, 28 mm, center: [-98 mm, -406 mm], corner: 4 mm) }
+  sensor = extrude(sensor_plan, 34 mm)
+  mount_bolts = hole(xy(235.376 mm), at: [[88 mm, -292 mm], [88 mm, -342.8 mm], [-0.9 mm, -292 mm], [-0.9 mm, -342.8 mm], [-64.4 mm, -292 mm], [-64.4 mm, -342.8 mm]], d: 8.4 mm, depth: 200 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

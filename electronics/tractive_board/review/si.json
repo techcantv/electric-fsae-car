@@ -1,0 +1,2988 @@
+{
+ "source": "electronics/tractive_board/hardware/tractive_board/tractive_board.kicad_pcb",
+ "profile": "stackup: profile",
+ "target": "",
+ "date": "2026-12-28T13:10:52",
+ "violations": [
+  {
+   "type": "si.pair-name",
+   "severity": "warning",
+   "level": "low",
+   "description": "3 pair(s) of nets end in P / N but do not run side by side, and were not checked as differential pairs: PK_AP/PK_AN, PK_OP/PK_ON, P_BATP/P_BATN \u00b7 fix: nothing to do when they are no differential pair; else route them side by side, or name them _P / _N",
+   "items": [
+    {
+     "description": "PK_AP"
+    }
+   ],
+   "layer": "",
+   "refs": [],
+   "net": "PK_AP",
+   "fix": "nothing to do when they are no differential pair; else route them side by side, or name them _P / _N"
+  },
+  {
+   "type": "si.return-path",
+   "severity": "warning",
+   "level": "medium",
+   "description": "TXB on B.Cu runs 1.01 mm over a gap in the In2.Cu reference copper (3.24 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "items": [
+    {
+     "description": "TXB B.Cu",
+     "pos": {
+      "x": 59.575,
+      "y": 67.709
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "TXB",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.01,
+   "total_mm": 3.24,
+   "pos": {
+    "x": 59.575,
+    "y": 67.709
+   }
+  },
+  {
+   "type": "si.decoupling",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C2 (100nF) on VSDC is 5.9 mm from U15 pin 10, the nearest pin it decouples (limit 5 mm) \u00b7 fix: move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "items": [
+    {
+     "description": "C2, U15 VSDC",
+     "pos": {
+      "x": 33.725,
+      "y": 72.75
+     }
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C2",
+    "U15"
+   ],
+   "net": "VSDC",
+   "fix": "move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "distance_mm": 5.89,
+   "pos": {
+    "x": 33.725,
+    "y": 72.75
+   }
+  },
+  {
+   "type": "si.decoupling",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C163 (1nF C0G) on V_AP is 5.4 mm from U156 pin 3, the nearest pin it decouples (limit 5 mm) \u00b7 fix: move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "items": [
+    {
+     "description": "C163, U156 V_AP",
+     "pos": {
+      "x": 88.428,
+      "y": 30.983
+     }
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C163",
+    "U156"
+   ],
+   "net": "V_AP",
+   "fix": "move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "distance_mm": 5.38,
+   "pos": {
+    "x": 88.428,
+    "y": 30.983
+   }
+  },
+  {
+   "type": "si.decoupling",
+   "severity": "warning",
+   "level": "medium",
+   "description": "C171 (100nF) on +5V is 6.8 mm from U151 pin 14, the nearest pin it decouples (limit 5 mm) \u00b7 fix: move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "items": [
+    {
+     "description": "C171, U151 +5V",
+     "pos": {
+      "x": 70.236,
+      "y": 70.124
+     }
+    }
+   ],
+   "layer": "",
+   "refs": [
+    "C171",
+    "U151"
+   ],
+   "net": "+5V",
+   "fix": "move the capacitor next to the pin it decouples, GND pad toward the nearest ground via",
+   "distance_mm": 6.78,
+   "pos": {
+    "x": 70.236,
+    "y": 70.124
+   }
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "+5VS on B.Cu runs 4.47 mm over a gap in the In2.Cu reference copper (11.72 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "+5VS B.Cu",
+     "pos": {
+      "x": 40.75,
+      "y": 68.75
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "+5VS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 4.47,
+   "total_mm": 11.72,
+   "pos": {
+    "x": 40.75,
+    "y": 68.75
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "AUX_OK on B.Cu runs 1.03 mm over a gap in the In2.Cu reference copper (3.37 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "AUX_OK B.Cu",
+     "pos": {
+      "x": 25.475,
+      "y": 75.183
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "AUX_OK",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.03,
+   "total_mm": 3.37,
+   "pos": {
+    "x": 25.475,
+    "y": 75.183
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "CANH on B.Cu runs 1.4 mm over a gap in the In2.Cu reference copper (1.62 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: 250 kbit/s over a few mm, the other wire is the return; HOLD_x is a 1 us RC node",
+   "items": [
+    {
+     "description": "CANH B.Cu",
+     "pos": {
+      "x": 60.18,
+      "y": 85.58
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "CANH",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.4,
+   "total_mm": 1.62,
+   "pos": {
+    "x": 60.18,
+    "y": 85.58
+   },
+   "note": "250 kbit/s over a few mm, the other wire is the return; HOLD_x is a 1 us RC node",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "HOLD_A on B.Cu runs 2.16 mm over a gap in the In2.Cu reference copper (2.58 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: 250 kbit/s over a few mm, the other wire is the return; HOLD_x is a 1 us RC node",
+   "items": [
+    {
+     "description": "HOLD_A B.Cu",
+     "pos": {
+      "x": 73.946,
+      "y": 82.296
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "HOLD_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.16,
+   "total_mm": 2.58,
+   "pos": {
+    "x": 73.946,
+    "y": 82.296
+   },
+   "note": "250 kbit/s over a few mm, the other wire is the return; HOLD_x is a 1 us RC node",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "K1_A2 on B.Cu runs 1.64 mm over a gap in the In2.Cu reference copper (1.79 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "K1_A2 B.Cu",
+     "pos": {
+      "x": 47.654,
+      "y": 67.754
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "K1_A2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.64,
+   "total_mm": 1.79,
+   "pos": {
+    "x": 47.654,
+    "y": 67.754
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "K3_A2 on B.Cu runs 1.64 mm over a gap in the In2.Cu reference copper (1.79 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "K3_A2 B.Cu",
+     "pos": {
+      "x": 62.204,
+      "y": 67.804
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "K3_A2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.64,
+   "total_mm": 1.79,
+   "pos": {
+    "x": 62.204,
+    "y": 67.804
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "K3_S on B.Cu runs 1.26 mm over a gap in the In2.Cu reference copper (1.26 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "K3_S B.Cu",
+     "pos": {
+      "x": 66.125,
+      "y": 71.275
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "K3_S",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.26,
+   "total_mm": 1.26,
+   "pos": {
+    "x": 66.125,
+    "y": 71.275
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "K3_Z on B.Cu runs 1.4 mm over a gap in the In2.Cu reference copper (1.4 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "K3_Z B.Cu",
+     "pos": {
+      "x": 64.325,
+      "y": 69.525
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "K3_Z",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.4,
+   "total_mm": 1.4,
+   "pos": {
+    "x": 64.325,
+    "y": 69.525
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "KEY_EN on B.Cu runs 1.03 mm over a gap in the In2.Cu reference copper (1.87 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "KEY_EN B.Cu",
+     "pos": {
+      "x": 71.275,
+      "y": 89.375
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "KEY_EN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.03,
+   "total_mm": 1.87,
+   "pos": {
+    "x": 71.275,
+    "y": 89.375
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "OK_F on B.Cu runs 1.98 mm over a gap in the In2.Cu reference copper (5.69 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "OK_F B.Cu",
+     "pos": {
+      "x": 21.875,
+      "y": 77.025
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "OK_F",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.98,
+   "total_mm": 5.69,
+   "pos": {
+    "x": 21.875,
+    "y": 77.025
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "PACK_V on B.Cu runs 2.21 mm over a gap in the In2.Cu reference copper (5.72 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "PACK_V B.Cu",
+     "pos": {
+      "x": 43.681,
+      "y": 68.631
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "PACK_V",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.21,
+   "total_mm": 5.72,
+   "pos": {
+    "x": 43.681,
+    "y": 68.631
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "PLUS on F.Cu runs 1.28 mm over a gap in the In1.Cu reference copper (6.75 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "PLUS F.Cu",
+     "pos": {
+      "x": 52.075,
+      "y": 73.925
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "PLUS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.28,
+   "total_mm": 6.75,
+   "pos": {
+    "x": 52.075,
+    "y": 73.925
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "POR on B.Cu runs 1.5 mm over a gap in the In2.Cu reference copper (4.24 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "POR B.Cu",
+     "pos": {
+      "x": 8.316,
+      "y": 70.584
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "POR",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.5,
+   "total_mm": 4.24,
+   "pos": {
+    "x": 8.316,
+    "y": 70.584
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "P_BATP on F.Cu runs 23.89 mm over a gap in the In1.Cu reference copper (23.89 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_BATP F.Cu",
+     "pos": {
+      "x": 16.976,
+      "y": 8.2
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "P_BATP",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 23.89,
+   "total_mm": 23.89,
+   "pos": {
+    "x": 16.976,
+    "y": 8.2
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "P_DCO on F.Cu runs 2.16 mm over a gap in the In1.Cu reference copper (4.23 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_DCO F.Cu",
+     "pos": {
+      "x": 24.695,
+      "y": 50.295
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "P_DCO",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.16,
+   "total_mm": 4.23,
+   "pos": {
+    "x": 24.695,
+    "y": 50.295
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "P_HLDO on B.Cu runs 1.12 mm over a gap in the In2.Cu reference copper (2.26 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_HLDO B.Cu",
+     "pos": {
+      "x": 33.575,
+      "y": 48.725
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "P_HLDO",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.12,
+   "total_mm": 2.26,
+   "pos": {
+    "x": 33.575,
+    "y": 48.725
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "P_HLDO on F.Cu runs 1.84 mm over a gap in the In1.Cu reference copper (1.84 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_HLDO F.Cu",
+     "pos": {
+      "x": 32.265,
+      "y": 48.725
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "P_HLDO",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.84,
+   "total_mm": 1.84,
+   "pos": {
+    "x": 32.265,
+    "y": 48.725
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "P_HV on B.Cu runs 5.15 mm over a gap in the In2.Cu reference copper (5.15 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_HV B.Cu",
+     "pos": {
+      "x": 42.275,
+      "y": 43.75
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "P_HV",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 5.15,
+   "total_mm": 5.15,
+   "pos": {
+    "x": 42.275,
+    "y": 43.75
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "P_HV on F.Cu runs 31.1 mm over a gap in the In1.Cu reference copper (37.85 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_HV F.Cu",
+     "pos": {
+      "x": 41.0,
+      "y": 28.424
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "P_HV",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 31.1,
+   "total_mm": 37.85,
+   "pos": {
+    "x": 41.0,
+    "y": 28.424
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "P_SNS on B.Cu runs 2.57 mm over a gap in the In2.Cu reference copper (2.57 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "P_SNS B.Cu",
+     "pos": {
+      "x": 32.011,
+      "y": 48.861
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "P_SNS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 2.57,
+   "total_mm": 2.57,
+   "pos": {
+    "x": 32.011,
+    "y": 48.861
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "RUN on B.Cu runs 1.63 mm over a gap in the In2.Cu reference copper (13.81 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "RUN B.Cu",
+     "pos": {
+      "x": 24.675,
+      "y": 75.489
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "RUN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.63,
+   "total_mm": 13.81,
+   "pos": {
+    "x": 24.675,
+    "y": 75.489
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "RUN on F.Cu runs 1.18 mm over a gap in the In1.Cu reference copper (10.93 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "RUN F.Cu",
+     "pos": {
+      "x": 52.587,
+      "y": 77.388
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "RUN",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.18,
+   "total_mm": 10.93,
+   "pos": {
+    "x": 52.587,
+    "y": 77.388
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "STOP on B.Cu runs 1.31 mm over a gap in the In2.Cu reference copper (2.33 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "STOP B.Cu",
+     "pos": {
+      "x": 26.225,
+      "y": 75.397
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "STOP",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.31,
+   "total_mm": 2.33,
+   "pos": {
+    "x": 26.225,
+    "y": 75.397
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "ST_PLUS_A on B.Cu runs 1.31 mm over a gap in the In2.Cu reference copper (1.31 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "ST_PLUS_A B.Cu",
+     "pos": {
+      "x": 72.736,
+      "y": 76.314
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "ST_PLUS_A",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.31,
+   "total_mm": 1.31,
+   "pos": {
+    "x": 72.736,
+    "y": 76.314
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "THR_S on B.Cu runs 1.05 mm over a gap in the In2.Cu reference copper (1.05 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "THR_S B.Cu",
+     "pos": {
+      "x": 90.688,
+      "y": 66.188
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "THR_S",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.05,
+   "total_mm": 1.05,
+   "pos": {
+    "x": 90.688,
+    "y": 66.188
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "V_DIV1 on B.Cu runs 1.36 mm over a gap in the In2.Cu reference copper (5.17 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "V_DIV1 B.Cu",
+     "pos": {
+      "x": 99.635,
+      "y": 11.565
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "V_DIV1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.36,
+   "total_mm": 5.17,
+   "pos": {
+    "x": 99.635,
+    "y": 11.565
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "V_DIV1 on F.Cu runs 1.11 mm over a gap in the In1.Cu reference copper (2.09 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "V_DIV1 F.Cu",
+     "pos": {
+      "x": 101.225,
+      "y": 6.103
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "V_DIV1",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.11,
+   "total_mm": 2.09,
+   "pos": {
+    "x": 101.225,
+    "y": 6.103
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "V_DIV2 on B.Cu runs 1.11 mm over a gap in the In2.Cu reference copper (2.89 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "V_DIV2 B.Cu",
+     "pos": {
+      "x": 108.292,
+      "y": 33.508
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "V_DIV2",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.11,
+   "total_mm": 2.89,
+   "pos": {
+    "x": 108.292,
+    "y": 33.508
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "X_MID on F.Cu runs 7.5 mm over a gap in the In1.Cu reference copper (7.5 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "X_MID F.Cu",
+     "pos": {
+      "x": 50.0,
+      "y": 44.5
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "X_MID",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 7.5,
+   "total_mm": 7.5,
+   "pos": {
+    "x": 50.0,
+    "y": 44.5
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "nPLUS on F.Cu runs 1.88 mm over a gap in the In1.Cu reference copper (4.01 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "nPLUS F.Cu",
+     "pos": {
+      "x": 29.565,
+      "y": 73.075
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "nPLUS",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.88,
+   "total_mm": 4.01,
+   "pos": {
+    "x": 29.565,
+    "y": 73.075
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "high",
+   "description": "nTOUT on B.Cu runs 7.52 mm over a gap in the In2.Cu reference copper (11.23 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "nTOUT B.Cu",
+     "pos": {
+      "x": 10.338,
+      "y": 66.463
+     }
+    }
+   ],
+   "layer": "B.Cu",
+   "refs": [],
+   "net": "nTOUT",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 7.52,
+   "total_mm": 11.23,
+   "pos": {
+    "x": 10.338,
+    "y": 66.463
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  },
+  {
+   "type": "si.return-path",
+   "severity": "ignore",
+   "level": "medium",
+   "description": "nTOUT on F.Cu runs 1.2 mm over a gap in the In1.Cu reference copper (3.59 mm of the net has no copper under it) \u00b7 fix: move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing \u00b7 waived: direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "items": [
+    {
+     "description": "nTOUT F.Cu",
+     "pos": {
+      "x": 14.55,
+      "y": 82.85
+     }
+    }
+   ],
+   "layer": "F.Cu",
+   "refs": [],
+   "net": "nTOUT",
+   "fix": "move the track off the gap, close the split in the plane, or add a stitching capacitor / ground via next to the crossing",
+   "gap_mm": 1.2,
+   "total_mm": 3.59,
+   "pos": {
+    "x": 14.55,
+    "y": 82.85
+   },
+   "note": "direct current, a supply, or a signal slower than 1 ms; X_MID crosses the barrier, where no copper may lie under it",
+   "by": "agent",
+   "waived": true
+  }
+ ],
+ "unconnected_items": [],
+ "schematic_parity": [],
+ "summary": {
+  "high": 0,
+  "medium": 4,
+  "low": 1,
+  "waived": 32,
+  "findings": 5,
+  "ok": true
+ },
+ "stackup": [
+  {
+   "name": "F.Cu",
+   "type": "copper",
+   "t": 0.035,
+   "er": null
+  },
+  {
+   "name": "dielectric 1",
+   "type": "dielectric",
+   "t": 0.2104,
+   "er": 4.4,
+   "material": "prepreg 7628"
+  },
+  {
+   "name": "In1.Cu",
+   "type": "copper",
+   "t": 0.0152,
+   "er": null
+  },
+  {
+   "name": "dielectric 3",
+   "type": "dielectric",
+   "t": 1.065,
+   "er": 4.6,
+   "material": "core"
+  },
+  {
+   "name": "In2.Cu",
+   "type": "copper",
+   "t": 0.0152,
+   "er": null
+  },
+  {
+   "name": "dielectric 5",
+   "type": "dielectric",
+   "t": 0.2104,
+   "er": 4.4,
+   "material": "prepreg 7628"
+  },
+  {
+   "name": "B.Cu",
+   "type": "copper",
+   "t": 0.035,
+   "er": null
+  }
+ ],
+ "stackup_source": "profile",
+ "stackup_name": "JLC04161H-7628, the name the project notes",
+ "copper_layers": [
+  "F.Cu",
+  "In1.Cu",
+  "In2.Cu",
+  "B.Cu"
+ ],
+ "classes": {
+  "Coil": [
+   "COIL_M",
+   "COIL_P",
+   "SDC_F",
+   "SDC_IN"
+  ],
+  "Default": [
+   "+5VS",
+   "AUX_A",
+   "AUX_B",
+   "AUX_OK",
+   "BUCK_CB",
+   "BUCK_EN",
+   "BUCK_FB",
+   "CANH",
+   "CANL",
+   "CAN_T",
+   "CLK",
+   "GLV_G",
+   "GND",
+   "HOLD_A",
+   "HOLD_B",
+   "INH_A",
+   "INH_B",
+   "IN_L1",
+   "IN_L2",
+   "IN_MINUS",
+   "IN_PLUS",
+   "K1_A2",
+   "K1_S",
+   "K1_Z",
+   "K2_A2",
+   "K2_Z",
+   "K3_A2",
+   "K3_S",
+   "K3_Z",
+   "KEY_EN",
+   "KEY_G",
+   "LAMP_CHK",
+   "LAMP_ON",
+   "LCHK",
+   "LED_5V",
+   "LED_PLUS",
+   "LED_RUN",
+   "LED_STOP",
+   "LIM_L1",
+   "LIM_L2",
+   "LIM_M",
+   "LIM_P",
+   "OKF",
+   "OK_F",
+   "OK_RAW",
+   "PACK_B",
+   "PACK_OUT",
+   "PACK_V",
+   "PK_AN",
+   "PK_AP",
+   "PK_HIGH",
+   "PK_LDO",
+   "PK_LOW",
+   "PK_ON",
+   "PK_OP",
+   "PLUS",
+   "POR",
+   "POR_CT",
+   "POR_D",
+   "P_AGND",
+   "P_DCO",
+   "P_HLDO",
+   "P_INP",
+   "P_SNS",
+   "RM_CTC",
+   "RM_RS",
+   "RM_RTC",
+   "RM_X",
+   "RTM_Q",
+   "RUN",
+   "RXA",
+   "RXA_D",
+   "RXB",
+   "RXB_D",
+   "SDC_G",
+   "SDC_S",
+   "STOP",
+   "ST_PLUS",
+   "ST_PLUS_A",
+   "ST_PLUS_B",
+   "ST_PLUS_C",
+   "ST_RUN",
+   "ST_RUN_A",
+   "ST_RUN_B",
+   "ST_RUN_C",
+   "THR_IN",
+   "THR_S",
+   "TMR_MR",
+   "TM_CTC",
+   "TM_RS",
+   "TM_RTC",
+   "TM_X",
+   "TOUT",
+   "TXA",
+   "TXB",
+   "VEH_B",
+   "VEH_OUT",
+   "VEH_V",
+   "VH_AN",
+   "VH_AP",
+   "VH_CMP",
+   "VH_HYS",
+   "VH_LDO",
+   "VH_ON",
+   "VH_OP",
+   "VMIN",
+   "VREF",
+   "V_AGND",
+   "V_DCO",
+   "V_DIV1",
+   "V_DIV2",
+   "V_GI",
+   "V_HLDO",
+   "V_INP",
+   "V_ON1",
+   "V_ON2",
+   "V_REF1",
+   "V_REF2",
+   "V_SI",
+   "V_SNS",
+   "V_Z1",
+   "V_Z2",
+   "nCLK",
+   "nCLR",
+   "nHV60",
+   "nOKF",
+   "nPLUS",
+   "nRUN",
+   "nSET",
+   "nSTOP",
+   "nTOUT",
+   "nTRIP",
+   "unconnected-(D151-NC-Pad2)",
+   "unconnected-(D152-NC-Pad2)",
+   "unconnected-(D9-NC-Pad2)",
+   "unconnected-(J5-Pin_2-Pad2)",
+   "unconnected-(J5-Pin_3-Pad3)",
+   "unconnected-(K2-Pad14)",
+   "unconnected-(K2-Pad24)",
+   "unconnected-(U100-NC-Pad3)",
+   "unconnected-(U11-~{MR}-Pad3)",
+   "unconnected-(U120-NC-Pad3)",
+   "unconnected-(U130-Q10-Pad15)",
+   "unconnected-(U130-Q12-Pad1)",
+   "unconnected-(U130-Q13-Pad2)",
+   "unconnected-(U130-Q4-Pad7)",
+   "unconnected-(U130-Q5-Pad5)",
+   "unconnected-(U130-Q6-Pad4)",
+   "unconnected-(U130-Q7-Pad6)",
+   "unconnected-(U130-Q8-Pad14)",
+   "unconnected-(U130-Q9-Pad13)",
+   "unconnected-(U14-Q10-Pad15)",
+   "unconnected-(U14-Q12-Pad1)",
+   "unconnected-(U14-Q13-Pad2)",
+   "unconnected-(U14-Q4-Pad7)",
+   "unconnected-(U14-Q5-Pad5)",
+   "unconnected-(U14-Q6-Pad4)",
+   "unconnected-(U14-Q7-Pad6)",
+   "unconnected-(U14-Q8-Pad14)",
+   "unconnected-(U14-Q9-Pad13)",
+   "unconnected-(U151-Pad11)",
+   "unconnected-(U151-Pad8)",
+   "unconnected-(U154-SYNC_OK-Pad5)",
+   "unconnected-(U5-DIAG-Pad14)",
+   "unconnected-(U5-NC-Pad4)",
+   "unconnected-(U6-DIAG-Pad14)",
+   "unconnected-(U6-NC-Pad4)",
+   "unconnected-(U8-NC-Pad3)",
+   "unconnected-(U9-Pad14)"
+  ],
+  "Dis": [
+   "V_DISM",
+   "V_DISN",
+   "V_DISR"
+  ],
+  "HV": [
+   "P_BATN",
+   "P_BATP",
+   "P_D1",
+   "P_D2",
+   "P_D3",
+   "P_HV",
+   "V_BUSN",
+   "V_BUSP",
+   "V_D1",
+   "V_D2",
+   "V_D3",
+   "V_DH1",
+   "V_DH2",
+   "V_HV",
+   "V_KEY",
+   "V_KEYM",
+   "V_L1",
+   "V_L2",
+   "V_L3",
+   "V_L4",
+   "V_LEDN",
+   "V_LEDP",
+   "V_O1",
+   "V_OA2",
+   "V_OK2",
+   "V_PRE",
+   "V_ZF1",
+   "V_ZF2"
+  ],
+  "Mid": [
+   "X_MID"
+  ],
+  "Power": [
+   "+12V",
+   "+5V",
+   "BUCK_SW",
+   "GLV_F",
+   "GLV_IN",
+   "LAMP1",
+   "LAMP2",
+   "P_M",
+   "VSDC",
+   "V_M"
+  ],
+  "SEV": [
+   "V_5",
+   "V_AN",
+   "V_AP",
+   "V_CANH",
+   "V_CANL",
+   "V_CAN_T",
+   "V_SGND",
+   "V_SPARE",
+   "V_THO",
+   "V_THR",
+   "V_TN",
+   "V_TP"
+  ]
+ },
+ "limits": {
+  "impedance_tol_pct": 10.0,
+  "match_mm": 1.0,
+  "gap_mm": 1.0,
+  "decoupling_mm": 5.0,
+  "hot_loop_mm2": 20.0,
+  "max_vias": 2,
+  "sample_mm": 0.25,
+  "pair_couple_mm": 1.0
+ },
+ "impedance": [],
+ "worst_z_error_pct": null,
+ "pairs": [],
+ "pairs_checked": 0,
+ "return_path": [
+  {
+   "net": "+5VS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 4.47,
+   "total_mm": 11.72,
+   "at": [
+    40.75,
+    68.75
+   ]
+  },
+  {
+   "net": "+5VS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.85,
+   "total_mm": 5.43,
+   "at": [
+    18.875,
+    69.775
+   ]
+  },
+  {
+   "net": "AUX_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.15,
+   "total_mm": 0.15,
+   "at": [
+    31.675,
+    95.475
+   ]
+  },
+  {
+   "net": "AUX_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.28,
+   "total_mm": 0.28,
+   "at": [
+    34.575,
+    95.325
+   ]
+  },
+  {
+   "net": "AUX_OK",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.03,
+   "total_mm": 3.37,
+   "at": [
+    25.475,
+    75.18333333333334
+   ]
+  },
+  {
+   "net": "AUX_OK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 1.61,
+   "at": [
+    34.80277777777778,
+    84.75277777777778
+   ]
+  },
+  {
+   "net": "CANH",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.4,
+   "total_mm": 1.62,
+   "at": [
+    60.18,
+    85.58
+   ]
+  },
+  {
+   "net": "CANL",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.68,
+   "total_mm": 1.6,
+   "at": [
+    65.13214285714287,
+    92.03214285714286
+   ]
+  },
+  {
+   "net": "CANL",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 2.07,
+   "at": [
+    55.8780303030303,
+    90.025
+   ]
+  },
+  {
+   "net": "CAN_T",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.75,
+   "total_mm": 1.4,
+   "at": [
+    56.575,
+    87.125
+   ]
+  },
+  {
+   "net": "CAN_T",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.3,
+   "at": [
+    56.39090909090909,
+    86.69090909090909
+   ]
+  },
+  {
+   "net": "CLK",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.89,
+   "at": [
+    19.975,
+    72.25
+   ]
+  },
+  {
+   "net": "CLK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 1.19,
+   "at": [
+    19.708333333333336,
+    72.575
+   ]
+  },
+  {
+   "net": "GLV_IN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.15,
+   "total_mm": 0.15,
+   "at": [
+    58.675,
+    92.125
+   ]
+  },
+  {
+   "net": "HOLD_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.16,
+   "total_mm": 2.58,
+   "at": [
+    73.94642857142857,
+    82.29642857142858
+   ]
+  },
+  {
+   "net": "HOLD_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 1.01,
+   "at": [
+    72.675,
+    81.775
+   ]
+  },
+  {
+   "net": "HOLD_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.77,
+   "at": [
+    71.075,
+    81.525
+   ]
+  },
+  {
+   "net": "HOLD_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 1.26,
+   "at": [
+    70.69583333333334,
+    81.14583333333334
+   ]
+  },
+  {
+   "net": "INH_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 2.64,
+   "at": [
+    68.225,
+    77.075
+   ]
+  },
+  {
+   "net": "INH_A",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.66,
+   "total_mm": 2.33,
+   "at": [
+    71.58888888888889,
+    81.13888888888889
+   ]
+  },
+  {
+   "net": "INH_B",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.61,
+   "total_mm": 1.15,
+   "at": [
+    69.81666666666666,
+    81.81666666666666
+   ]
+  },
+  {
+   "net": "INH_B",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.28,
+   "at": [
+    69.440625,
+    81.240625
+   ]
+  },
+  {
+   "net": "K1_A2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.64,
+   "total_mm": 1.79,
+   "at": [
+    47.65357142857143,
+    67.75357142857143
+   ]
+  },
+  {
+   "net": "K1_S",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 0.98,
+   "at": [
+    48.025,
+    71.025
+   ]
+  },
+  {
+   "net": "K1_S",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.11,
+   "at": [
+    47.515,
+    71.025
+   ]
+  },
+  {
+   "net": "K1_Z",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.82,
+   "at": [
+    49.246428571428574,
+    70.325
+   ]
+  },
+  {
+   "net": "K1_Z",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.68,
+   "total_mm": 1.15,
+   "at": [
+    49.795,
+    70.325
+   ]
+  },
+  {
+   "net": "K2_A2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.16,
+   "total_mm": 0.16,
+   "at": [
+    75.925,
+    65.475
+   ]
+  },
+  {
+   "net": "K3_A2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.64,
+   "total_mm": 1.79,
+   "at": [
+    62.20357142857143,
+    67.80357142857143
+   ]
+  },
+  {
+   "net": "K3_S",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.26,
+   "total_mm": 1.26,
+   "at": [
+    66.125,
+    71.275
+   ]
+  },
+  {
+   "net": "K3_Z",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.4,
+   "total_mm": 1.4,
+   "at": [
+    64.32499999999999,
+    69.525
+   ]
+  },
+  {
+   "net": "KEY_EN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.03,
+   "total_mm": 1.87,
+   "at": [
+    71.275,
+    89.375
+   ]
+  },
+  {
+   "net": "KEY_G",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.64,
+   "total_mm": 0.64,
+   "at": [
+    72.155,
+    75.195
+   ]
+  },
+  {
+   "net": "LAMP1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.49,
+   "at": [
+    89.725,
+    86.475
+   ]
+  },
+  {
+   "net": "LAMP1",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.66,
+   "total_mm": 1.07,
+   "at": [
+    89.625,
+    86.83833333333334
+   ]
+  },
+  {
+   "net": "LAMP2",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.49,
+   "at": [
+    98.525,
+    87.975
+   ]
+  },
+  {
+   "net": "LAMP2",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.66,
+   "total_mm": 0.81,
+   "at": [
+    98.425,
+    88.3375
+   ]
+  },
+  {
+   "net": "LAMP_CHK",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 0.63,
+   "at": [
+    94.00335820895522,
+    90.89664179104479
+   ]
+  },
+  {
+   "net": "LAMP_CHK",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 0.87,
+   "at": [
+    93.6425,
+    91.25750000000001
+   ]
+  },
+  {
+   "net": "LAMP_ON",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 0.63,
+   "at": [
+    94.75384615384615,
+    87.89615384615385
+   ]
+  },
+  {
+   "net": "LAMP_ON",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.33,
+   "total_mm": 0.33,
+   "at": [
+    94.375,
+    88.325
+   ]
+  },
+  {
+   "net": "OKF",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 2.72,
+   "at": [
+    16.28409090909091,
+    77.11590909090908
+   ]
+  },
+  {
+   "net": "OKF",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 2.47,
+   "at": [
+    31.485,
+    77.825
+   ]
+  },
+  {
+   "net": "OK_F",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.98,
+   "total_mm": 5.69,
+   "at": [
+    21.875,
+    77.02499999999999
+   ]
+  },
+  {
+   "net": "OK_F",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 3.23,
+   "at": [
+    34.641666666666666,
+    81.49166666666666
+   ]
+  },
+  {
+   "net": "OK_RAW",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.49,
+   "at": [
+    19.375,
+    63.2
+   ]
+  },
+  {
+   "net": "OK_RAW",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.42,
+   "at": [
+    19.575,
+    62.675
+   ]
+  },
+  {
+   "net": "PACK_OUT",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 0.81,
+   "at": [
+    62.925,
+    89.68552631578947
+   ]
+  },
+  {
+   "net": "PACK_OUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 0.62,
+   "at": [
+    62.725,
+    88.975
+   ]
+  },
+  {
+   "net": "PACK_V",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.21,
+   "total_mm": 5.72,
+   "at": [
+    43.68055555555556,
+    68.63055555555556
+   ]
+  },
+  {
+   "net": "PACK_V",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.66,
+   "total_mm": 3.88,
+   "at": [
+    27.888636363636362,
+    66.96136363636364
+   ]
+  },
+  {
+   "net": "PK_AN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.68,
+   "at": [
+    37.825,
+    65.025
+   ]
+  },
+  {
+   "net": "PK_AN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 1.06,
+   "at": [
+    37.225,
+    61.575
+   ]
+  },
+  {
+   "net": "PK_AP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.71,
+   "total_mm": 0.96,
+   "at": [
+    34.575,
+    64.4
+   ]
+  },
+  {
+   "net": "PK_AP",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.97,
+   "total_mm": 0.97,
+   "at": [
+    35.225,
+    64.475
+   ]
+  },
+  {
+   "net": "PK_LOW",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.14,
+   "at": [
+    19.975,
+    66.325
+   ]
+  },
+  {
+   "net": "PK_LOW",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.53,
+   "total_mm": 0.9,
+   "at": [
+    20.125,
+    71.225
+   ]
+  },
+  {
+   "net": "PK_ON",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.36,
+   "total_mm": 0.36,
+   "at": [
+    33.425,
+    62.125
+   ]
+  },
+  {
+   "net": "PK_ON",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.59,
+   "total_mm": 0.59,
+   "at": [
+    33.575,
+    62.425
+   ]
+  },
+  {
+   "net": "PK_OP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 0.45,
+   "at": [
+    32.475,
+    62.475
+   ]
+  },
+  {
+   "net": "PK_OP",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.35,
+   "at": [
+    32.475,
+    62.675
+   ]
+  },
+  {
+   "net": "PLUS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.97,
+   "total_mm": 8.99,
+   "at": [
+    16.675,
+    74.325
+   ]
+  },
+  {
+   "net": "PLUS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.28,
+   "total_mm": 6.75,
+   "at": [
+    52.075,
+    73.925
+   ]
+  },
+  {
+   "net": "POR",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.5,
+   "total_mm": 4.24,
+   "at": [
+    8.315909090909091,
+    70.58409090909092
+   ]
+  },
+  {
+   "net": "POR",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 2.18,
+   "at": [
+    13.458333333333334,
+    84.10833333333333
+   ]
+  },
+  {
+   "net": "P_BATN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.7,
+   "total_mm": 1.39,
+   "at": [
+    6.875,
+    30.70357142857143
+   ]
+  },
+  {
+   "net": "P_BATN",
+   "layer": "In2.Cu",
+   "ref": "B.Cu",
+   "gap_mm": 0.88,
+   "total_mm": 1.51,
+   "at": [
+    23.418956043956044,
+    11.631043956043955
+   ]
+  },
+  {
+   "net": "P_BATP",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 23.89,
+   "total_mm": 23.89,
+   "at": [
+    16.975609756097562,
+    8.2
+   ]
+  },
+  {
+   "net": "P_D1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.8,
+   "total_mm": 0.8,
+   "at": [
+    39.041666666666664,
+    46.775
+   ]
+  },
+  {
+   "net": "P_D2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.8,
+   "total_mm": 0.8,
+   "at": [
+    35.391666666666666,
+    46.775
+   ]
+  },
+  {
+   "net": "P_DCO",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.45,
+   "total_mm": 1.49,
+   "at": [
+    25.275,
+    51.675
+   ]
+  },
+  {
+   "net": "P_DCO",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 2.16,
+   "total_mm": 4.23,
+   "at": [
+    24.695,
+    50.295
+   ]
+  },
+  {
+   "net": "P_HLDO",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.12,
+   "total_mm": 2.26,
+   "at": [
+    33.575,
+    48.725
+   ]
+  },
+  {
+   "net": "P_HLDO",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.84,
+   "total_mm": 1.84,
+   "at": [
+    32.265,
+    48.725
+   ]
+  },
+  {
+   "net": "P_HV",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 5.15,
+   "total_mm": 5.15,
+   "at": [
+    42.275,
+    43.75
+   ]
+  },
+  {
+   "net": "P_HV",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 31.1,
+   "total_mm": 37.85,
+   "at": [
+    41.0,
+    28.424137931034483
+   ]
+  },
+  {
+   "net": "P_INP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.7,
+   "total_mm": 0.7,
+   "at": [
+    31.825,
+    50.525
+   ]
+  },
+  {
+   "net": "P_SNS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 2.57,
+   "total_mm": 2.57,
+   "at": [
+    32.010714285714286,
+    48.86071428571429
+   ]
+  },
+  {
+   "net": "RM_X",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.35,
+   "total_mm": 0.7,
+   "at": [
+    94.175,
+    68.375
+   ]
+  },
+  {
+   "net": "RM_X",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.24,
+   "at": [
+    94.70961538461539,
+    68.19038461538462
+   ]
+  },
+  {
+   "net": "RUN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.63,
+   "total_mm": 13.81,
+   "at": [
+    24.675,
+    75.48928571428571
+   ]
+  },
+  {
+   "net": "RUN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.18,
+   "total_mm": 10.93,
+   "at": [
+    52.5875,
+    77.3875
+   ]
+  },
+  {
+   "net": "RXA",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.46,
+   "total_mm": 0.81,
+   "at": [
+    67.825,
+    84.71875
+   ]
+  },
+  {
+   "net": "RXA",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.07,
+   "at": [
+    67.69166666666666,
+    84.84166666666667
+   ]
+  },
+  {
+   "net": "RXB",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.0,
+   "total_mm": 1.0,
+   "at": [
+    58.125,
+    67.69115384615384
+   ]
+  },
+  {
+   "net": "RXB_D",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.48,
+   "total_mm": 0.84,
+   "at": [
+    56.375,
+    80.275
+   ]
+  },
+  {
+   "net": "RXB_D",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.91,
+   "at": [
+    56.375,
+    80.275
+   ]
+  },
+  {
+   "net": "SDC_S",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.42,
+   "total_mm": 0.85,
+   "at": [
+    16.525,
+    62.80833333333333
+   ]
+  },
+  {
+   "net": "SDC_S",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.95,
+   "total_mm": 1.53,
+   "at": [
+    17.275,
+    64.975
+   ]
+  },
+  {
+   "net": "STOP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.31,
+   "total_mm": 2.33,
+   "at": [
+    26.225,
+    75.39722222222223
+   ]
+  },
+  {
+   "net": "STOP",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.23,
+   "at": [
+    5.175,
+    82.525
+   ]
+  },
+  {
+   "net": "ST_PLUS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.13,
+   "total_mm": 0.13,
+   "at": [
+    70.325,
+    95.125
+   ]
+  },
+  {
+   "net": "ST_PLUS_A",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.31,
+   "total_mm": 1.31,
+   "at": [
+    72.73611111111111,
+    76.31388888888888
+   ]
+  },
+  {
+   "net": "ST_PLUS_C",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.47,
+   "total_mm": 0.84,
+   "at": [
+    76.025,
+    75.975
+   ]
+  },
+  {
+   "net": "ST_PLUS_C",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.65,
+   "total_mm": 1.1,
+   "at": [
+    72.70833333333334,
+    77.29166666666666
+   ]
+  },
+  {
+   "net": "ST_RUN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.68,
+   "total_mm": 1.31,
+   "at": [
+    63.895833333333336,
+    80.19583333333333
+   ]
+  },
+  {
+   "net": "ST_RUN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.08,
+   "at": [
+    65.525,
+    81.025
+   ]
+  },
+  {
+   "net": "THR_IN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.38,
+   "at": [
+    73.325,
+    92.125
+   ]
+  },
+  {
+   "net": "THR_S",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.05,
+   "total_mm": 1.05,
+   "at": [
+    90.6875,
+    66.1875
+   ]
+  },
+  {
+   "net": "TMR_MR",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.38,
+   "total_mm": 0.38,
+   "at": [
+    27.125,
+    75.825
+   ]
+  },
+  {
+   "net": "TM_X",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.49,
+   "total_mm": 0.84,
+   "at": [
+    18.075,
+    90.325
+   ]
+  },
+  {
+   "net": "TM_X",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.67,
+   "total_mm": 1.09,
+   "at": [
+    16.791666666666664,
+    89.575
+   ]
+  },
+  {
+   "net": "TOUT",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 0.97,
+   "at": [
+    20.225,
+    81.675
+   ]
+  },
+  {
+   "net": "TOUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.62,
+   "at": [
+    12.525,
+    81.175
+   ]
+  },
+  {
+   "net": "TXB",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.01,
+   "total_mm": 3.24,
+   "at": [
+    59.575,
+    67.70887096774193
+   ]
+  },
+  {
+   "net": "TXB",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.68,
+   "total_mm": 2.36,
+   "at": [
+    59.233333333333334,
+    80.61666666666666
+   ]
+  },
+  {
+   "net": "V_DIV1",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.36,
+   "total_mm": 5.17,
+   "at": [
+    99.635,
+    11.565
+   ]
+  },
+  {
+   "net": "V_DIV1",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.11,
+   "total_mm": 2.09,
+   "at": [
+    101.225,
+    6.102777777777778
+   ]
+  },
+  {
+   "net": "V_DIV2",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 1.11,
+   "total_mm": 2.89,
+   "at": [
+    108.29166666666667,
+    33.50833333333333
+   ]
+  },
+  {
+   "net": "X_MID",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 7.5,
+   "total_mm": 7.5,
+   "at": [
+    50.0,
+    44.5
+   ]
+  },
+  {
+   "net": "nHV60",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 1.4,
+   "at": [
+    105.075,
+    65.975
+   ]
+  },
+  {
+   "net": "nHV60",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.63,
+   "total_mm": 1.85,
+   "at": [
+    100.1275,
+    66.375
+   ]
+  },
+  {
+   "net": "nOKF",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.69,
+   "total_mm": 2.37,
+   "at": [
+    28.95,
+    76.725
+   ]
+  },
+  {
+   "net": "nOKF",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.71,
+   "total_mm": 2.83,
+   "at": [
+    30.675,
+    75.14166666666667
+   ]
+  },
+  {
+   "net": "nPLUS",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.7,
+   "total_mm": 2.54,
+   "at": [
+    38.275,
+    73.475
+   ]
+  },
+  {
+   "net": "nPLUS",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.88,
+   "total_mm": 4.01,
+   "at": [
+    29.564999999999998,
+    73.075
+   ]
+  },
+  {
+   "net": "nRUN",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.69,
+   "total_mm": 0.94,
+   "at": [
+    12.555,
+    83.095
+   ]
+  },
+  {
+   "net": "nRUN",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.62,
+   "total_mm": 0.62,
+   "at": [
+    12.075,
+    83.275
+   ]
+  },
+  {
+   "net": "nSET",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.54,
+   "total_mm": 1.93,
+   "at": [
+    32.025,
+    70.425
+   ]
+  },
+  {
+   "net": "nSET",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.69,
+   "total_mm": 2.21,
+   "at": [
+    29.925,
+    71.325
+   ]
+  },
+  {
+   "net": "nSTOP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.69,
+   "total_mm": 1.29,
+   "at": [
+    11.0,
+    75.375
+   ]
+  },
+  {
+   "net": "nSTOP",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 0.57,
+   "total_mm": 1.05,
+   "at": [
+    20.675,
+    67.875
+   ]
+  },
+  {
+   "net": "nTOUT",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 7.52,
+   "total_mm": 11.23,
+   "at": [
+    10.3375,
+    66.4625
+   ]
+  },
+  {
+   "net": "nTOUT",
+   "layer": "F.Cu",
+   "ref": "In1.Cu",
+   "gap_mm": 1.2,
+   "total_mm": 3.59,
+   "at": [
+    14.55,
+    82.85
+   ]
+  },
+  {
+   "net": "nTRIP",
+   "layer": "B.Cu",
+   "ref": "In2.Cu",
+   "gap_mm": 0.3,
+   "total_mm": 0.3,
+   "at": [
+    30.975,
+    72.125
+   ]
+  }
+ ],
+ "power_planes": [
+  "P_M"
+ ],
+ "decoupling": [
+  {
+   "ref": "C2",
+   "value": "100nF",
+   "net": "VSDC",
+   "ic": "U15",
+   "pin": "10",
+   "distance_mm": 5.89
+  },
+  {
+   "ref": "C137",
+   "value": "100nF",
+   "net": "+12V",
+   "ic": "U132",
+   "pin": "9",
+   "distance_mm": 1.99
+  },
+  {
+   "ref": "C60",
+   "value": "100nF",
+   "net": "VSDC",
+   "ic": "U15",
+   "pin": "8",
+   "distance_mm": 2.0
+  },
+  {
+   "ref": "C136",
+   "value": "100nF",
+   "net": "+12V",
+   "ic": "U131",
+   "pin": "8",
+   "distance_mm": 2.0
+  },
+  {
+   "ref": "C61",
+   "value": "100nF",
+   "net": "VSDC",
+   "ic": "U16",
+   "pin": "8",
+   "distance_mm": 2.0
+  },
+  {
+   "ref": "C23",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U7",
+   "pin": "4",
+   "distance_mm": 4.23
+  },
+  {
+   "ref": "C150",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U150",
+   "pin": "3",
+   "distance_mm": 2.18
+  },
+  {
+   "ref": "C37",
+   "value": "1uF",
+   "net": "+5V",
+   "ic": "U6",
+   "pin": "12",
+   "distance_mm": 4.16
+  },
+  {
+   "ref": "C154",
+   "value": "100nF",
+   "net": "V_5",
+   "ic": "U153",
+   "pin": "16",
+   "distance_mm": 3.06
+  },
+  {
+   "ref": "C38",
+   "value": "100nF",
+   "net": "VH_LDO",
+   "ic": "U6",
+   "pin": "16",
+   "distance_mm": 2.36
+  },
+  {
+   "ref": "C172",
+   "value": "100nF",
+   "net": "V_5",
+   "ic": "U156",
+   "pin": "8",
+   "distance_mm": 1.92
+  },
+  {
+   "ref": "C170",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U152",
+   "pin": "14",
+   "distance_mm": 1.93
+  },
+  {
+   "ref": "C31",
+   "value": "1uF",
+   "net": "V_DCO",
+   "ic": "U6",
+   "pin": "1",
+   "distance_mm": 4.92
+  },
+  {
+   "ref": "C32",
+   "value": "100nF",
+   "net": "V_DCO",
+   "ic": "U6",
+   "pin": "3",
+   "distance_mm": 3.76
+  },
+  {
+   "ref": "C16",
+   "value": "1nF C0G",
+   "net": "+5V",
+   "ic": "U5",
+   "pin": "12",
+   "distance_mm": 2.5
+  },
+  {
+   "ref": "C34",
+   "value": "100nF",
+   "net": "V_HLDO",
+   "ic": "U6",
+   "pin": "5",
+   "distance_mm": 4.2
+  },
+  {
+   "ref": "C35",
+   "value": "1nF C0G",
+   "net": "V_HLDO",
+   "ic": "U6",
+   "pin": "5",
+   "distance_mm": 2.34
+  },
+  {
+   "ref": "C33",
+   "value": "1nF C0G",
+   "net": "V_DCO",
+   "ic": "U6",
+   "pin": "1",
+   "distance_mm": 3.31
+  },
+  {
+   "ref": "C155",
+   "value": "100nF",
+   "net": "V_5",
+   "ic": "U153",
+   "pin": "11",
+   "distance_mm": 2.42
+  },
+  {
+   "ref": "C163",
+   "value": "1nF C0G",
+   "net": "V_AP",
+   "ic": "U156",
+   "pin": "3",
+   "distance_mm": 5.38
+  },
+  {
+   "ref": "C36",
+   "value": "1nF C0G",
+   "net": "+5V",
+   "ic": "U6",
+   "pin": "12",
+   "distance_mm": 2.5
+  },
+  {
+   "ref": "C153",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U153",
+   "pin": "1",
+   "distance_mm": 3.06
+  },
+  {
+   "ref": "C40",
+   "value": "1nF C0G",
+   "net": "VH_AP",
+   "ic": "U7",
+   "pin": "5",
+   "distance_mm": 0.49
+  },
+  {
+   "ref": "C135",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U130",
+   "pin": "16",
+   "distance_mm": 1.83
+  },
+  {
+   "ref": "C161",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U155",
+   "pin": "1",
+   "distance_mm": 2.17
+  },
+  {
+   "ref": "C159",
+   "value": "100nF",
+   "net": "V_5",
+   "ic": "U154",
+   "pin": "14",
+   "distance_mm": 4.89
+  },
+  {
+   "ref": "C162",
+   "value": "100nF",
+   "net": "V_5",
+   "ic": "U155",
+   "pin": "8",
+   "distance_mm": 4.42
+  },
+  {
+   "ref": "C157",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U154",
+   "pin": "1",
+   "distance_mm": 2.65
+  },
+  {
+   "ref": "C171",
+   "value": "100nF",
+   "net": "+5V",
+   "ic": "U151",
+   "pin": "14",
+   "distance_mm": 6.78
+  },
+  {
+   "ref": "C17",
+   "value": "1uF",
+   "net": "+5V",
+   "ic": "U5",
+   "pin": "12",
+   "distance_mm": 4.16
+  }
+ ],
+ "hot_loops": [
+  {
+   "net": "BUCK_SW",
+   "ic": "U2",
+   "cap": "C136",
+   "catch": "D5",
+   "rail": "+12V",
+   "area_mm2": 15.76,
+   "length_mm": 61.2,
+   "limit_mm2": 20.0
+  }
+ ],
+ "checks": [
+  "impedance",
+  "pairs",
+  "return-path",
+  "decoupling",
+  "hot-loops"
+ ]
+}

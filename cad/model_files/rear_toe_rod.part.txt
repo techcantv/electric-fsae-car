@@ -1,0 +1,12 @@
+partdown 3
+part "Rear toe link" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#22262b"
+  made by saw then weld as "Welded tube link"
+  designation "4130 tube 5/8 x 0.058 in"
+  // 4130 tube with threaded weld-in ends
+  rod = tube(along: [[284.462 mm, 1775.933 mm, 160.925 mm], [535.538 mm, 1698.067 mm, 168.075 mm]], d: 15.875 mm, wall: 1.47 mm)
+  end_a = tube(along: [[281.598 mm, 1776.821 mm, 160.843 mm], [299.738 mm, 1771.195 mm, 161.36 mm]], d: 13.6 mm, wall: 2.6 mm)
+  end_b = tube(along: [[520.262 mm, 1702.805 mm, 167.64 mm], [538.402 mm, 1697.179 mm, 168.157 mm]], d: 13.6 mm, wall: 2.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

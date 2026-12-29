@@ -1,0 +1,13 @@
+partdown 3
+part "Battery management system" {
+  material "6061-T6"
+  color "#2a2d31"
+  bought
+  mass 2200 g
+  designation "Orion BMS 2, 96-cell -S version, with thermistor expansion module"
+  sketch case_plan on xy(102.2 mm) { o = rect(394 mm, 56.5 mm, center: [-65 mm, 1152.75 mm], corner: 4 mm) }
+  case = extrude(case_plan, 171 mm)
+  sketch plugs_plan on xy(272.2 mm) { o = rect(336 mm, 46 mm, center: [-72 mm, 1151 mm], corner: 3 mm) }
+  plugs = extrude(plugs_plan, 16 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

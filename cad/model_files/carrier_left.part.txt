@@ -1,0 +1,17 @@
+partdown 3
+part "Differential carrier left" {
+  material "7075-T6"
+  color "#c3c8cd"
+  made by machine
+  or made by waterjet then machine
+  designation "7075-T6 plate 16 mm. Machine only after measuring the real differential"
+  sketch p on yz(92 mm) {
+    ring = circle(d: 112 mm, center: [1600 mm, 275 mm])
+    legs = stroke([[1600 mm, 116 mm], [1600 mm, 275 mm], [1471.935 mm, 389.344 mm]], width: 50 mm)
+    outline = round(ring + legs, 10 mm)
+  }
+  plate = extrude(p, 16 mm)
+  bearing_seat = cut(along: [[80 mm, 1600 mm, 275 mm], [120 mm, 1600 mm, 275 mm]], d: 80 mm)
+  bolts = hole(plate.right, at: [[1613 mm, 131 mm], [1587 mm, 131 mm], [1474.466 mm, 369.656 mm], [1491.782 mm, 389.051 mm]], d: 8.4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

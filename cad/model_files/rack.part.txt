@@ -1,0 +1,14 @@
+partdown 3
+part "Steering rack housing" {
+  material "6061-T6"
+  color "#2b2e33"
+  bought
+  mass 900 g
+  designation "KAZ Technologies steering rack ETG-0215 with clevises"
+  body = tube(along: [[-146 mm, -62 mm, 185 mm], [146 mm, -62 mm, 185 mm]], d: 36 mm)
+  housing = tube(along: [[-44 mm, -62 mm, 185 mm], [44 mm, -62 mm, 185 mm]], d: 46 mm)
+  pinion_case = tube(along: [[0, -54 mm, 157 mm], [0, -28 mm, 183 mm]], d: 40 mm)
+  pinion = tube(along: [[0, -44 mm, 167 mm], [0, -17 mm, 194 mm]], d: 16 mm)
+  bore = cut(along: [[-160 mm, -62 mm, 185 mm], [160 mm, -62 mm, 185 mm]], d: 22.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

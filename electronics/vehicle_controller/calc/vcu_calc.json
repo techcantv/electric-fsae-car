@@ -1,0 +1,562 @@
+[
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 2, open wire reads (of supply)",
+  "value": 0.9814561365360452,
+  "unit": "",
+  "low": 0.97,
+  "high": null,
+  "ok": true,
+  "note": "4.7 k pull-up against the 250 k divider; must be above the fault limit"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 1, open wire reads, with 1 Mohm of dirt to 5 V",
+  "value": 0.004592085979482169,
+  "unit": "",
+  "low": null,
+  "high": 0.03,
+  "ok": true,
+  "note": "4.7 k pull-down"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 1, largest reading error",
+  "value": 2.9722916747825248,
+  "unit": "% of travel",
+  "low": null,
+  "high": 5.0,
+  "ok": true,
+  "note": "half of the 10 % allowed between the two sensors; the end points are learned on the car, which removes most of it"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 1, room between a good signal and the lower fault limit",
+  "value": 96.49874985391459,
+  "unit": "mV",
+  "low": 20,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 1, room between a good signal and the upper fault limit",
+  "value": 296.49874985391455,
+  "unit": "mV",
+  "low": 20,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 2, largest reading error",
+  "value": 3.5289612653562035,
+  "unit": "% of travel",
+  "low": null,
+  "high": 5.0,
+  "ok": true,
+  "note": "half of the 10 % allowed between the two sensors; the end points are learned on the car, which removes most of it"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 2, room between a good signal and the lower fault limit",
+  "value": 286.4786972235883,
+  "unit": "mV",
+  "low": 20,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor 2, room between a good signal and the upper fault limit",
+  "value": 86.47869722358814,
+  "unit": "mV",
+  "low": 20,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "both signals apart at full travel, sensor errors against us",
+  "value": 12.999999999999995,
+  "unit": "% of 5 V",
+  "low": 10,
+  "high": null,
+  "ok": true,
+  "note": "T.4.2.3"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "sensor output current into the pull resistor",
+  "value": 1.0638297872340425,
+  "unit": "mA",
+  "low": null,
+  "high": 8,
+  "ok": true,
+  "note": "Hall sensor output drivers of this kind give 8 mA; not in the Euro-XPD sheet: measure"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "fault to 'bridge off' message on the bus, longest",
+  "value": 105.67999999999999,
+  "unit": "ms",
+  "low": null,
+  "high": 110,
+  "ok": true,
+  "note": "100 ms rule time + 1 ms tick + 3 filter time constants + conversion + the message (T.4.2.5: more than 100 ms, then at once)"
+ },
+ {
+  "group": "Accelerator sensors",
+  "name": "fault to trip, shortest",
+  "value": 100.0,
+  "unit": "ms",
+  "low": 100,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Brake pressure",
+  "name": "zero pressure reads at most",
+  "value": 5.748701250359162,
+  "unit": "bar",
+  "low": null,
+  "high": 6.0,
+  "ok": true,
+  "note": "software: engaged above 7 bar, released below 5 bar"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "zero pressure stays below 'engaged'",
+  "value": 1.2512987496408376,
+  "unit": "bar",
+  "low": 0.5,
+  "high": null,
+  "ok": true,
+  "note": "a worn sensor must not cut the torque"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "open wire: distance to the lowest good signal",
+  "value": 91.80655221742433,
+  "unit": "mV",
+  "low": 50,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light comes on, lowest, circuit only",
+  "value": 6.189196148423029,
+  "unit": "bar",
+  "low": 5,
+  "high": 12,
+  "ok": true,
+  "note": "LM2903B, 1 % resistors"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light comes on, nominal, circuit only",
+  "value": 7.364078363869766,
+  "unit": "bar",
+  "low": 5,
+  "high": 12,
+  "ok": true,
+  "note": "LM2903B, 1 % resistors"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light comes on, highest, circuit only",
+  "value": 8.562483195881816,
+  "unit": "bar",
+  "low": 5,
+  "high": 12,
+  "ok": true,
+  "note": "LM2903B, 1 % resistors"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light on, lowest, with the sensor's error",
+  "value": 1.2531961484230292,
+  "unit": "bar",
+  "low": 1.0,
+  "high": null,
+  "ok": true,
+  "note": "never on with the brake released"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light on, highest, with the sensor's error",
+  "value": 13.498483195881818,
+  "unit": "bar",
+  "low": null,
+  "high": 18,
+  "ok": true,
+  "note": "light braking is 10 to 20 bar at the front (chassis.md 6: locking needs 62 bar)"
+ },
+ {
+  "group": "Brake pressure",
+  "name": "brake light goes off, lowest",
+  "value": 4.805273049283263,
+  "unit": "bar",
+  "low": 2,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Brake pressure",
+  "name": "hysteresis",
+  "value": 1.403253588516745,
+  "unit": "bar",
+  "low": 0.5,
+  "high": 3,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "all loads together",
+  "value": 27.8,
+  "unit": "A",
+  "low": null,
+  "high": 30,
+  "ok": true,
+  "note": "30 A fuse at the battery, 12 AWG"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "Q1 loss, everything on",
+  "value": 1.7929888,
+  "unit": "W",
+  "low": null,
+  "high": 2.5,
+  "ok": true,
+  "note": "BSC014N06NS 1.45 mohm at 10 V, x 1.6 hot"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "Q1 drop: ideal diode fully on",
+  "value": 64.496,
+  "unit": "mV",
+  "low": 20,
+  "high": null,
+  "ok": true,
+  "note": "LM74700 regulates below 20 mV"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "highest voltage on the switches: TVS clamp",
+  "value": 29.2,
+  "unit": "V",
+  "low": null,
+  "high": 35,
+  "ok": true,
+  "note": "SMDJ18CA at 102.7 A; BTS7004 and BTS7040: 35 V load dump, 28 V continuous"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "Q1 voltage, negative pulse with 16 V behind it",
+  "value": 45.2,
+  "unit": "V",
+  "low": null,
+  "high": 60,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "TVS lowest breakdown over a charging battery",
+  "value": 5.0,
+  "unit": "V",
+  "low": 3,
+  "high": null,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "aluminium box, every load at its rating, 40 C outside",
+  "value": 61.54,
+  "unit": "C",
+  "low": null,
+  "high": 70,
+  "ok": true,
+  "note": "10.8 W"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "pump or fan switch at 10 A, back on the box floor: junction",
+  "value": 83.32409462975872,
+  "unit": "C",
+  "low": null,
+  "high": 125,
+  "ok": true,
+  "note": "0.87 W through 12 holes and 150 mm2 of pad"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "spares, 2 x 2 A, back on the box floor: junction",
+  "value": 80.42368223048233,
+  "unit": "C",
+  "low": null,
+  "high": 125,
+  "ok": true,
+  "note": "0.71 W through 12 holes and 150 mm2 of pad"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "Q1 at all loads, back on the box floor: junction",
+  "value": 90.81382999168586,
+  "unit": "C",
+  "low": null,
+  "high": 125,
+  "ok": true,
+  "note": "1.79 W through 20 holes and 150 mm2 of pad"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "10 A blade fuse, back on the box floor",
+  "value": 104.74000000000001,
+  "unit": "C",
+  "low": null,
+  "high": 125,
+  "ok": true,
+  "note": "0.108 V at 10 A, about 40 K/W to the board and air; Littelfuse 297: 125 C. A fuse at 10 A is at its limit: 15 A when the pump really draws 10 A without a break"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "controller chip, air in the box",
+  "value": 77.78999999999999,
+  "unit": "C",
+  "low": null,
+  "high": 85,
+  "ok": true,
+  "note": "STM32G473VET6: 85 C grade"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "sense voltage at 10 A",
+  "value": 0.5,
+  "unit": "V",
+  "low": null,
+  "high": 3.0,
+  "ok": true,
+  "note": "ratio 20000, 1 k"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "sense voltage at 3.5 A",
+  "value": 1.9444444444444444,
+  "unit": "V",
+  "low": null,
+  "high": 3.0,
+  "ok": true,
+  "note": "ratio 1800, 1 k"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "sense fault into the clamp",
+  "value": 1.7872340425531916,
+  "unit": "mA",
+  "low": null,
+  "high": 5,
+  "ok": true,
+  "note": "10 mA fault current x 1 k, limited by VS"
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "12 V reading at 16 V",
+  "value": 2.8852459016393444,
+  "unit": "V",
+  "low": null,
+  "high": 3.2,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "12 V input and switches",
+  "name": "current per Micro-Fit contact, pump",
+  "value": 5.0,
+  "unit": "A",
+  "low": null,
+  "high": 6.5,
+  "ok": true,
+  "note": "two contacts each way; 8.5 A is the maker's best case, derated for 4 circuits"
+ },
+ {
+  "group": "Supplies",
+  "name": "5 V, lowest",
+  "value": 4.8260942166711915,
+  "unit": "V",
+  "low": 4.75,
+  "high": null,
+  "ok": true,
+  "note": "LMR14030-Q1 0.750 V +-2 %; the display wants 4.75 V"
+ },
+ {
+  "group": "Supplies",
+  "name": "5 V, highest",
+  "value": 5.304529015979815,
+  "unit": "V",
+  "low": null,
+  "high": 5.4,
+  "ok": true,
+  "note": "TCAN1042 and the gate allow 5.5 V"
+ },
+ {
+  "group": "Supplies",
+  "name": "switching frequency",
+  "value": 497.80159664923116,
+  "unit": "kHz",
+  "low": 450,
+  "high": 550,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Supplies",
+  "name": "inductor peak at full load",
+  "value": 1.6952680769947575,
+  "unit": "A",
+  "low": null,
+  "high": 3.5,
+  "ok": true,
+  "note": "1.35 A load, 0.69 A ripple; MWSA1004S 10 uH saturates at 8.5 A, above the chip's current limit"
+ },
+ {
+  "group": "Supplies",
+  "name": "5 V ripple, 3 x 22 uF at half value",
+  "value": 5.254437244811363,
+  "unit": "mV",
+  "low": null,
+  "high": 50,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Supplies",
+  "name": "3.3 V regulator loss",
+  "value": 0.32499999999999996,
+  "unit": "W",
+  "low": null,
+  "high": 0.6,
+  "ok": true,
+  "note": "AP7361C SOT-223: 110 K/W"
+ },
+ {
+  "group": "Supplies",
+  "name": "3.3 V regulator, input over what it needs",
+  "value": 0.85,
+  "unit": "V",
+  "low": 0.2,
+  "high": null,
+  "ok": true,
+  "note": "Schottky 0.45 V, dropout 0.15 V at 0.25 A"
+ },
+ {
+  "group": "Supplies",
+  "name": "sensor regulator, short circuit: junction limited by its own shutdown; PTC trips at",
+  "value": 0.25,
+  "unit": "A",
+  "low": null,
+  "high": 0.5,
+  "ok": true,
+  "note": ""
+ },
+ {
+  "group": "Supplies",
+  "name": "sensor regulator loss, 20 mA from 14.4 V",
+  "value": 0.188,
+  "unit": "W",
+  "low": null,
+  "high": 0.3,
+  "ok": true,
+  "note": "TPS7B6950 SOT-23-5, 210 K/W: 40 K"
+ },
+ {
+  "group": "Supplies",
+  "name": "sensor supply at the connector, 20 mA through a tripped-once PTC",
+  "value": 4.6000000000000005,
+  "unit": "V",
+  "low": 4.5,
+  "high": null,
+  "ok": true,
+  "note": "BSMD1206-010: 1.6 to 15 ohm; the reading is a ratio, so the drop does no harm"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "status line of 3.3 V logic at the pin",
+  "value": 2.255639097744361,
+  "unit": "V",
+  "low": 2.2499999999999996,
+  "high": null,
+  "ok": true,
+  "note": "lowest high level; needs 2.31 V"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "status line at 14.4 V: current into 3.3 V",
+  "value": 3.6000000000000005,
+  "unit": "mA",
+  "low": null,
+  "high": 20,
+  "ok": true,
+  "note": "eleven lines together; the 3.3 V rail draws at least 40 mA"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "buzzer",
+  "value": 2.0,
+  "unit": "s",
+  "low": 1.0,
+  "high": 3.0,
+  "ok": true,
+  "note": "EV.10.7.2; crystal, 1 ms steps"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "watchdog, longest",
+  "value": 21.27659574468085,
+  "unit": "ms",
+  "low": null,
+  "high": 25,
+  "ok": true,
+  "note": "LSI -6 %; then every output is off"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "bit clock error, crystal, ageing included",
+  "value": 30,
+  "unit": "ppm",
+  "low": null,
+  "high": 1000,
+  "ok": true,
+  "note": "250 kbit/s and sample point 85 %, SJW 3 of 20"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "CAN 2 load at 250 kbit/s",
+  "value": 15.86,
+  "unit": "%",
+  "low": null,
+  "high": 30,
+  "ok": true,
+  "note": "torque each 10 ms, speed each 10 ms, sync, heartbeat, voltages each 20 ms"
+ },
+ {
+  "group": "Inputs and timing",
+  "name": "control tick, conversions only",
+  "value": 12.049999999999999,
+  "unit": "% of 1 ms",
+  "low": null,
+  "high": 20,
+  "ok": true,
+  "note": ""
+ }
+]

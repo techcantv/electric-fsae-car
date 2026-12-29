@@ -1,0 +1,87 @@
+no,tube,size_in,rule_size,node_to_node_mm,cut_length_mm,notch_a,notch_b,end_a,end_b,rule,mass_kg
+1,fbh_top,1.000 x 0.065,B,374.6,400.2,"square, capped","square, capped",BTL,BTR,F.3.2.1 front bulkhead,0.387
+2,fbh_bot,1.000 x 0.065,B,374.6,400.2,"square, capped","square, capped",BBL,BBR,front bulkhead,0.387
+3,fbh_side_L,1.000 x 0.065,B,284.6,284.8,fbh_bot,fbh_top,BBL,BTL,front bulkhead,0.275
+4,fbh_side_R,1.000 x 0.065,B,284.6,284.8,fbh_bot,fbh_top,BBR,BTR,front bulkhead,0.275
+5,fbs_low_L,1.000 x 0.065,B,595.1,595.3,fbh_bot + fbh_side_L,fbs_low3_L,BBL,F2BL,bulkhead support lower,0.576
+6,fbs_low_R,1.000 x 0.065,B,595.1,595.3,fbh_bot + fbh_side_R,fbs_low3_R,BBR,F2BR,bulkhead support lower,0.576
+7,fbs_low3_L,1.000 x 0.065,B,140.2,140.2,butt,front_hoop + sis_low_L,F2BL,FHBL,bulkhead support lower,0.136
+8,fbs_low3_R,1.000 x 0.065,B,140.2,140.2,butt,front_hoop + sis_low_R,F2BR,FHBR,bulkhead support lower,0.136
+9,fbs_up_L,1.000 x 0.049,C,597.0,597.1,fbh_side_L,fbs_up3_L,BUL,F2TL,bulkhead support upper,0.443
+10,fbs_up_R,1.000 x 0.049,C,597.0,597.1,fbh_side_R,fbs_up3_R,BUR,F2TR,bulkhead support upper,0.443
+11,fbs_up3_L,1.000 x 0.049,C,131.7,131.8,butt,front_hoop + sis_up_L,F2TL,FHUL,bulkhead support upper,0.098
+12,fbs_up3_R,1.000 x 0.049,C,131.7,131.8,butt,front_hoop + sis_up_R,F2TR,FHUR,bulkhead support upper,0.098
+13,fbs_diag1_L,1.000 x 0.049,C,400.7,398.6,fbh_side_L + fbs_up_L,fbs_low_L + fbs_vert1_L + floor_f1,BUL,F1BL,bulkhead support diagonal,0.296
+14,fbs_diag1_R,1.000 x 0.049,C,400.7,398.6,fbh_side_R + fbs_up_R,fbs_low_R + fbs_vert1_R + floor_f1,BUR,F1BR,bulkhead support diagonal,0.296
+15,fbs_vert1_L,1.000 x 0.049,C,240.0,239.7,fbs_low_L + floor_f1,fbs_up_L,F1BL,F1TL,node,0.178
+16,fbs_vert1_R,1.000 x 0.049,C,240.0,239.7,fbs_low_R + floor_f1,fbs_up_R,F1BR,F1TR,node,0.178
+17,fbs_diag2_L,1.000 x 0.049,C,368.7,366.6,fbs_up_L + fbs_vert1_L,fbs_low3_L + fbs_low_L + fbs_vert2_L + floor_f2,F1TL,F2BL,bulkhead support diagonal,0.272
+18,fbs_diag2_R,1.000 x 0.049,C,368.7,366.6,fbs_up_R + fbs_vert1_R,fbs_low3_R + fbs_low_R + fbs_vert2_R + floor_f2,F1TR,F2BR,bulkhead support diagonal,0.272
+19,fbs_vert2_L,1.000 x 0.049,C,234.8,233.0,fbs_low3_L + fbs_low_L + floor_f2,fbs_up3_L + fbs_up_L,F2BL,F2TL,node,0.173
+20,fbs_vert2_R,1.000 x 0.049,C,234.8,233.0,fbs_low3_R + fbs_low_R + floor_f2,fbs_up3_R + fbs_up_R,F2BR,F2TR,node,0.173
+21,fbs_diag3_L,1.000 x 0.049,C,314.8,314.0,fbs_up3_L + fbs_up_L + fbs_vert2_L,fbs_low3_L + floor_fh + front_hoop + sis_low_L,F2TL,FHBL,bulkhead support diagonal,0.233
+22,fbs_diag3_R,1.000 x 0.049,C,314.8,314.0,fbs_up3_R + fbs_up_R + fbs_vert2_R,fbs_low3_R + floor_fh + front_hoop + sis_low_R,F2TR,FHBR,bulkhead support diagonal,0.233
+23,pedal_cross,1.000 x 0.049,C,378.4,378.4,fbs_low_L,fbs_low_R + floor_x1,PBL,PBR,pedal box mount,0.281
+24,rack_cross,1.000 x 0.049,C,389.8,389.8,fbs_low_L,fbs_low_R + floor_x2,RKL,RKR,steering rack mount,0.289
+25,col_post,1.000 x 0.049,C,241.0,241.2,front_hoop,butt,CT,CB,steering column support,0.179
+26,col_strut,1.000 x 0.049,C,264.7,264.9,damper_front,col_post,CD,CB,steering column support,0.196
+27,floor_f1,1.000 x 0.049,C,385.9,385.9,fbs_low_L,fbs_low_R,F1BL,F1BR,front pickup node,0.286
+28,floor_f2,1.000 x 0.049,C,396.0,396.2,fbs_low3_L + fbs_low_L,fbs_low3_R + fbs_low_R,F2BL,F2BR,front pickup node,0.294
+29,floor_x1,1.000 x 0.049,C,436.1,436.1,fbs_low_R,fbs_diag1_L + fbs_low_L + fbs_vert1_L + floor_f1,PBR,F1BL,floor triangulation,0.323
+30,floor_x2,1.000 x 0.049,C,428.9,426.2,fbs_low_R,fbs_diag2_L + fbs_low3_L + fbs_low_L + fbs_vert2_L + floor_f2,RKR,F2BL,floor triangulation,0.316
+31,fh_brace_L,1.000 x 0.065,B,760.1,760.3,front_hoop,fbh_side_L + fbh_top,FHTL,BTL,F.6.3 front hoop brace,0.735
+32,fh_brace_R,1.000 x 0.065,B,760.1,760.3,front_hoop,fbh_side_R + fbh_top,FHTR,BTR,F.6.3 front hoop brace,0.735
+33,damper_front,1.000 x 0.049,C,393.2,393.2,fbn_v_L + fbn_w_L + fh_brace_L,fbn_v_R + fbn_w_R + fh_brace_R,FBNL,FBNR,damper cross tube,0.292
+34,fbn_v_L,1.000 x 0.049,C,256.0,255.5,fh_brace_L,fbs_diag3_L + fbs_up3_L + fbs_up_L + fbs_vert2_L,FBNL,F2TL,rocker node support,0.189
+35,fbn_v_R,1.000 x 0.049,C,256.0,255.5,fh_brace_R,fbs_diag3_R + fbs_up3_R + fbs_up_R + fbs_vert2_R,FBNR,F2TR,rocker node support,0.189
+36,fbn_w_L,1.000 x 0.049,C,278.9,278.9,fbn_v_L + fh_brace_L,fbs_diag2_L + fbs_up_L + fbs_vert1_L,FBNL,F1TL,rocker node support,0.207
+37,fbn_w_R,1.000 x 0.049,C,278.9,278.9,fbn_v_R + fh_brace_R,fbs_diag2_R + fbs_up_R + fbs_vert1_R,FBNR,F1TR,rocker node support,0.207
+38,sis_low_L,1.000 x 0.120,A (oversize),919.5,910.1,front_hoop,main_hoop,FHBL,MHBL,F.6.4 side impact lower,1.529
+39,sis_low_R,1.000 x 0.120,A (oversize),919.5,910.1,front_hoop,main_hoop,FHBR,MHBR,F.6.4 side impact lower,1.529
+40,sis_up_L,1.000 x 0.120,A (oversize),916.1,906.7,front_hoop,main_hoop,FHUL,MHUL,side impact upper,1.523
+41,sis_up_R,1.000 x 0.120,A (oversize),916.1,906.7,front_hoop,main_hoop,FHUR,MHUR,side impact upper,1.523
+42,sis_diag1_L,1.000 x 0.065,B,500.6,500.7,fbs_up3_L + front_hoop + sis_up_L,belt + sis_low_L,FHUL,LBL,side impact diagonal,0.484
+43,sis_diag1_R,1.000 x 0.065,B,500.6,500.7,fbs_up3_R + front_hoop + sis_up_R,belt + sis_low_R,FHUR,LBR,side impact diagonal,0.484
+44,sis_diag2_L,1.000 x 0.065,B,347.5,346.7,belt + sis_diag1_L + sis_low_L,sis_up_L,LBL,SUL,"side impact diagonal, carries the belt tube",0.335
+45,sis_diag2_R,1.000 x 0.065,B,347.5,346.7,belt + sis_diag1_R + sis_low_R,sis_up_R,LBR,SUR,"side impact diagonal, carries the belt tube",0.335
+46,sis_diag3_L,1.000 x 0.065,B,423.9,413.9,sis_diag2_L + sis_up_L,main_hoop + mhbs_low_L + sis_low_L,SUL,MHBL,"side impact diagonal, battery mount node",0.4
+47,sis_diag3_R,1.000 x 0.065,B,423.9,413.9,sis_diag2_R + sis_up_R,main_hoop + mhbs_low_R + sis_low_R,SUR,MHBR,"side impact diagonal, battery mount node",0.4
+48,floor_fh,1.000 x 0.065,B,480.0,480.2,fbs_low3_L + front_hoop + sis_low_L,fbs_low3_R + front_hoop + sis_low_R,FHBL,FHBR,front hoop base,0.464
+49,belt,1.000 x 0.120,A (oversize),551.6,551.8,sis_low_L,sis_low_R,LBL,LBR,"lap and sub belt tube (Size A, ahead of the 2028 proposal)",0.927
+50,pack_front,1.000 x 0.065,B,573.4,573.6,sis_low_L,sis_low_R,PFL,PFR,battery mount,0.555
+51,floor_x3,1.000 x 0.049,C,658.9,659.1,fbs_diag3_R + fbs_low3_R + floor_fh + front_hoop + sis_low_R,belt + sis_diag1_L + sis_diag2_L + sis_low_L,FHBR,LBL,floor triangulation,0.489
+52,shoulder_bar,1.250 x 0.095,A (oversize),554.1,554.3,main_hoop,main_hoop,SBL,SBR,F.6.5 shoulder harness bar,0.968
+53,sb_brace_L,1.000 x 0.049,C,395.8,385.9,main_hoop + shoulder_bar,cross_r1t + mhbs_up1_L + mhbs_up2_L,SBL,R1TL,shoulder bar bracing,0.286
+54,sb_brace_R,1.000 x 0.049,C,395.8,385.9,main_hoop + shoulder_bar,cross_r1t + mhbs_up1_R + mhbs_up2_R,SBR,R1TR,shoulder bar bracing,0.286
+55,mh_brace_L,1.000 x 0.065,B,998.0,988.6,main_hoop,mhbs_up2_L + rbh_diag + rbh_top + rear_v2_L,MHBRL,R2TL,F.5.9 main hoop brace,0.956
+56,mh_brace_R,1.000 x 0.065,B,998.0,988.6,main_hoop,mhbs_up2_R + rbh_top + rear_v2_R,MHBRR,R2TR,F.5.9 main hoop brace,0.956
+57,mhbs_up1_L,1.000 x 0.065,B,318.7,309.3,main_hoop + sis_up_L,butt,MHUL,R1TL,"brace support upper, battery side protection",0.299
+58,mhbs_up1_R,1.000 x 0.065,B,318.7,309.3,main_hoop + sis_up_R,butt,MHUR,R1TR,"brace support upper, battery side protection",0.299
+59,mhbs_up2_L,1.000 x 0.120,A (oversize),352.6,352.8,mhbs_up1_L,butt,R1TL,R2TL,brace support upper,0.593
+60,mhbs_up2_R,1.000 x 0.120,A (oversize),352.6,352.8,mhbs_up1_R,butt,R1TR,R2TR,brace support upper,0.593
+61,mhbs_low_L,1.000 x 0.065,B,329.7,320.3,main_hoop + sis_low_L,butt,MHBL,R1BL,brace support lower,0.31
+62,mhbs_low_R,1.000 x 0.065,B,329.7,320.3,main_hoop + sis_low_R,butt,MHBR,R1BR,brace support lower,0.31
+63,rail_r_L,1.000 x 0.065,B,350.0,350.2,mhbs_low_L,butt,R1BL,R2BL,rear lower rail,0.339
+64,rail_r_R,1.000 x 0.065,B,350.0,350.2,mhbs_low_R,butt,R1BR,R2BR,rear lower rail,0.339
+65,side_r_diag_L,1.000 x 0.065,B,417.9,404.8,main_hoop + mhbs_up1_L + sis_up_L,cross_r1b + mhbs_low_L + rail_r_L + vert_r1_L,MHUL,R1BL,side protection diagonal,0.391
+66,side_r_diag_R,1.000 x 0.065,B,417.9,404.8,main_hoop + mhbs_up1_R + sis_up_R,cross_r1b + mhbs_low_R + rail_r_R + vert_r1_R,MHUR,R1BR,side protection diagonal,0.391
+67,vert_r1_L,1.000 x 0.049,C,301.9,298.9,cross_r1b + mhbs_low_L + rail_r_L,cross_r1t + mhbs_up1_L + mhbs_up2_L + sb_brace_L,R1BL,R1TL,node,0.222
+68,vert_r1_R,1.000 x 0.049,C,301.9,298.9,cross_r1b + mhbs_low_R + rail_r_R,cross_r1t + mhbs_up1_R + mhbs_up2_R + sb_brace_R,R1BR,R1TR,node,0.222
+69,rear_v1_L,1.000 x 0.049,C,332.8,331.8,cross_r1t + mhbs_up1_L + mhbs_up2_L + sb_brace_L + vert_r1_L,cross_rmb + rail_r_L + rear_v2_L,R1TL,RMBL,brace support triangulation,0.246
+70,rear_v1_R,1.000 x 0.049,C,332.8,331.8,cross_r1t + mhbs_up1_R + mhbs_up2_R + sb_brace_R + vert_r1_R,cross_rmb + rail_r_R + rear_v2_R,R1TR,RMBR,brace support triangulation,0.246
+71,rear_v2_L,1.000 x 0.049,C,334.7,332.0,cross_rmb + rail_r_L,mhbs_up2_L + rbh_diag + rbh_top,RMBL,R2TL,brace support triangulation,0.246
+72,rear_v2_R,1.000 x 0.049,C,334.7,334.8,cross_rmb + rail_r_R,mhbs_up2_R + rbh_top,RMBR,R2TR,brace support triangulation,0.248
+73,vert_r2_L,1.000 x 0.049,C,260.6,260.8,rail_r_L + rbh_low,mh_brace_L + mhbs_up2_L + rbh_diag + rbh_top + rear_v2_L,R2BL,R2TL,F.11.3 rear bulkhead,0.193
+74,vert_r2_R,1.000 x 0.049,C,260.6,260.8,rail_r_R + rbh_diag + rbh_low,mh_brace_R + mhbs_up2_R + rbh_top + rear_v2_R,R2BR,R2TR,F.11.3 rear bulkhead,0.193
+75,pack_rear,1.000 x 0.065,B,589.4,589.6,mhbs_low_L,mhbs_low_R,PRL,PRR,battery mount,0.57
+76,cross_r1b,1.000 x 0.065,B,444.0,444.2,mhbs_low_L + rail_r_L,mhbs_low_R + rail_r_R,R1BL,R1BR,motor and differential mount,0.43
+77,cross_r1t,1.000 x 0.065,B,512.0,512.2,mhbs_up1_L + mhbs_up2_L,mhbs_up1_R + mhbs_up2_R,R1TL,R1TR,motor and differential mount,0.495
+78,cross_rmb,1.000 x 0.065,B,444.0,444.2,rail_r_L,rail_r_R,RMBL,RMBR,differential mount,0.43
+79,rbh_low,1.000 x 0.049,C,444.0,469.6,rail_r_L,rail_r_R + rbh_diag,R2BL,R2BR,rear bulkhead,0.348
+80,rbh_top,1.000 x 0.065,B,480.0,505.6,mhbs_up2_L + rbh_diag,mhbs_up2_R,R2TL,R2TR,"rear bulkhead, damper mount",0.489
+81,rbh_diag,1.000 x 0.049,C,530.1,530.3,rail_r_R,mhbs_up2_L,R2BR,R2TL,rear bulkhead diagonal,0.393
+82,floor_x5,1.000 x 0.049,C,465.5,465.1,cross_r1b + mhbs_low_R + rail_r_R + side_r_diag_R + vert_r1_R,cross_rmb + floor_x4 + rail_r_L + rear_v1_L + rear_v2_L,R1BR,RMBL,floor triangulation,0.345
+83,floor_x4,1.000 x 0.049,C,491.2,491.4,cross_rmb + rail_r_L + rear_v1_L + rear_v2_L,rail_r_R + rbh_diag + rbh_low + vert_r2_R,RMBL,R2BR,floor triangulation,0.364
+84,floor_x6,1.000 x 0.049,C,567.1,566.6,mhbs_low_R + pack_rear,cross_r1b + mhbs_low_L + rail_r_L + side_r_diag_L + vert_r1_L,PRR,R1BL,floor triangulation,0.42
+85,front_hoop,1.000 x 0.120,A (oversize),1655.3,1655.3,square,square,,,"bent, see drawing",2.781
+86,main_hoop,1.250 x 0.095,A (oversize),2694.3,2694.3,square,square,,,"bent, see drawing",4.704

@@ -1,0 +1,13 @@
+partdown 3
+part "Front hoop padding" {
+  material "SFI 45.1 foam" (density: 60 kg/m3)
+  color "#202226"
+  bought
+  designation "Kartek BSR1000P roll bar padding"
+  pad = tube(along: [[-120 mm, 230 mm, 707 mm], [90 mm, 230 mm, 707 mm]], d: 52 mm)
+  bore = cut(along: [[-130 mm, 230 mm, 707 mm], [130 mm, 230 mm, 707 mm]], d: 25.6 mm)
+  post_hole = cut(along: [[0, 230 mm, 660 mm], [0, 230 mm, 707 mm]], d: 26 mm)
+  sketch under on xy(700 mm) { s = rect(260 mm, 60 mm, center: [0, 230 mm]) }
+  open_side = cut(under, depth: 40 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

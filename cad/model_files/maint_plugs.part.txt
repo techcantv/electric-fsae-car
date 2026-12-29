@@ -1,0 +1,14 @@
+partdown 3
+part "Maintenance links" {
+  material "PA12"
+  color "#ff7a00"
+  bought
+  designation "Three keyed 70 mm2 links with Amphenol SurLok Plus 10.3 mm plugs SLPPC70, 300 A, pulled by hand"
+  sketch p0_plan on xy(274.2 mm) { o = rect(38 mm, 70 mm, center: [180 mm, 963.8 mm], corner: 5 mm) }
+  p0 = extrude(p0_plan, 40.6 mm)
+  sketch p1_plan on xy(274.2 mm) { o = rect(38 mm, 70 mm, center: [-180 mm, 963.8 mm], corner: 5 mm) }
+  p1 = extrude(p1_plan, 40.6 mm)
+  sketch p2_plan on xy(274.2 mm) { o = rect(238 mm, 38 mm, center: [0, 1045 mm], corner: 5 mm) }
+  p2 = extrude(p2_plan, 40.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

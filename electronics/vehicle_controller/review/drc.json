@@ -1,0 +1,233 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-28T15:05:57",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "vehicle_controller.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 8.5
+                    },
+                    "uuid": "0e1f5701-b018-48b2-b75b-5f7bb90c53bf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J15",
+                    "pos": {
+                        "x": 116.6,
+                        "y": 56.0
+                    },
+                    "uuid": "0e3dbf3e-2b9f-4a73-bebf-627cf4bfa8c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 14.0,
+                        "y": 8.5
+                    },
+                    "uuid": "1a58b0d6-7e78-4969-9fa4-96d1918dc781"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J11",
+                    "pos": {
+                        "x": 21.0,
+                        "y": 91.5
+                    },
+                    "uuid": "28feace1-4ed6-4e88-a5b9-7006f3f73b1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-1000_2x05_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 73.5,
+                        "y": 91.5
+                    },
+                    "uuid": "3da0929a-3f7c-401b-8d15-a4e5102a1168"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43650-0300_1x03_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 8.5
+                    },
+                    "uuid": "50838baa-25a4-4b3f-8185-cf104bb9432b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-1200_2x06_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 91.5
+                    },
+                    "uuid": "68dc019b-c779-48c3-a889-db79afd28b16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J12",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 91.5
+                    },
+                    "uuid": "7262f553-fddd-4c4c-b50f-79a6041bf659"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43650-0600_1x06_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 30.0
+                    },
+                    "uuid": "76e4e6d3-1af9-47a7-9a46-0820f38b5769"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43650-0500_1x05_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J14",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 8.5
+                    },
+                    "uuid": "9607b1bc-5caa-4497-bb6e-e7267520a7f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-1600_2x08_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 81.2,
+                        "y": 8.5
+                    },
+                    "uuid": "e9746256-4adf-446a-86bc-55c684bc1e4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0600_2x03_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 14.5
+                    },
+                    "uuid": "fe81e9a1-589c-42d5-92b2-26b54e05aac4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Molex_Micro-Fit_3.0_43045-0800_2x04_P3.00mm_Horizontal' does not match copy in library 'Connector_Molex'",
+            "items": [
+                {
+                    "description": "Footprint J13",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 91.5
+                    },
+                    "uuid": "ffe3e27b-ca1a-4db0-a41b-5aca76770747"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

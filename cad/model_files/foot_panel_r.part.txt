@@ -1,0 +1,22 @@
+partdown 3
+part "Footwell side sheet" {
+  material "6061-T6"
+  color "#cfd4d8"
+  made by laser as "6061, 1.0 mm"
+  sketch p on yz(-177.2 mm) {
+    o = polygon([[-331 mm, 128 mm], [104 mm, 128 mm], [104 mm, 352 mm], [-331 mm, 368 mm]], corner: 2 mm)
+    outline = o - circle(d: 43 mm, center: [-62 mm, 185 mm])
+  }
+  sheet = extrude(p, 1 mm)
+  sketch pf on yz(-174.2 mm) { o = polygon([[-471 mm, 151 mm], [-329 mm, 151 mm], [-329 mm, 368 mm], [-471 mm, 372 mm]], corner: 2 mm) }
+  front_sheet = extrude(pf, 1 mm)
+  sketch jn on xy(152 mm) { o = rect(4 mm, 4 mm, center: [-175.2 mm, -330 mm]) }
+  join = extrude(jn, 214 mm)
+  cope_a = cut(along: [[192.965 mm, -170 mm, 137.329 mm], [-192.965 mm, -170 mm, 137.329 mm]], d: 25.6 mm)
+  cope_b = cut(along: [[194.907 mm, -62 mm, 137.202 mm], [-194.907 mm, -62 mm, 137.202 mm]], d: 25.6 mm)
+  cope_c = cut(along: [[189.188 mm, -380 mm, 137.576 mm], [-189.188 mm, -380 mm, 137.576 mm]], d: 25.6 mm)
+  cope_d = cut(along: [[198 mm, 110 mm, 137 mm], [-198 mm, 110 mm, 137 mm]], d: 25.6 mm)
+  cope_e = cut(along: [[-189.188 mm, -380 mm, 137.576 mm], [192.965 mm, -170 mm, 137.329 mm]], d: 25.6 mm)
+  cope_f = cut(along: [[-194.907 mm, -62 mm, 137.202 mm], [198 mm, 110 mm, 137 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

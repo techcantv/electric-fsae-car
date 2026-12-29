@@ -1,0 +1,17 @@
+partdown 3
+part "Bracket rear ur" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 3.2 mm"
+  // plate 1 of the double-shear bracket
+  sketch plate0_plan on xy(-10.4 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [20.466 mm, 38.587 mm]], width: 26 mm) }
+  plate0 = extrude(plate0_plan, 3.2 mm)
+  // plate 2 of the double-shear bracket
+  sketch plate1_plan on xy(7.2 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [27.034 mm, 37.236 mm]], width: 26 mm) }
+  plate1 = extrude(plate1_plan, 3.2 mm)
+  // the bolt passes through both plates
+  bolt_hole = hole(xy(40 mm), at: [0, 0], d: 8 mm)
+  // fits the frame tube
+  cope = cut(along: [[-60.002 mm, 55.147 mm, -224.407 mm], [62.983 mm, 29.837 mm, 105.123 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

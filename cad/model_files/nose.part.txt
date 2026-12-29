@@ -1,0 +1,18 @@
+partdown 3
+part "Nose cone" {
+  material "glass fibre and epoxy" (density: 1750 kg/m3)
+  color "#f2f3f4"
+  made by layup as "Glass fibre, two layers, meant to crush"
+  sketch n0 on xz(505 mm) { o = rect(428 mm, 358 mm, center: [0, 291 mm], corner: 58 mm) }
+  sketch n1 on xz(609 mm) { o = rect(392 mm, 308 mm, center: [0, 276 mm], corner: 60 mm) }
+  sketch n2 on xz(729 mm) { o = rect(320 mm, 226 mm, center: [0, 263 mm], corner: 62 mm) }
+  sketch n3 on xz(801 mm) { o = rect(224 mm, 144 mm, center: [0, 258 mm], corner: 60 mm) }
+  outside = loft([n0, n1, n2, n3])
+  front_edge = fillet(edges(outside.end, outside.sides), 40 mm)
+  sketch m0 on xz(503 mm) { o = rect(423 mm, 353 mm, center: [0, 291 mm], corner: 56 mm) }
+  sketch m1 on xz(609 mm) { o = rect(387 mm, 303 mm, center: [0, 276 mm], corner: 58 mm) }
+  sketch m2 on xz(729 mm) { o = rect(315 mm, 221 mm, center: [0, 263 mm], corner: 60 mm) }
+  sketch m3 on xz(797 mm) { o = rect(217 mm, 137 mm, center: [0, 258 mm], corner: 56 mm) }
+  hollow = cut(loft: [m0, m1, m2, m3])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

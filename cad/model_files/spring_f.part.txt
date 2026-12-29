@@ -1,0 +1,10 @@
+partdown 3
+part "Spring" {
+  material "spring steel" (density: 7850 kg/m3)
+  color "#1f4e9e"
+  bought
+  mass 250 g
+  designation "Hyperco FSAE spring, 200 lb/in front, 250 lb/in rear"
+  coil = tube(along: helix(d: 44 mm, pitch: 17 mm, turns: 6.15, about: place(origin: [25 mm, 0, 0], z: [1, 0, 0], x: [0, 1, 0])), d: 6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

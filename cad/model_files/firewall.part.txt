@@ -1,0 +1,35 @@
+partdown 3
+part "Firewall" {
+  material "6061-T6"
+  color "#cfd4d8"
+  made by laser then bend as "6061 or 5052, 1.0 mm, overlapped, sealed with grommets, grounded"
+  // folded sheet: in front of the battery and over it, out to both side panels
+  sketch side on yz(-318 mm) { s = stroke([[750 mm, 64.5 mm], [752.5 mm, 238 mm], [795 mm, 349.5 mm], [1171.5 mm, 349.5 mm]], width: 1.02 mm) }
+  sheet = extrude(side, 636 mm)
+  sketch plan on xy(400 mm) { o = polygon([[-299 mm, 740 mm], [299 mm, 740 mm], [313 mm, 1172 mm], [-313 mm, 1172 mm]]) }
+  trim = cut(plan, outside: true)
+  // sealed slots for the two upper battery mounts
+  sketch slots on xy(360 mm) { s = rect(48 mm, 74 mm, center: [290 mm, 840 mm]) + rect(48 mm, 74 mm, center: [-290 mm, 840 mm]) }
+  mount_slots = cut(slots, depth: 20 mm)
+  // upright part behind the main hoop, up to the height of the helmet's lower edge + 100 mm
+  sketch up on xz(-1171 mm) { o = polygon([[-312 mm, 345 mm], [312 mm, 345 mm], [262 mm, 836 mm], [-262 mm, 836 mm]], corner: 6 mm) }
+  wall = extrude(up, 1.02 mm)
+  cope_c0 = cut(along: [[294.655 mm, 835 mm, 365 mm], [298.076 mm, 1146 mm, 365 mm]], d: 26 mm)
+  cope_c1 = cut(along: [[294.655 mm, 835 mm, 365 mm], [320 mm, 1146 mm, 78 mm]], d: 26 mm)
+  cope_c2 = cut(along: [[286.725 mm, 765 mm, 78 mm], [320 mm, 1146 mm, 78 mm]], d: 26 mm)
+  cope_c3 = cut(along: [[275.808 mm, 640 mm, 78 mm], [286.725 mm, 765 mm, 78 mm]], d: 26 mm)
+  cope_c4 = cut(along: [[275.808 mm, 640 mm, 78 mm], [294.655 mm, 835 mm, 365 mm]], d: 26 mm)
+  cope_m0 = cut(along: [[-294.655 mm, 835 mm, 365 mm], [-298.076 mm, 1146 mm, 365 mm]], d: 26 mm)
+  cope_m1 = cut(along: [[-294.655 mm, 835 mm, 365 mm], [-320 mm, 1146 mm, 78 mm]], d: 26 mm)
+  cope_m2 = cut(along: [[-286.725 mm, 765 mm, 78 mm], [-320 mm, 1146 mm, 78 mm]], d: 26 mm)
+  cope_m3 = cut(along: [[-275.808 mm, 640 mm, 78 mm], [-286.725 mm, 765 mm, 78 mm]], d: 26 mm)
+  cope_m4 = cut(along: [[-275.808 mm, 640 mm, 78 mm], [-294.655 mm, 835 mm, 365 mm]], d: 26 mm)
+  cope_s1 = cut(along: [[277.069 mm, 1146 mm, 640 mm], [256 mm, 1460 mm, 400 mm]], d: 26.2 mm)
+  cope_s2 = cut(along: [[-277.069 mm, 1146 mm, 640 mm], [-256 mm, 1460 mm, 400 mm]], d: 26.2 mm)
+  cope_u1 = cut(along: [[298.076 mm, 1146 mm, 365 mm], [256 mm, 1460 mm, 400 mm]], d: 26.2 mm)
+  cope_v1 = cut(along: [[298.076 mm, 1146 mm, 365 mm], [222 mm, 1460 mm, 100 mm]], d: 26.2 mm)
+  cope_v2 = cut(along: [[-298.076 mm, 1146 mm, 365 mm], [-222 mm, 1460 mm, 100 mm]], d: 26.2 mm)
+  cope_u2 = cut(along: [[-298.076 mm, 1146 mm, 365 mm], [-256 mm, 1460 mm, 400 mm]], d: 26.2 mm)
+  cope_mh = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.35 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

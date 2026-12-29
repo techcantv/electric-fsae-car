@@ -1,0 +1,14 @@
+partdown 3
+part "Tube rbh diag" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // rear bulkhead diagonal
+  pipe = tube(along: [[-221.129 mm, 1810 mm, 100.49 mm], [239.129 mm, 1810 mm, 359.51 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit mhbs_up2_L
+  notch_0 = cut(along: [[256.023 mm, 1459.504 mm, 400.057 mm], [239.977 mm, 1810.496 mm, 359.943 mm]], d: 25.7 mm)
+  // notch to fit rail_r_R
+  notch_1 = cut(along: [[-222 mm, 1459.5 mm, 100 mm], [-222 mm, 1810.5 mm, 100 mm]], d: 25.87 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

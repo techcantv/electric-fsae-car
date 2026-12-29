@@ -1,0 +1,14 @@
+partdown 3
+part "Tube col strut" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // steering column support
+  pipe = tube(along: [[0, 0.869 mm, 596.608 mm], [0, 229.131 mm, 466.495 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit col_post
+  notch_0 = cut(along: [[0, 230 mm, 707.5 mm], [0, 230 mm, 465.5 mm]], d: 25.7 mm)
+  // notch to fit damper_front
+  notch_1 = cut(along: [[197.093 mm, 0, 597.103 mm], [-197.093 mm, 0, 597.103 mm]], d: 25.87 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

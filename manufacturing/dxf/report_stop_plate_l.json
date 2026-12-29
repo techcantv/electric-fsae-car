@@ -1,0 +1,99 @@
+[
+ {
+  "part": "stop_plate_l",
+  "n": 1,
+  "thickness": 3.0,
+  "size": [
+   74.0,
+   70.0
+  ],
+  "ratio": 1.089
+ },
+ {
+  "part": "switch_panel",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "tab_front_lf",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   39.3,
+   26.3
+  ],
+  "ratio": 0.975
+ },
+ {
+  "part": "tab_front_lf",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   40.4,
+   26.3
+  ],
+  "ratio": 0.979
+ },
+ {
+  "part": "tab_front_lr",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   38.5,
+   26.6
+  ],
+  "ratio": 0.983
+ },
+ {
+  "part": "tab_front_lr",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   32.4,
+   26.5
+  ],
+  "ratio": 0.993
+ },
+ {
+  "part": "tab_front_rocker",
+  "n": 1,
+  "thickness": 4.8,
+  "size": [
+   58.2,
+   47.3
+  ],
+  "ratio": 0.983
+ },
+ {
+  "part": "tab_front_rocker",
+  "n": 2,
+  "thickness": 4.8,
+  "size": [
+   46.5,
+   44.3
+  ],
+  "ratio": 0.98
+ },
+ {
+  "part": "tab_front_uf",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   51.1,
+   54.0
+  ],
+  "ratio": 0.994
+ },
+ {
+  "part": "tab_front_uf",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   41.9,
+   52.3
+  ],
+  "ratio": 0.973
+ }
+]

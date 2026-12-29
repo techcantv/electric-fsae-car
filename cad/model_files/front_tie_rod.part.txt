@@ -1,0 +1,16 @@
+partdown 3
+part "Front tie rod" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#22262b"
+  made by saw then weld as "Welded tube link"
+  designation "4130 tube 5/8 x 0.058 in"
+  // 4130 tube with threaded weld-in ends
+  rod = tube(along: [[247.44 mm, -63.676 mm, 186.117 mm], [544.06 mm, -78.324 mm, 195.883 mm]], d: 15.875 mm, wall: 1.47 mm)
+  end_a = tube(along: [[244.446 mm, -63.528 mm, 186.019 mm], [263.412 mm, -64.465 mm, 186.643 mm]], d: 13.6 mm, wall: 2.6 mm)
+  end_b = tube(along: [[528.088 mm, -77.535 mm, 195.357 mm], [547.054 mm, -78.472 mm, 195.981 mm]], d: 13.6 mm, wall: 2.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ti = place(origin: [213.5 mm, -62 mm, 185 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame to_ = place(origin: [578 mm, -80 mm, 197 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame s_re_front_ti = place(origin: [213.5 mm, -62 mm, 185 mm], z: [-0.032824, 0.001621, 0.99946], x: [0.998243, -0.049296, 0.032864])
+  frame s_re_to_front = place(origin: [578 mm, -80 mm, 197 mm], z: [-0.032824, 0.001621, 0.99946], x: [-0.998243, 0.049296, -0.032864])
+}

@@ -1,0 +1,16 @@
+partdown 3
+part "Motor controller" {
+  material "6061-T6"
+  color "#23262a"
+  bought
+  mass 6200 g
+  designation "Sevcon Gen4 Size 6 634A85203 on a liquid cold plate"
+  sketch plate_plan on xy(411.2 mm) { o = rect(305 mm, 170 mm, center: [84.5 mm, 1283 mm], corner: 4 mm) }
+  plate = extrude(plate_plan, 14.8 mm)
+  sketch case_plan on xy(426 mm) { o = rect(305 mm, 170 mm, center: [84.5 mm, 1283 mm], corner: 8 mm) }
+  case = extrude(case_plan, 71 mm)
+  sketch t on case.top { o = circle(d: 20 mm, center: [18 mm, 1346 mm]) + circle(d: 20 mm, center: [51 mm, 1346 mm]) + circle(d: 20 mm, center: [84 mm, 1346 mm]) + circle(d: 20 mm, center: [117 mm, 1346 mm]) + circle(d: 20 mm, center: [150 mm, 1346 mm]) }
+  studs = extrude(t, 14 mm)
+  color studs "#c77b3a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

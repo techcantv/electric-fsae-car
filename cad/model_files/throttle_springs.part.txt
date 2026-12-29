@@ -1,0 +1,15 @@
+partdown 3
+part "Two throttle return springs" {
+  material "spring steel" (density: 7850 kg/m3)
+  color "#1f4e9e"
+  bought
+  designation "Two extension springs, each strong enough alone, on two separate anchors"
+  horn = tube(along: [[-91.7 mm, -364 mm, 323.376 mm], [-35.7 mm, -364 mm, 323.376 mm]], d: 6 mm)
+  spring_0 = tube(along: helix(d: 9 mm, pitch: 3 mm, turns: 26, about: place(origin: [-89.7 mm, -347.198 mm, 298.523 mm], z: [0, 0.560074, -0.828443], x: [1, 0, 0])), d: 1.4 mm)
+  hook_0a = tube(along: [[-89.7 mm, -364 mm, 323.376 mm], [-85.2 mm, -346.638 mm, 297.695 mm]], d: 1.4 mm)
+  hook_0b = tube(along: [[-85.2 mm, -304.072 mm, 234.733 mm], [-89.7 mm, -268 mm, 181.376 mm]], d: 1.4 mm)
+  spring_1 = tube(along: helix(d: 9 mm, pitch: 3 mm, turns: 26, about: place(origin: [-37.7 mm, -347.198 mm, 298.523 mm], z: [0, 0.560074, -0.828443], x: [1, 0, 0])), d: 1.4 mm)
+  hook_1a = tube(along: [[-37.7 mm, -364 mm, 323.376 mm], [-33.2 mm, -346.638 mm, 297.695 mm]], d: 1.4 mm)
+  hook_1b = tube(along: [[-33.2 mm, -304.072 mm, 234.733 mm], [-37.7 mm, -268 mm, 181.376 mm]], d: 1.4 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

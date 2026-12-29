@@ -1,0 +1,227 @@
+[
+ {
+  "rule": "V.1.2",
+  "what": "wheelbase mm",
+  "value": 1600.0,
+  "limit": ">= 1525",
+  "ok": true
+ },
+ {
+  "rule": "V.1.3.2",
+  "what": "track ratio",
+  "value": 0.983,
+  "limit": ">= 0.75",
+  "ok": true
+ },
+ {
+  "rule": "V.1.4.2",
+  "what": "ground to lower side tube mm",
+  "value": 65.3,
+  "limit": "<= 75 (should), 90 (must)",
+  "ok": true
+ },
+ {
+  "rule": "V.1.3.1",
+  "what": "static tip angle with a 102 kg driver, deg",
+  "value": 61.6,
+  "limit": "> 60, before tyre and spring give",
+  "ok": true
+ },
+ {
+  "rule": "F.6.4.4",
+  "what": "top of upper side tube above bottom of lower, at FHU",
+  "value": 312.4,
+  "limit": "290-345",
+  "ok": true
+ },
+ {
+  "rule": "F.6.4.4",
+  "what": "top of upper side tube above bottom of lower, at MHU",
+  "value": 312.4,
+  "limit": "290-345",
+  "ok": true
+ },
+ {
+  "rule": "F.11.3",
+  "what": "rear bulkhead top above bottom of lower side tube",
+  "value": 307.4,
+  "limit": "290-345",
+  "ok": true
+ },
+ {
+  "rule": "F.5.9.4",
+  "what": "brace joint below main hoop top mm",
+  "value": 140.9,
+  "limit": "<= 160",
+  "ok": true
+ },
+ {
+  "rule": "F.5.9.5",
+  "what": "main hoop to brace angle deg",
+  "value": 41.9,
+  "limit": ">= 30",
+  "ok": true
+ },
+ {
+  "rule": "F.5.8.3",
+  "what": "main hoop lean, side view",
+  "value": 0.0,
+  "limit": "< 10",
+  "ok": true
+ },
+ {
+  "rule": "F.5.8.4",
+  "what": "main hoop legs apart inside mm",
+  "value": 608.25,
+  "limit": ">= 380",
+  "ok": true
+ },
+ {
+  "rule": "F.5.2.1",
+  "what": "bend radius / tube OD, front and main hoop",
+  "value": [
+   3.25,
+   3.53
+  ],
+  "limit": ">= 3",
+  "ok": true
+ },
+ {
+  "rule": "F.6.3",
+  "what": "front hoop brace below hoop top mm",
+  "value": 39.7,
+  "limit": "<= 50",
+  "ok": true
+ },
+ {
+  "rule": "F.8.4.3",
+  "what": "front bulkhead outside mm",
+  "value": [
+   400.0,
+   310.0
+  ],
+  "limit": "<= 400 x 350 without a diagonal",
+  "ok": true
+ },
+ {
+  "rule": "F.6.2.3",
+  "what": "bulkhead support upper member below bulkhead top mm",
+  "value": 37.3,
+  "limit": "<= 50",
+  "ok": true
+ },
+ {
+  "rule": "F.8.5.6",
+  "what": "attenuator bottom leading edge above lower side tube mm",
+  "value": 164.3,
+  "limit": "<= 175",
+  "ok": true
+ },
+ {
+  "rule": "F.5.6.4a",
+  "what": "helmet below the hoop-to-hoop line mm",
+  "value": 55.4,
+  "limit": ">= 50",
+  "ok": true
+ },
+ {
+  "rule": "F.8.6.3",
+  "what": "pedal box frame and pedal at full travel to the bulkhead tube mm",
+  "value": 32.3,
+  "limit": ">= 25 (maker drawing 6057: frame 97 mm ahead of the pad face at y=-330)",
+  "ok": true
+ },
+ {
+  "rule": "T.2.8.6",
+  "what": "space helmet to main hoop for the 38 mm pad + plate mm",
+  "value": 54.4,
+  "limit": "48-95",
+  "ok": true
+ },
+ {
+  "rule": "T.2.6.1",
+  "what": "shoulder belt angle down to the bar deg",
+  "value": 6.2,
+  "limit": "-10..20",
+  "ok": true
+ },
+ {
+  "rule": "T.2.5.4",
+  "what": "lap belt angle deg",
+  "value": 58.8,
+  "limit": "45-65 upright",
+  "ok": true
+ },
+ {
+  "rule": "F.5.7.4",
+  "what": "front hoop top mm / wheel top",
+  "value": [
+   720,
+   675
+  ],
+  "limit": "hoop above wheel",
+  "ok": true
+ },
+ {
+  "rule": "T.1.1",
+  "what": "cockpit opening template side margin mm",
+  "value": 6.0,
+  "limit": "> 0",
+  "ok": true
+ },
+ {
+  "rule": "T.1.1",
+  "what": "template height above the lowest cockpit point mm",
+  "value": 287.4,
+  "limit": "<= 320",
+  "ok": true
+ },
+ {
+  "rule": "T.1.2",
+  "what": "internal template: half width inside lower rails mm",
+  "value": 180.3,
+  "limit": ">= 175",
+  "ok": true
+ },
+ {
+  "rule": "T.1.2",
+  "what": "template top over the rack vs front cross tube bottom mm",
+  "value": [
+   557,
+   584
+  ],
+  "limit": "fits",
+  "ok": true
+ },
+ {
+  "rule": "F.11.2",
+  "what": "battery top vs top of upper side tube mm",
+  "value": [
+   322.0,
+   378
+  ],
+  "limit": "covered by the side structure",
+  "ok": true
+ },
+ {
+  "rule": "T.1.1",
+  "what": "battery top below the opening template level mm",
+  "value": [
+   322.0,
+   353
+  ],
+  "limit": "below",
+  "ok": true
+ },
+ {
+  "rule": "EV.5.1.1",
+  "what": "module voltage V, energy MJ, mass kg",
+  "value": [
+   25.2,
+   5.72,
+   7.5
+  ],
+  "limit": "<= 120, 6, 12",
+  "ok": true
+ }
+]

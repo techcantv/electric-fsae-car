@@ -1,0 +1,12 @@
+partdown 3
+part "Tube shoulder bar" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.250 x 0.095 in"
+  // F.6.5 shoulder harness bar
+  pipe = tube(along: [[276.069 mm, 1146 mm, 640 mm], [-276.069 mm, 1146 mm, 640 mm]], d: 31.75 mm, wall: 2.413 mm)
+  // notch to fit main_hoop
+  notch_0 = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.05 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

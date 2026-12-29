@@ -1,0 +1,19 @@
+partdown 3
+part "Dash panel" {
+  material "6061-T6"
+  color "#25282c"
+  made by laser
+  designation "Panel with 4.3 in serial display, BMS and IMD lamps, start button"
+  sketch p on xz(-262 mm) { o = rect(150 mm, 92 mm, center: [0, 636 mm], corner: 10 mm) }
+  panel = extrude(p, 6 mm)
+  sketch s on panel.back { o = rect(106 mm, 58 mm, center: [0, 642 mm], corner: 3 mm) }
+  screen = extrude(s, 1.5 mm)
+  sketch l on panel.back { o = circle(d: 8 mm, center: [-62 mm, 602 mm]) + circle(d: 8 mm, center: [-45 mm, 602 mm]) }
+  lamps = extrude(l, 4 mm)
+  sketch b on panel.back { o = circle(d: 18 mm, center: [48 mm, 603 mm]) }
+  start = extrude(b, 9 mm)
+  color screen "#2e6f9e"
+  color lamps "#ff2a1f"
+  color start "#27a34a"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,82 @@
+{
+ "title": "Rear upright",
+ "format": "5.160",
+ "target": 2,
+ "body": "upright_rear_l",
+ "inputs": [],
+ "partMaterial": "7075-T6",
+ "madeFor": {
+  "loads": "source=d1st93212166136261;axis=z;parts=04cc8,1,0 0e734,4,0 0ohjz,1,0 0pd2c,2,0 154gh,2,0 194xj,1,0 1lqch,2,0 1pfnq,1,0 29d8r,1,0 2brj4,1,0 2c79n,1,0 2c9rm,1,0 2cxaa,2,0 2d6a8,1,0 2exv5,1,0 2xjr6,2,0 33i8q,2,0 3awcp,1,0 3cqma,4,1 3vmgz,1,0 3xlo1,1,0 3xylz,2,0 4kb7k,4,0 4ogbp,4,1 4r43o,2,0 4zuvz,1,0 5613e,2,0 5dg2y,1,0 5eczf,1,0 5gjkq,1,0 5rgak,1,0 5sljz,1,0 5zqzx,1,0 6uh0x,1,0 6yjon,1,0 6z4cd,2,0 7g02g,1,0 7hf1q,2,0 7n3ye,1,0 7xmhv,2,0 8c6ls,1,0 8lw59,1,0 8nox5,2,0 8rcy7,2,1 8uwoj,2,0 91u6f,2,0 93nk2,1,0 944ol,1,0 9a93x,1,0 9v0yo,2,0 9wtg7,1,0 9z53s,1,0 9zqhe,2,0 a5v8w,2,0 al1va,4,0 b6s6i,1,0 bg6mn,1,0 danvl,1,0 dhrap,1,0 djv3y,2,0 dn0lp,2,0 dwt7t,1,0 eqj8x,1,0 ev25o,1,0 f0qzb,1,0 f7t4g,1,0 f8fht,1,0 fdl1j,2,0 fkjxm,8,0 fyvaa,1,0 g6yl5,2,0 g91i7,1,0 gefmq,18,0 ghcer,2,0 gjnd7,2,0 gkhcv,4,0 h02f4,1,0 h27nr,2,0 h34ho,1,0 h5dis,2,0 iaju6,1,0 id4jv,4,0 ikenw,1,0 iqfqm,2,0 iw8oc,1,0 iz98m,1,0 j2cmf,8,2 jcxed,1,0 jmn69,4,0 jmvxd,2,0 jolqu,32,2 jvv69,2,0 kfey7,1,0 l2dan,2,0 l4mcf,1,0 lb1p9,1,0 lhjos,2,0 lxz29,1,0 m3xk6,2,0 mah08,1,0 mfx1l,1,0 mmtio,1,0 mqyj3,4,1 nbvqg,1,0 nd7tf,1,0 nftpb,1,0 njqpa,1,0 ns4ga,1,0 o0h3p,2,0 o5m9x,1,0 ot4x1,2,0 pd4gl,2,0 pdhrh,1,0 pr3yx,1,0 pt6ir,1,0 ptyi3,2,0 qbc93,1,0 qelyr,1,0 qhjqt,2,0 qydsw,2,0 r084o,2,1 r0ufn,1,0 r9pga,2,0 rfz6d,3,0 rkfw3,1,0 rlkub,1,0 rro9g,1,0 ryxuy,1,0 sma2i,2,0 spix8,2,0 sykml,1,0 t05f9,1,0 t6zno,1,0 tcgj7,1,0 tetp1,1,0 tkqhw,1,0 tmako,1,0 tno38,1,0 tox6r,1,0 tp907,8,2 tq41s,1,0 tsgrm,2,0 tty5i,16,1 txfns,2,0 u1l37,1,0 u5iz7,1,0 u7jd2,2,0 uefep,2,0 ulvr0,1,0 uojy0,4,0 uonbt,1,0 utdc9,2,0 uumg9,1,0 v3weq,1,0 v9m23,1,0 vlobb,2,0 vpu2m,2,1 vref1,1,0 vz3gq,4,1 w15ie,1,0 w3ryk,1,0 w5ipx,1,0 wvnjw,1,0 wwgz4,1,0 x1n5f,1,0 x7wfd,1,0 xc5mn,2,1 xogg9,1,0 xrm5c,1,0 y2u18,1,0 y97tx,1,0 yecl9,1,0 yg213,1,0 yvvwt,2,0 yw14c,4,1 yzhoc,2,0 z5ukr,1,0 z81bs,1,0 z8zzb,1,0 zik7g,1,0 zkovy,1,0 zobfe,1,0 zy6ud,2,0;3cqma:contact=547,597,596.8,597 1505,1701.9,1505,1511.1 121,397,230,290;4ogbp:contact=547,597,560.5,575.5 1505,1701.9,1680.5,1695.5 121,397,144,192;8rcy7:contact=547,597,552.5,593.5 1505,1701.9,1552.8,1647.2 121,397,212.8,307.2;j2cmf:contact=547,597,551.8,560.8,572.2,581.2 1505,1701.9,1589.8,1589.8,1610.2,1610.2 121,397,131.1,363.1,154.9,386.9;jolqu:contact=547,597,547,547,555.7,582.1 1505,1701.9,1613.4,1674.1,1653.8,1701.9 121,397,156.3,161.4,175.6,213.9;mqyj3:contact=547,597,547,597 1505,1701.9,1505,1701.9 121,397,121,397;r084o:contact=547,597,547,577.1 1505,1701.9,1505,1687.6 121,397,334.2,383.7;tp907:contact=547,597,553.5,562.5,570.5,579.5 1505,1701.9,1591.5,1591.5,1608.5,1608.5 121,397,121,342,176,397;tty5i:contact=547,597,547,559.5 1505,1701.9,1604.4,1651.3 121,397,161.4,182.6;vpu2m:contact=547,597,547,597 1505,1701.9,1541.3,1658.7 121,397,201.3,318.7;vz3gq:contact=547,597,547,597 1505,1701.9,1505,1701.9 121,397,121,397;xc5mn:contact=547,597,547,586.1 1505,1701.9,1505,1701.9 121,397,130.7,181;yw14c:contact=547,597,567.1,597 1505,1701.9,1505,1531 121,397,214,306;mqyj3:material=6061-T6;vz3gq:material=rubber;vpu2m:material=4340 steel;8rcy7:material=bearing steel;r084o:layout=112000,438.1,0,1586.8,359,50,196.9,276;xc5mn:layout=151000,432,0,1606.9,155.8,50,196.9,276;tp907:layout=8570,990.3,0,800,259,50,196.9,276;4ogbp:layout=2880,1053.6,0,804,182,50,196.9,276;mqyj3:layout=484000,997,0,800,260,50,196.9,276;vz3gq:layout=1080000,997,0,800,260,50,196.9,276;#=wk1e6u",
+  "touches": "0=1;0:mqyj3=1;0:vz3gq=1;0:vpu2m=1;0:8rcy7=1;1=1;1:mqyj3=1;1:vz3gq=1;1:vpu2m=1;1:8rcy7=1;2=1;2:tp907=1;2:mqyj3=1;2:vz3gq=1;3=1;3:r084o=1;3:tp907=1;3:mqyj3=1;3:vz3gq=1;4=1;4:xc5mn=1;4:tp907=1;4:mqyj3=1;4:vz3gq=1;5=1;5:tp907=1;5:mqyj3=1;5:vz3gq=1;6=1;6:xc5mn=0.76;6:4ogbp=1;6:mqyj3=1;6:vz3gq=1;7=1;7:xc5mn=1;7:4ogbp=1;7:mqyj3=1;7:vz3gq=1",
+  "strength": "formed=;settings=1o5yncp;layers=",
+  "answer": "source=d1st93212166136261;axis=z;solid=4274657084;strength=1972152198;up=[0,0,1];asked=2562379822;seconds=4"
+ },
+ "partBox": [
+  [547,1505,121],
+  [597,1702,397]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Bearing outside",
+   "faces": [
+    "cup_out hole [-1,0,0] from [574.5,1552.77,212.77] to [588,1647.23,307.23] 0t7z-lpm3-45-@k0j0"
+   ]
+  },
+  {
+   "name": "Bearing inside",
+   "faces": [
+    "cup_in hole [-1,0,0] from [558,1552.77,212.77] to [571.5,1647.23,307.23] 0t7z-lpm3-45-@vg5b"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Upper joint top",
+   "faces": [
+    "up_bolt hole [0,0,-1] from [557.2,1595.2,387] to [566.8,1604.8,397] 0t7z-bt4j-314-w80m-@acsy"
+   ],
+   "force": ["-928 N",0,"-121 N"],
+   "supports": false
+  },
+  {
+   "name": "Upper joint bottom",
+   "faces": [
+    "up_bolt hole [0,0,-1] from [557.2,1595.2,353] to [566.8,1604.8,363] 0t7z-m3x4-314-w80m-@acsy"
+   ],
+   "force": ["-928 N",0,"-121 N"],
+   "supports": false
+  },
+  {
+   "name": "Lower joint top",
+   "faces": [
+    "low_bolt hole [0,0,-1] from [566.2,1595.2,155] to [575.8,1604.8,165] 0t7z-bt4j-314-m2gm-@nsv1"
+   ],
+   "force": ["2570 N",0,"-845 N"],
+   "supports": false
+  },
+  {
+   "name": "Lower joint bottom",
+   "faces": [
+    "low_bolt hole [0,0,-1] from [566.2,1595.2,121] to [575.8,1604.8,131] 0t7z-m3x4-314-m2gm-@nsv1"
+   ],
+   "force": ["2570 N",0,"-845 N"],
+   "supports": false
+  },
+  {
+   "name": "Tie rod top",
+   "faces": [
+    "to_bolt hole [0,0,-1] from [564,1684,175.6] to [572,1692,185] 0t7z-bt4j-314-mjvt-@q9w6"
+   ],
+   "supports": false
+  },
+  {
+   "name": "Tie rod bottom",
+   "faces": [
+    "to_bolt hole [0,0,-1] from [564,1684,153] to [572,1692,162.4] 0t7z-m3x4-314-mjvt-@q9w6"
+   ],
+   "supports": false
+  }
+ ]
+}

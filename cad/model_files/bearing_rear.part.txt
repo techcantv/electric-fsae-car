@@ -1,0 +1,12 @@
+partdown 3
+part "Rear wheel bearings" {
+  material "bearing steel" (density: 7850 kg/m3)
+  color "#b5bac0"
+  bought
+  designation "2 x Timken L610549 / L610510, in the hub kit"
+  sketch half on xy { a = polygon([[-15.5 mm, 47.229 mm], [-0.417 mm, 47.229 mm], [3.55 mm, 41.347 mm], [3.55 mm, 31.75 mm], [-13.8 mm, 31.75 mm], [-15.5 mm, 38.716 mm]]) }
+  outer_row = revolve(half, axis: x)
+  sketch half2 on xy { b = polygon([[-18.5 mm, 47.229 mm], [-33.583 mm, 47.229 mm], [-37.55 mm, 41.347 mm], [-37.55 mm, 31.75 mm], [-20.2 mm, 31.75 mm], [-18.5 mm, 38.716 mm]]) }
+  inner_row = revolve(half2, axis: x)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

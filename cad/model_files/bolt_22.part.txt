@@ -1,0 +1,16 @@
+partdown 3
+part "Bolt AN5 x 22" {
+  material "alloy steel" (density: 7850 kg/m3)
+  color "#b9b08a"
+  bought
+  designation "AN5 bolt, 22 mm grip class, MS21042-5 all-metal lock nut"
+  sketch hexh on xy(13.0 mm) { h = ngon(6, across: 12.7 mm) }
+  head = extrude(hexh, 5 mm)
+  sketch wash on xy(11.0 mm) { w = circle(d: 15 mm) }
+  washer = extrude(wash, 2 mm)
+  sketch rod on xy(-20.0 mm) { s = circle(d: 7.94 mm) }
+  shank = extrude(rod, 32.0 mm)
+  sketch nutp on xy(-11.0 mm) { n = ngon(6, across: 12.7 mm) }
+  nut = extrude(nutp, 7 mm, down: true)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

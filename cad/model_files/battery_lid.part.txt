@@ -1,0 +1,16 @@
+partdown 3
+part "Battery lid" {
+  material "5052-H32"
+  color "#aeb6bd"
+  made by laser
+  designation "Bolted lid, M5 with all-metal lock nuts"
+  sketch lid_plan on xy(318.8 mm) { o = rect(540 mm, 380 mm, center: [0, 996 mm], corner: 6 mm) }
+  lid = extrude(lid_plan, 3.2 mm)
+  sketch label_plan on lid.top { t = polygon([[-60 mm, 945 mm], [60 mm, 945 mm], [0, 1049 mm]], corner: 6 mm) }
+  label = extrude(label_plan, 0.4 mm)
+  sketch bolt_plan on label.end { z = polygon([[8 mm, 1023 mm], [-14 mm, 983 mm], [-2 mm, 983 mm], [-8 mm, 957 mm], [14 mm, 995 mm], [3 mm, 995 mm]]) }
+  mark = extrude(bolt_plan, 0.2 mm)
+  color label "#f7c600"
+  color mark "#111111"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

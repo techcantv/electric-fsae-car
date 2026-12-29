@@ -1,0 +1,17 @@
+partdown 3
+part "Steering wheel" {
+  material "6061-T6"
+  color "#33373c"
+  bought
+  mass 900 g
+  designation "OMP Formula Quadro OD0-1972, 6 x 70 mm"
+  frame wheel_at = place(origin: [0, 400 mm, 542 mm], z: [0, 0.863297, 0.504697], x: [1, 0, 0])
+  // closed oval rim
+  rim = tube(along: spline([[125 mm, 400 mm, 542 mm], [117.328 mm, 373.787 mm, 586.838 mm], [94.732 mm, 357.161 mm, 615.277 mm], [57.967 mm, 346.943 mm, 632.755 mm], [0, 343.474 mm, 638.689 mm], [-57.967 mm, 346.943 mm, 632.755 mm], [-94.732 mm, 357.161 mm, 615.277 mm], [-117.328 mm, 373.787 mm, 586.838 mm], [-125 mm, 400 mm, 542 mm], [-117.328 mm, 426.213 mm, 497.162 mm], [-94.732 mm, 442.839 mm, 468.723 mm], [-57.967 mm, 453.057 mm, 451.245 mm], [0, 456.526 mm, 445.311 mm], [57.967 mm, 453.057 mm, 451.245 mm], [94.732 mm, 442.839 mm, 468.723 mm], [117.328 mm, 426.213 mm, 497.162 mm], [125 mm, 400 mm, 542 mm]]), d: 27 mm)
+  sketch plate_plan on wheel_at { p = round(rect(236 mm, 46 mm, corner: 10 mm) + rect(110 mm, 120 mm, corner: 14 mm), 8 mm) }
+  plate = extrude(plate_plan, 5 mm, down: true)
+  bolts = hole(wheel_at, at: ring(center: [0, 0], d: 70 mm, count: 6), d: 6 mm)
+  color rim "#1d1f22"
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame spin = place(origin: [0, 400 mm, 542 mm], z: [0, 0.863297, 0.504697], x: [1, 0, 0])
+}

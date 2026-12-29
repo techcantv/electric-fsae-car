@@ -1,0 +1,12 @@
+partdown 3
+part "Left stop bracket" {
+  material "6061-T6"
+  color "#c3c8cd"
+  made by laser
+  sketch p on yz(290.8 mm) { o = rect(70 mm, 74 mm, center: [1197 mm, 700 mm], corner: 8 mm) }
+  plate = extrude(p, 3 mm)
+  sketch t on xy(698 mm) { o = rect(30 mm, 13 mm, center: [278 mm, 1162.5 mm]) }
+  tab = extrude(t, 5 mm)
+  cope_mh = cut(along: [[320 mm, 1146 mm, 78 mm], [232 mm, 1146 mm, 1230 mm], [-232 mm, 1146 mm, 1230 mm], [-320 mm, 1146 mm, 78 mm]], d: 32.05 mm, bend: 112.014 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

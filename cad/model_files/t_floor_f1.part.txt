@@ -1,0 +1,14 @@
+partdown 3
+part "Tube floor f1" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.049 in"
+  // front pickup node
+  pipe = tube(along: [[191.965 mm, -170 mm, 137.329 mm], [-191.965 mm, -170 mm, 137.329 mm]], d: 25.4 mm, wall: 1.245 mm)
+  // notch to fit fbs_low_L
+  notch_0 = cut(along: [[187.291 mm, -485.5 mm, 137.701 mm], [198.009 mm, 110.5 mm, 136.999 mm]], d: 25.7 mm)
+  // notch to fit fbs_low_R
+  notch_1 = cut(along: [[-187.291 mm, -485.5 mm, 137.701 mm], [-198.009 mm, 110.5 mm, 136.999 mm]], d: 25.87 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

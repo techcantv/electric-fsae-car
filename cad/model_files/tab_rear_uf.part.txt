@@ -1,0 +1,27 @@
+partdown 3
+part "Bracket rear uf" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#8d949b"
+  made by laser then weld as "Laser cut 4130, 3.2 mm"
+  // plate 1 of the double-shear bracket
+  sketch plate0_plan on xy(-10.4 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [38.909 mm, 8.703 mm]], width: 26 mm) }
+  plate0 = extrude(plate0_plan, 3.2 mm)
+  // plate 2 of the double-shear bracket
+  sketch plate1_plan on xy(7.2 mm) { outline = circle(d: 26 mm) + stroke([[0, 0], [38.909 mm, 8.703 mm]], width: 26 mm) }
+  plate1 = extrude(plate1_plan, 3.2 mm)
+  // clears sb_brace_l
+  cope_sb_brace_l = cut(along: [[101.266 mm, 317.231 mm, -304.654 mm], [25.675 mm, 64.988 mm, -6.516 mm]], d: 25.95 mm)
+  // clears mhbs_up1_l
+  cope_mhbs_up1_l = cut(along: [[115.567 mm, 41.212 mm, -313.186 mm], [25.584 mm, 65.698 mm, -6.309 mm]], d: 25.95 mm)
+  // clears mhbs_up2_l
+  cope_mhbs_up2_l = cut(along: [[26.2 mm, 65.777 mm, -8.195 mm], [-92.721 mm, 10.719 mm, 321.345 mm]], d: 25.95 mm)
+  // clears rear_v1_l
+  cope_rear_v1_l = cut(along: [[25.828 mm, 66.525 mm, -7.692 mm], [38.202 mm, -236.01 mm, 135.172 mm]], d: 25.95 mm)
+  // clears cross_r1t
+  cope_cross_r1t = cut(along: [[24.954 mm, 65.51 mm, -7.662 mm], [493.381 mm, 122.75 mm, 196.041 mm]], d: 25.95 mm)
+  // the bolt passes through both plates
+  bolt_hole = hole(xy(40 mm), at: [0, 0], d: 8 mm)
+  // fits the frame tube
+  cope = cut(along: [[93.238 mm, -228.377 mm, 6.209 mm], [25.865 mm, 65.622 mm, -7.266 mm]], d: 25.6 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

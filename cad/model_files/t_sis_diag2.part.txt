@@ -1,0 +1,18 @@
+partdown 3
+part "Tube sis diag2" {
+  material "4130 steel" (density: 7850 kg/m3, modulus: 205 GPa, yield: 435 MPa)
+  color "#c4122f"
+  made by saw then machine then weld as "Notched and TIG welded"
+  designation "4130N round 1.000 x 0.065 in"
+  // side impact diagonal, carries the belt tube
+  pipe = tube(along: [[275.862 mm, 640.561 mm, 78.826 mm], [294.601 mm, 834.439 mm, 364.174 mm]], d: 25.4 mm, wall: 1.651 mm)
+  // notch to fit sis_low_L
+  notch_0 = cut(along: [[239.956 mm, 229.502 mm, 78 mm], [320.044 mm, 1146.498 mm, 78 mm]], d: 25.7 mm)
+  // notch to fit sis_up_L
+  notch_1 = cut(along: [[287.995 mm, 229.5 mm, 365 mm], [298.082 mm, 1146.5 mm, 365 mm]], d: 25.87 mm)
+  // notch to fit sis_diag1_L
+  notch_2 = cut(along: [[288.012 mm, 229.591 mm, 365.287 mm], [275.796 mm, 640.409 mm, 77.713 mm]], d: 26.04 mm)
+  // notch to fit belt
+  notch_3 = cut(along: [[276.308 mm, 640 mm, 78 mm], [-276.308 mm, 640 mm, 78 mm]], d: 26.21 mm)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

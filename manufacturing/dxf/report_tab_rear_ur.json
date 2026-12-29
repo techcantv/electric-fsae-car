@@ -1,0 +1,46 @@
+[
+ {
+  "part": "tab_rear_ur",
+  "n": 1,
+  "thickness": 3.2,
+  "size": [
+   42.7,
+   56.5
+  ],
+  "ratio": 0.996
+ },
+ {
+  "part": "tab_rear_ur",
+  "n": 2,
+  "thickness": 3.2,
+  "size": [
+   48.0,
+   57.9
+  ],
+  "ratio": 0.994
+ },
+ {
+  "part": "terminal_cover",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "throttle_stop",
+  "n": 0,
+  "thickness": null,
+  "size": null,
+  "note": "not flat or has extra features: use the STEP"
+ },
+ {
+  "part": "throttle_stop",
+  "n": 1,
+  "thickness": 9.0,
+  "size": [
+   96.0,
+   44.0
+  ],
+  "ratio": 1.065
+ }
+]
